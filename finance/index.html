@@ -2424,7 +2424,7 @@ Direct: 60,000 ÷ (60,000 − 10,000 − 20,000 − 12,000 ÷ 0.6) = 60,000 ÷ 1
   <div class="sec-head">
     <div class="tag">MOCK EXAMS · PROBLEMS ONLY</div>
     <h2>امتحانات تجريبية</h2>
-    <p class="lead" data-ch="cb pf cs cg lv">5 امتحانات بالإنجليزي، كل واحد 100 درجة: A و B على Topic 2، و C و D على المنهج كله، و E على الـ Leverage والـ Capital structure. دوس "ابدأ وضع الامتحان" عشان تحل بالتايمر من غير ما تشوف أي حاجة تانية. والامتحان المخلوط بيطلّعلك أسئلة عشوائية من الشابترات اللي اخترتها.</p>
+    <p class="lead" data-ch="cb pf cs cg lv"><span id="exlead">5 امتحانات بالإنجليزي، كل واحد 100 درجة: A و B على Topic 2، و C و D على المنهج كله، و E على الـ Leverage والـ Capital structure.</span> دوس "ابدأ وضع الامتحان" عشان تحل بالتايمر من غير ما تشوف أي حاجة تانية. والامتحان المخلوط بيطلّعلك أسئلة عشوائية من الشابترات اللي اخترتها.</p>
     <p class="lead" data-ch="ch3 rajah">3 امتحانات كاملة بالإنجليزي، كل امتحان 100 درجة، وآخر سؤال في كل واحد كيس شبه Rajah. حل على ورقة وبعدين افتح الإجابة.</p>
   </div>
   <div class="mixbox" data-ch="cb pf cs cg lv"><h3>امتحان مخلوط</h3><p>10 أسئلة عشوائية من الشابترات اللي اخترتها بترتيب مخلوط، زي الامتحان الحقيقي: لازم تعرف الأول المسألة من أنهي نوع. التايمر 30 دقيقة، والتصحيح في الآخر.</p><button class="btn go" id="mix-go">ابدأ الامتحان المخلوط</button><div id="mixres"></div><div class="dlist" id="mixlist"></div></div>
@@ -3681,11 +3681,17 @@ try{const s=JSON.parse(localStorage.getItem(CHK)||'null');if(Array.isArray(s)&&s
 const chOn=t=>(t||'').split(' ').some(x=>CH.has(x));
 window.finChOn=chOn;
 const tabOn=n=>{const b=document.querySelector(`.tabrow button[data-tab="${n}"]`);return !b||chOn(b.dataset.ch);};
+function exLead(){const el=document.getElementById('exlead');if(!el)return;
+  const bs=[...document.querySelectorAll('#t2ex-pick button')].filter(b=>!b.classList.contains('chx'));
+  const rows=bs.map(b=>{const l=document.querySelector(`.exlist.t2ex[data-ex="${b.dataset.v}"]`);const mk=l?[...l.querySelectorAll('.exq[data-mk]')].filter(q=>!q.classList.contains('chx')).reduce((a,q)=>a+(+q.dataset.mk||0),0):0;return `${b.textContent.trim()} · ${mk} marks`});
+  const n=rows.length,w=n===1?'امتحان واحد':n===2?'امتحانين':n+' امتحانات';
+  el.innerHTML=n?`${w} بالإنجليزي على الشابترات اللي اخترتها بس، وأسئلة الشابترات التانية مستخبية:<br><span dir="ltr" class="iso">${rows.join(' | ')}</span><br>`:'مفيش امتحانات على الشابترات اللي اخترتها.';}
 function applyCh(){
   $$('[data-ch]').forEach(el=>el.classList.toggle('chx',!chOn(el.dataset.ch)));
   $$('.chf button').forEach(b=>b.setAttribute('aria-pressed',CH.has(b.dataset.f)?'true':'false'));
   $('.mtitle p').textContent='FIN 501 · '+Object.keys(CHL).filter(k=>CH.has(k)).map(k=>CHL[k]).join(' + ')+' · E-JUST MBA';
   if(inited.exams)t2exHead();
+  exLead();
   document.dispatchEvent(new CustomEvent('finch'));
 }
 $$('.chf button').forEach(b=>b.addEventListener('click',()=>{
