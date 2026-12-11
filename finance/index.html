@@ -460,8 +460,10 @@ table.dq th+th,table.dq td+td{text-align:right}
 }
 .pbar.m i{background:linear-gradient(90deg,var(--plum),var(--c-lv))}
 /* header */
-.chsum{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:8px 12px;box-shadow:var(--sh)}
-.chs-l{display:flex;flex-wrap:wrap;gap:6px}
+.chsum{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:8px 12px;box-shadow:var(--sh)}
+.chs-l{display:flex;flex-wrap:wrap;gap:6px;direction:ltr}
+.chsum .gt{font-size:.8rem;font-weight:800;color:var(--ink-2)}
+.chs-b{display:flex;flex-wrap:wrap;gap:6px;margin-inline-start:auto}
 .chs-b{display:flex;flex-wrap:wrap;gap:6px}
 .chs-b .btn{font-size:.8rem;padding:4px 12px}
 .glossp{display:grid;gap:8px}
@@ -516,6 +518,7 @@ table.lvl tr.hl td:last-child{font-weight:800;background:var(--tint)}
 .dk{font-size:.78rem;font-weight:800;color:var(--ink-2)}
 .dn{margin-inline-start:auto;font-size:.78rem;font-weight:800;color:var(--ink-2)}
 .dq{text-align:left;font-size:.95rem;line-height:1.75}
+.calcp{font-size:.82rem;line-height:1.5;color:#5d6b84;margin-top:4px;direction:rtl;text-align:right}.calcp:empty{display:none}.calcp.val b{color:#1f6f6b;font-size:.95rem}.calcp.err{color:#b45309}
 .din{display:flex;gap:8px;align-items:center;direction:ltr}
 .din input{max-width:220px;font-size:1.05rem}
 .din .u{font-weight:800;color:var(--ink-2)}
@@ -544,31 +547,28 @@ body.exam-mode main{max-width:820px}
 body.exam-mode .exq{box-shadow:none;font-size:1.02rem}
 /* start screen */
 body.st-open{overflow:hidden}
-.start{position:fixed;inset:0;z-index:40;overflow-y:auto;background:var(--paper);padding:calc(18px + env(safe-area-inset-top,0px)) 16px calc(24px + env(safe-area-inset-bottom,0px))}
-.st-in{max-width:880px;margin:0 auto;display:grid;gap:16px}
-.st-brand{display:flex;align-items:center;gap:12px}
-.st-brand svg{width:56px;height:46px;flex:none}
-.st-brand h1{font-size:clamp(1.5rem,5vw,2.2rem);font-weight:800;line-height:1.1}
-.st-brand p{color:var(--ink-2);font-weight:700;direction:ltr;text-align:right}
-.st-in>h2{font-size:1.25rem;color:var(--navy-2)}
-.st-g{display:grid;gap:8px}
-.st-gt{display:flex;justify-content:space-between;align-items:center;font-size:.85rem;font-weight:800;color:var(--ink-2)}
-.st-cards{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
-.stc{font:inherit;text-align:right;position:relative;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:center;background:var(--card);border:2px solid var(--rule);border-inline-start:6px solid var(--cc);border-radius:14px;padding:12px 14px;cursor:pointer;color:var(--ink);box-shadow:var(--sh)}
-.stc[aria-pressed="true"]{border-color:var(--cc);background:color-mix(in srgb,var(--cc) 7%,var(--card))}
-.stc-i .ic{width:28px;height:28px;color:var(--cc)}
-.stc-t{display:grid}
-.stc-t b{font-size:1rem}
-.stc-t small{color:var(--ink-2);font-weight:700;text-align:right}
-.stc-s{grid-column:1/-1;display:flex;gap:14px;font-size:.78rem;font-weight:800;color:var(--ink-2)}
-.stc-b{grid-column:1/-1;height:6px;border-radius:99px;background:var(--tint);overflow:hidden}
-.stc-b i{display:block;height:100%;background:var(--cc)}
-.stc-k{position:absolute;top:10px;left:12px;width:22px;height:22px;border-radius:7px;border:2px solid var(--rule);background:var(--card)}
-.stc[aria-pressed="true"] .stc-k{background:var(--cc);border-color:var(--cc)}
-.stc[aria-pressed="true"] .stc-k::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.start{position:fixed;inset:0;z-index:40;overflow-y:auto;background:var(--paper);padding:calc(18px + env(safe-area-inset-top,0px)) 16px 0}
+.st-in{max-width:900px;margin:0 auto;display:grid;gap:22px}
+.sttop h1{font-size:clamp(1.6rem,5vw,2.3rem);color:var(--ink);line-height:1.15}
+.sttop p{color:var(--ink-2);margin-top:6px;font-size:1rem}
+.st-g{display:grid;gap:10px}
+.st-gt{font-weight:800;color:var(--ink-2);font-size:.9rem}
+.st-cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.stc{position:relative;display:grid;gap:3px;align-content:start;text-align:left;direction:ltr;font:inherit;background:var(--card);border:2px solid var(--rule);border-radius:16px;padding:14px 16px 14px 48px;cursor:pointer;color:var(--ink);box-shadow:var(--sh)}
+.stc small{font-size:.75rem;font-weight:800;color:var(--cc,var(--green))}
+.stc b{font-size:1.02rem;font-weight:800}
+.stc .stc-a{direction:rtl;text-align:right;font-size:.86rem;color:var(--ink-2)}
+.stc .stc-s{direction:rtl;text-align:right;display:flex;gap:12px;font-size:.74rem;font-weight:800;color:var(--ink-2);margin-top:4px}
+.stck{position:absolute;left:14px;top:16px;width:22px;height:22px;border-radius:7px;border:2px solid var(--rule);background:var(--card)}
+.stc[aria-pressed="true"]{border-color:var(--green);background:color-mix(in srgb,var(--green) 8%,var(--card))}
+.stc[aria-pressed="true"] .stck{background:var(--green);border-color:var(--green)}
+.stc[aria-pressed="true"] .stck::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
 .st-rev{background:var(--rose-soft);border-radius:12px;padding:10px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.st-go{font:inherit;font-size:1.1rem;font-weight:800;background:var(--green);color:#fff;border:0;border-radius:14px;padding:14px;cursor:pointer;box-shadow:0 6px 16px rgba(31,111,224,.3);position:sticky;bottom:8px}
-.st-go:disabled{background:var(--ink-2);box-shadow:none;cursor:default}
+.stbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;position:sticky;bottom:0;z-index:2;background:var(--paper);padding:12px 0 calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--rule)}
+.stcnt{font-weight:700;color:var(--ink-2);font-size:.88rem;margin-inline-start:auto}
+.btn.pri{background:var(--green);border-color:var(--green);color:var(--card)}
+.stgo{font-size:1.05rem;padding:9px 34px}
+.stgo:disabled{opacity:.45;cursor:not-allowed}
 .st-map{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:14px;display:grid;gap:10px}
 .st-map h3{font-size:1rem;color:var(--navy-2)}
 .mapf{display:grid;gap:6px}
@@ -577,18 +577,26 @@ body.st-open{overflow:hidden}
 .mapn span{grid-column:1/-1;font-size:.86rem;color:var(--ink-2)}
 .mapa{text-align:center;color:var(--ink-2);font-size:.8rem;font-weight:800}
 
+.aud{display:grid;gap:10px;background:var(--card);border:1px solid var(--rule);border-inline-start:5px solid var(--cc,var(--green));border-radius:var(--r);padding:12px 14px;box-shadow:var(--sh)}
+.aud h3{font-size:1rem;color:var(--navy-2);display:flex;align-items:center;gap:8px}
+.aud h3 svg{width:20px;height:20px;color:var(--cc,var(--green));flex:none}
+.aud-i{display:grid;gap:6px;padding-top:8px;border-top:1px dashed var(--rule)}
+.aud-i:first-of-type{border-top:0;padding-top:0}
+.aud-t{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;font-weight:700}
+.aud-t small{color:var(--ink-2);font-weight:700}
+.aud audio{width:100%;height:40px}
+.aud-sp{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.8rem;color:var(--ink-2);font-weight:700}
+.aud-sp button{font:inherit;font-size:.78rem;font-weight:800;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:99px;padding:2px 10px;cursor:pointer}
+.aud-sp button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:var(--card)}
 .prog .pg{display:grid;gap:3px}
 @media (max-width:999px){.mast .badge,.mtitle p{display:none}.mast .wrap{padding-block:12px 4px;gap:8px}.chs-b .btn{font-size:.74rem;padding:3px 10px}.chsum{padding:6px 10px}}
 
 </style>
-<script>document.documentElement.dir='rtl';document.documentElement.lang='ar';try{document.documentElement.dataset.theme=localStorage.getItem('fin-theme')||'light'}catch(e){document.documentElement.dataset.theme='light'}</script><div class="start" id="start" role="dialog" aria-modal="true" aria-label="اختيار الشابترات">
+<script>document.documentElement.dir='rtl';document.documentElement.lang='ar';try{document.documentElement.dataset.theme=localStorage.getItem('fin-theme')||'light'}catch(e){document.documentElement.dataset.theme='light'}</script><div class="start" id="start" role="dialog" aria-modal="true" aria-labelledby="st_h">
  <div class="st-in">
-  <div class="st-brand"><svg viewBox="0 0 48 40" aria-hidden="true"><circle cx="17" cy="22" r="11" fill="#5FA8FF"/><circle cx="31" cy="18" r="11" fill="none" stroke="#123468" stroke-width="3"/><path d="M28 14h6M31 11v14M28 22h5" stroke="#123468" stroke-width="2.4" stroke-linecap="round"/></svg><div><h1>دفتر Corporate Finance</h1><p>FIN 501 · E-JUST MBA</p></div></div>
-  <h2>هتذاكر إيه النهارده؟</h2>
-  <div class="st-g"><div class="st-gt"><span>المنهج الحالي</span><button class="btn" id="st-all">اختار المنهج الحالي كله</button></div><div class="st-cards" id="st-cur"></div></div>
-  <div class="st-g"><div class="st-gt"><span>اتشالوا من المنهج</span></div><div class="st-cards" id="st-old"></div></div>
-  <div class="st-rev" id="st-rev" hidden></div>
-  <button class="st-go" id="st-go">دخول</button>
+  <div class="sttop"><h1 id="st_h">دفتر Corporate Finance</h1><p>اختار الشباتر اللي عايز تذاكرها، ودوس دخول. الدفتر هيعرض كل حاجة تخصهم بس.</p></div>
+  <div class="st-g"><div class="st-gt">المنهج الحالي</div><div class="st-cards" id="st-cur"></div></div>
+  <div class="st-g"><div class="st-gt">اتشالوا من المنهج</div><div class="st-cards" id="st-old"></div></div>
   <div class="st-map"><h3>الشابترات بتتربط ببعض إزاي؟</h3><div class="mapf">
    <div class="mapn c-cb"><b>Cash Budget</b><span>هيبقى معانا كاش كفاية الشهور الجاية؟ ولو لأ، هنحتاج تمويل قصير قد إيه؟</span></div>
    <div class="mapa">↓</div>
@@ -600,6 +608,8 @@ body.st-open{overflow:hidden}
    <div class="mapa">↓ مين بياخد القرارات دي؟</div>
    <div class="mapn c-cg"><b>Corporate Governance</b><span>المديرين بياخدوا القرارات نيابة عن المساهمين، والحوكمة بتضمن إنها لمصلحتهم.</span></div>
   </div></div>
+  <div class="st-rev" id="st-rev" hidden></div>
+  <div class="stbar"><button class="btn" id="st-all">المنهج الحالي كله</button><button class="btn" id="st-every">كل المادة</button><button class="btn" id="st-none">امسح الاختيار</button><span class="stcnt" id="st-cnt"></span><button class="btn pri stgo" id="st-go">دخول</button></div>
  </div>
 </div>
 <div id="exbar2" hidden><b id="exb-t"></b><span id="exb-c">00:00</span><button class="btn" id="exb-end">إنهاء الامتحان</button></div>
@@ -639,7 +649,7 @@ body.st-open{overflow:hidden}
   </div>
   <div class="tagline" data-ch="cb pf"><b>الكاش غير الربح.</b><span>الشركة الكسبانة ممكن تحتاج تستلف، والـ cash budget بيقولك إمتى.</span><span class="chip iso" dir="ltr" style="white-space:normal">Ending cash − Minimum = (−) Financing · (+) Excess</span></div>
   <div class="tagline" data-ch="ch1 ch3 rajah"><b>جنيه النهارده أغلى من جنيه بكرة.</b><span>كل اللي في الشابترين بيرجع للفكرة دي.</span><span class="chip iso" dir="ltr">PV ⟵ ÷(1+i)ⁿ · ×(1+i)ⁿ ⟶ FV</span></div>
-  <div class="chsum"><div class="chs-l" id="chs-l"></div><div class="chs-b"><button class="btn" id="chg">غيّر الشابترات</button><button class="btn" id="gls" aria-expanded="false" aria-controls="glossp">قاموس الاختصارات</button><button class="btn" id="thm">الوضع الغامق</button></div></div>
+  <div class="chsum"><span class="gt">الشباتر المعروضة:</span><span class="chs-l" id="chs-l"></span><button class="btn pri" id="chg">غيّر الشباتر</button><div class="chs-b"><button class="btn" id="gls" aria-expanded="false" aria-controls="glossp">قاموس الاختصارات</button><button class="btn" id="thm">الوضع الغامق</button></div></div>
   <div class="glossp" id="glossp" hidden>
 <div class="gloss" data-ch="lv"><b>اختصارات Leverage</b><span>DOL / DFL / DTL = Degree of operating / financial / total leverage · Q = Sales in units · P = Sale price per unit · VC = Variable operating cost per unit · FC = Fixed operating costs · I = Interest · PD = Preferred stock dividends · EAC = Earnings available for common stockholders · T = Tax rate · Δ = Change</span></div>
   <div class="gloss" data-ch="cb pf"><b>الاختصارات</b><span>A/R = Accounts receivable · A/P = Accounts payable · NCF = Net cash flow · COGS = Cost of goods sold · Opex = Operating expenses · NPBT / NPAT = Net profit before / after taxes · NPM = Net profit margin · NFA = Net fixed assets · RE = Retained earnings · EFR = External funds required (plug) · MS = Marketable securities</span></div>
@@ -657,6 +667,7 @@ body.st-open{overflow:hidden}
     <h2>Cash Budget · الموازنة النقدية</h2>
     <p class="lead">الشركة ممكن تبقى كسبانة على الورق ومعهاش كاش تدفع بيه المرتبات. الـ cash budget بيقولك كل شهر هيبقى معاك كام، وإمتى هتحتاج تستلف، وإمتى هيبقى معاك فايض تستثمره.</p>
   </div>
+  <div class="aud c-cb" data-aud="cb" hidden></div>
   <div class="pre" data-pre="cb"><h3>قبل ما تقرا: جرّب 3 أسئلة</h3><p class="muted">مش مهم تجاوب صح. المحاولة قبل الشرح بتخليك تفهم وتفتكر أحسن.</p><div class="dlist"></div></div>
 
   <div class="block">
@@ -756,6 +767,7 @@ body.st-open{overflow:hidden}
     <h2>Pro Forma Statements · القوائم التقديرية</h2>
     <p class="lead">الـ pro forma هي قائمة دخل وميزانية متوقعة للسنة الجاية. الهدف منها الـ profit planning: هنكسب كام، ومركزنا المالي هيبقى عامل إزاي، ومحتاجين تمويل من برا ولا لأ.</p>
   </div>
+  <div class="aud c-pf" data-aud="pf" hidden></div>
   <div class="pre" data-pre="pf"><h3>قبل ما تقرا: جرّب 3 أسئلة</h3><p class="muted">مش مهم تجاوب صح. المحاولة قبل الشرح بتخليك تفهم وتفتكر أحسن.</p><div class="dlist"></div></div>
 
   <div class="block">
@@ -845,6 +857,7 @@ Variable opex % =  84,000 ÷ 1,400,000 = 0.06</div><div class="tbl" dir="ltr"><t
     <h2>Capital Structure · هيكل رأس المال</h2>
     <p class="lead">الشركة بتموّل نفسها بخليط من الدين (debt) وحقوق الملكية (equity). السؤال: أنهي خليط بيوصّل سعر السهم لأعلى نقطة؟ الإجابة مش "أعلى ربح للسهم"، لأن الدين الزيادة بيزوّد الربح وبيزوّد المخاطرة كمان.</p>
   </div>
+  <div class="aud c-cs" data-aud="cs" hidden></div>
   <div class="pre" data-pre="cs"><h3>قبل ما تقرا: جرّب 3 أسئلة</h3><p class="muted">مش مهم تجاوب صح. المحاولة قبل الشرح بتخليك تفهم وتفتكر أحسن.</p><div class="dlist"></div></div>
 
   <div class="block">
@@ -998,6 +1011,7 @@ Variable opex % =  84,000 ÷ 1,400,000 = 0.06</div><div class="tbl" dir="ltr"><t
     <h2>Corporate Governance · حوكمة الشركات</h2>
     <p class="lead">في الشركات الكبيرة، اللي بيملك (المساهمين) غير اللي بيدير (المديرين). الفصل ده (separation of ownership and control) بيعمل تعارض مصالح، والـ governance هي القواعد اللي بتقلل التعارض ده.</p>
   </div>
+  <div class="aud c-cg" data-aud="cg" hidden></div>
   <div class="pre" data-pre="cg"><h3>قبل ما تقرا: جرّب 3 أسئلة</h3><p class="muted">مش مهم تجاوب صح. المحاولة قبل الشرح بتخليك تفهم وتفتكر أحسن.</p><div class="dlist"></div></div>
 
   <div class="block">
@@ -1177,6 +1191,7 @@ Variable opex % =  84,000 ÷ 1,400,000 = 0.06</div><div class="tbl" dir="ltr"><t
     <h2>Leverage · الرافعة</h2>
     <p class="lead">الرافعة هي أثر <b>التكاليف الثابتة</b> على عائد المساهمين. التكلفة الثابتة بتكبّر أي تغيير في المبيعات: لو المبيعات زادت الربح بيزيد أكتر، ولو قلت بيقع أكتر. يعني عائد أعلى، ومخاطرة أعلى.</p>
   </div>
+  <div class="aud c-lv" data-aud="lv" hidden></div>
   <div class="pre" data-pre="lv"><h3>قبل ما تقرا: جرّب 3 أسئلة</h3><p class="muted">مش مهم تجاوب صح. المحاولة قبل الشرح بتخليك تفهم وتفتكر أحسن.</p><div class="dlist"></div></div>
 
   <div class="block">
@@ -2755,6 +2770,33 @@ Dec = 0.25 × 6,000 + 0.45 × 5,000 + 0.30 × 2,000 = 1,500 + 2,250 + 600 = 4,35
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <script>
+const CALC_SEL=".din input",CALC_INLINE_TIP=true;
+/* ---------- calculator inside answer boxes ---------- */
+function calcEval(raw){let s=String(raw==null?'':raw).trim().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/٫/g,'.').replace(/[−–—]/g,'-').replace(/[,،\s$£]/g,'').replace(/×$/,'');
+ if(s[0]==='=')s=s.slice(1);
+ s=s.replace(/×/g,'*').replace(/÷/g,'/').replace(/([\d.)%])[xX](?=[\d.(])/g,'$1*');
+ if(s==='')return NaN;
+ if(/^-?(\d+\.?\d*|\.\d+)%?$/.test(s))return parseFloat(s);
+ if(/^\((\d+\.?\d*|\.\d+)\)$/.test(s))return -parseFloat(s.slice(1,-1));
+ let i=0;
+ const num=()=>{const m=/^(\d+\.?\d*|\.\d+)/.exec(s.slice(i));if(!m)throw 0;i+=m[0].length;let v=parseFloat(m[0]);if(s[i]==='%'){i++;v/=100}return v};
+ const fac=()=>{if(s[i]==='-'){i++;return -fac()}if(s[i]==='+'){i++;return fac()}if(s[i]==='('){i++;const v=add();if(s[i++]!==')')throw 0;if(s[i]==='%'){i++;return v/100}return v}return num()};
+ const pw=()=>{const b=fac();if(s[i]==='^'){i++;return Math.pow(b,pw())}return b};
+ const mul=()=>{let v=pw();while(s[i]==='*'||s[i]==='/'){const o=s[i++],r=pw();v=o==='*'?v*r:v/r}return v};
+ const add=()=>{let v=mul();while(s[i]==='+'||s[i]==='-'){const o=s[i++],r=mul();v=o==='+'?v+r:v-r}return v};
+ try{const v=add();return i===s.length&&isFinite(v)?v:NaN}catch(e){return NaN}}
+const CALC_TIP='تقدر تكتب الحسبة نفسها في الخانة والدفتر يحسبها، زي <span dir="ltr">98+25-47</span> أو <span dir="ltr">3300*10%</span>';
+function calcIsExpr(v){const s=String(v).trim().replace(/^=/,'').replace(/^[-(]/,'');return /[+*/×÷^()x]|[\d.%]\s*[-−]/i.test(s)}
+function calcPrev(inp){let p=inp.__cp;if(!p){const box=inp.closest('.din,.pqi')||inp;p=box.nextElementSibling&&box.nextElementSibling.classList.contains('calcp')?box.nextElementSibling:null;
+  if(!p){p=document.createElement('div');p.className='calcp';box.insertAdjacentElement('afterend',p)}inp.__cp=p}
+ const s=inp.value.trim();
+ if(!s){p.className='calcp tip';p.innerHTML=!CALC_INLINE_TIP?'':CALC_TIP;return}
+ if(!calcIsExpr(s)){p.className='calcp';p.innerHTML='';return}
+ const v=calcEval(s);p.className='calcp '+(isNaN(v)?'err':'val');
+ p.innerHTML=isNaN(v)?'الحسبة لسه مش كاملة':'الناتج: <b dir="ltr">'+(Math.round(v*1e6)/1e6).toLocaleString('en-US',{maximumFractionDigits:4})+'</b>'}
+document.addEventListener('input',e=>{const t=e.target;if(t.matches&&t.matches(CALC_SEL))calcPrev(t)});
+</script>
+<script>
 (function(){
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
 const tok=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
@@ -3904,13 +3946,12 @@ function updM(){const p=mPct([...CH]);const a=$('#mpct'),b=$('#mfill');if(a)a.te
 const wrongIds=chs=>DR.filter(d=>chs.includes(d.ch)&&MX['d:'+d.id]&&!MX['d:'+d.id].ok).map(d=>d.id);
 
 /* ---------- drill engine ---------- */
-function pnum(s){s=String(s||'').trim().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/٫/g,'.').replace(/[,،\s$%×]/g,'').replace(/−/g,'-');
-  let neg=false;if(/^\(.*\)$/.test(s)){neg=true;s=s.slice(1,-1)}if(s===''||isNaN(+s))return NaN;return neg?-(+s):+s}
+function pnum(s){return calcEval(s)}
 const near=(v,a,tol)=>Math.abs(v-a)<=(tol!=null?tol:Math.max(Math.abs(a)*0.005,0.01));
 function fmtA(d){const a=d.a,dec=Number.isInteger(a)?0:(Math.abs(a)<10?2:1);const s=nf(a,dec);return d.u==='$'?'$'+s:d.u==='%'?s+'%':d.u==='×'?s+'×':s}
 function dHtml(d,opt){opt=opt||{};const kind=d.k==='cmp'?'كمّل الخطوة الناقصة':d.k==='mc'?'اختار الإجابة':'احسب';
   const body=d.k==='mc'?`<div class="opts">${d.opts.map((o,j)=>`<button data-j="${j}">${String.fromCharCode(65+j)}) ${o}</button>`).join('')}</div>`
-    :`<div class="din"><input type="text" inputmode="decimal" autocomplete="off" aria-label="الإجابة" placeholder="اكتب الرقم">${d.u?`<span class="u">${d.u}</span>`:''}</div>`;
+    :`<div class="din"><input type="text" inputmode="text" autocomplete="off" aria-label="الإجابة" placeholder="رقم أو حسبة">${d.u?`<span class="u">${d.u}</span>`:''}</div><div class="calcp tip">${CALC_TIP}</div>`;
   const btns=opt.deferred?'':`<div class="dbtn"><button class="btn go" data-c="1">تحقق · أنا متأكد</button><button class="btn" data-c="0">تحقق · مش متأكد</button></div>`;
   return `<div class="dcard" data-dc="${d.ch}" data-id="${d.id}"><div class="dh"><span class="chtag c-${d.ch}">${CHN[d.ch]}</span><span class="dk">${kind}</span>${opt.num?`<span class="dn">${opt.num}</span>`:''}</div><div class="dq" dir="ltr">${d.q}</div>${body}${btns}<div class="dfb" hidden></div></div>`;}
 function judge(c,d){if(d.k==='mc'){const p=c.dataset.pick;if(p==null)return null;const j=+p;return {ok:j===d.ok,msg:j===d.ok?'':(d.om&&d.om[j])||''}}
@@ -4009,7 +4050,11 @@ const _show=show;show=function(n){_show(n);modesSync();};
 document.addEventListener('finch',()=>{const cur=$('.tabrow button[aria-selected="true"]');if(cur)buildToc(cur.dataset.tab);updM();if(inited.drill)renderDrills();chsum();});
 
 /* ---------- header: chapters summary, glossary, theme ---------- */
-function chsum(){const l=$('#chs-l');if(!l)return;l.innerHTML=CHAPS.filter(c=>CH.has(c.k)).map(c=>`<span class="chtag c-${c.k}">${c.en}</span>`).join('');}
+const LEC={cb:3,pf:4,cg:4,cs:5,lv:6,ch1:1,ch3:2,rajah:2};
+const STA={cb:'المتحصلات والمدفوعات، والفايض والعجز في الكاش',pf:'قائمة الدخل والميزانية التقديرية، والتمويل الخارجي',cg:'مشكلة الوكالة، وآليات الرقابة الداخلية والخارجية',cs:'تحليل EBIT-EPS، ونقطة التعادل، وسعر السهم',lv:'نقطة التعادل، والرافعة التشغيلية والمالية والكلية',ch1:'دور المدير المالي، وهدف تعظيم ثروة المساهمين',ch3:'الفايدة البسيطة والمركبة، والقيمة الحالية والمستقبلية',rajah:'حالة عملية على الفايدة والقروض'};
+const NM=c=>({ch1:'Foundations of Finance',ch3:'Interest & Time Value of Money'})[c.k]||c.en;
+const byLec=a=>a.slice().sort((x,y)=>LEC[x.k]-LEC[y.k]);
+function chsum(){const l=$('#chs-l');if(!l)return;l.innerHTML=byLec(CHAPS.filter(c=>CH.has(c.k))).map(c=>`<span class="chtag c-${c.k}">Lecture ${LEC[c.k]} · ${NM(c)}</span>`).join('');}
 $('#chg').addEventListener('click',()=>stOpen());
 $('#gls').addEventListener('click',()=>{const p=$('#glossp'),o=p.hidden;p.hidden=!o;$('#gls').setAttribute('aria-expanded',o?'true':'false');});
 function thmLbl(){$('#thm').textContent=document.documentElement.dataset.theme==='dark'?'الوضع الفاتح':'الوضع الغامق'}
@@ -4018,11 +4063,11 @@ const toTop=$('#totop');addEventListener('scroll',()=>{toTop.hidden=scrollY<700}
 
 /* ---------- start screen ---------- */
 let stSel=new Set(CH);
-function stCard(c){const icon=($(`.tabrow button[data-tab="${c.tab}"] svg`)||{}).outerHTML||'';const rd=window.finReadCh?finReadCh(c.k):0,ms=mPct([c.k]);
-  return `<button class="stc c-${c.k}" data-c="${c.k}" aria-pressed="${stSel.has(c.k)}"><span class="stc-i">${icon}</span><span class="stc-t"><b>${c.ar}</b><small dir="ltr">${c.en}</small></span><span class="stc-s"><span>قريت ${rd}%</span><span>إتقان ${ms}%</span></span><span class="stc-b"><i style="width:${rd}%"></i></span><span class="stc-k" aria-hidden="true"></span></button>`;}
-function stRender(){$('#st-cur').innerHTML=CHAPS.filter(c=>c.cur).map(stCard).join('');$('#st-old').innerHTML=CHAPS.filter(c=>!c.cur).map(stCard).join('');
+function stCard(c){const rd=window.finReadCh?finReadCh(c.k):0,ms=mPct([c.k]);
+  return `<button class="stc c-${c.k}" data-c="${c.k}" aria-pressed="${stSel.has(c.k)}"><span class="stck" aria-hidden="true"></span><small>Lecture ${LEC[c.k]}</small><b>${NM(c)}</b><span class="stc-a">${c.ar}: ${STA[c.k]}</span><span class="stc-s"><span>قريت ${rd}%</span><span>إتقان ${ms}%</span></span></button>`;}
+function stRender(){$('#st-cur').innerHTML=byLec(CHAPS.filter(c=>c.cur)).map(stCard).join('');$('#st-old').innerHTML=byLec(CHAPS.filter(c=>!c.cur)).map(stCard).join('');
   $$('#start .stc').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.c;stSel.has(k)?stSel.delete(k):stSel.add(k);b.setAttribute('aria-pressed',stSel.has(k));stFoot();}));stFoot();}
-function stFoot(){const n=stSel.size;$('#st-go').disabled=!n;$('#st-go').textContent=n?`دخول · ${n} ${n===1?'شابتر':'شابترات'}`:'اختار شابتر واحد على الأقل';
+function stFoot(){const n=stSel.size;$('#st-go').disabled=!n;$('#st-cnt').textContent=n?`اخترت ${n} من ${CHAPS.length}`:'اختار شابتر واحد على الأقل';
   const w=wrongIds([...stSel]);const r=$('#st-rev');r.hidden=!w.length;if(w.length)r.innerHTML=`عندك <b>${w.length}</b> ${w.length===1?'سؤال':'أسئلة'} غلطت فيهم قبل كده. <button class="btn" id="st-revgo">ادخل وراجعهم</button>`;
   const rb=$('#st-revgo');if(rb)rb.addEventListener('click',()=>{dFilter='rev';stEnter('drill')});}
 function stOpen(){stSel=new Set(CH);stRender();$('#start').hidden=false;document.body.classList.add('st-open');$('#start').scrollTop=0;}
@@ -4032,6 +4077,8 @@ function stEnter(target){if(!stSel.size)return;CH=new Set(stSel);try{localStorag
   if(target){if(inited.drill)renderDrills();go(target)}else if(cur&&tabOn(cur.dataset.tab)&&cur.dataset.tab!==first&&MODE[cur.dataset.tab]!=='learn')show(cur.dataset.tab);else go(first);}
 $('#st-go').addEventListener('click',()=>stEnter());
 $('#st-all').addEventListener('click',()=>{stSel=new Set(CHAPS.filter(c=>c.cur).map(c=>c.k));stRender();});
+$('#st-every').addEventListener('click',()=>{stSel=new Set(CHAPS.map(c=>c.k));stRender();});
+$('#st-none').addEventListener('click',()=>{stSel=new Set();stRender();});
 chsum();updM();
 stRender();document.body.classList.add('st-open');addEventListener('load',()=>{if(!$('#start').hidden)stRender()});
 
@@ -4176,6 +4223,29 @@ navh();addEventListener("resize",navh);
  new MutationObserver(ms=>{ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType===1&&!n.classList.contains("iso"))q.add(n);else if(n.nodeType===3)q.add(n)}));
   if(!pend){pend=true;requestAnimationFrame(()=>{pend=false;const a=[...q];q.clear();a.forEach(n=>{if(!n.isConnected)return;n.nodeType===3?proc(n):scan(n)})})}}).observe(document.body,{childList:true,subtree:true});
 })();
+/* ---------- lecture recordings ---------- */
+(function(){
+const AUD={
+ cb:[{t:'ليه الشركات بتفلس وهي بتبيع بملايين؟',n:'03-01',d:'16 دقيقة',src:'audio/812217c896a967a26a5c3abd2c99644f.m4a'}],
+ pf:[{t:'سر إفلاس الشركات الكسبانة على الورق',n:'04-02',d:'19 دقيقة',src:'audio/f315b41c537e35cd8968601d57bb987d.m4a'}],
+ cg:[{t:'صراع المالك والمدير جوه كواليس الشركات',n:'04-01',d:'10 دقايق',src:'audio/b365e507bf4d7711e102f0b1430f74cf.m4a'}],
+ cs:[{t:'ليه الشركات الغنية بتاخد ديون بمليارات؟',n:'05-01',d:'22 دقيقة',src:'audio/83cc2f9d1b939f9b0bea570ec8d7e402.m4a'}],
+ lv:[{t:'إزاي التكاليف الثابتة بتضاعف أرباح وخساير الشركات؟',n:'06-01',d:'13 دقيقة',src:'audio/ecf6498de1efe958a4dcd33fd18344bb.m4a'}]};
+const ic='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2zM3 15a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2z"/></svg>';
+const PK='fin_aud_pos_v1';let pos={};try{pos=JSON.parse(localStorage.getItem(PK)||'{}')}catch(e){}
+document.querySelectorAll('.aud[data-aud]').forEach(box=>{const list=(AUD[box.dataset.aud]||[]).filter(x=>x.src);if(!list.length)return;
+  box.innerHTML=`<h3>${ic}اسمع شرح المحاضرة</h3>`+list.map(x=>`<div class="aud-i" data-n="${x.n}"><div class="aud-t"><span>${x.t}</span><small><span dir="ltr">${x.n}</span> · ${x.d}</small></div><audio controls preload="none" src="${x.src}"></audio><div class="aud-sp">السرعة:${['1','1.25','1.5','2'].map(r=>`<button type="button" dir="ltr" data-r="${r}" aria-pressed="${r==='1'}">${r}×</button>`).join('')}</div></div>`).join('');
+  box.hidden=false;
+  box.querySelectorAll('.aud-i').forEach(it=>{const a=it.querySelector('audio'),n=it.dataset.n;let last=0;
+    a.addEventListener('loadedmetadata',()=>{if(pos[n]&&pos[n]<a.duration-5)a.currentTime=pos[n]});
+    a.addEventListener('timeupdate',()=>{if(Math.abs(a.currentTime-last)<5)return;last=a.currentTime;pos[n]=a.currentTime;try{localStorage.setItem(PK,JSON.stringify(pos))}catch(e){}});
+    a.addEventListener('ended',()=>{delete pos[n];try{localStorage.setItem(PK,JSON.stringify(pos))}catch(e){}});
+    a.addEventListener('play',()=>document.querySelectorAll('.aud audio').forEach(o=>{if(o!==a)o.pause()}));
+    it.querySelectorAll('.aud-sp button').forEach(b=>b.addEventListener('click',()=>{a.playbackRate=+b.dataset.r;a.defaultPlaybackRate=+b.dataset.r;it.querySelectorAll('.aud-sp button').forEach(o=>o.setAttribute('aria-pressed',o===b))}));});
+});
+document.addEventListener('finch',()=>document.querySelectorAll('.aud audio').forEach(a=>a.pause()));
+})();
+
 </script>
 
 

@@ -575,6 +575,8 @@ main section>*,.dpart>*,.blk>*,.tool>*{min-width:0}
 .pqr{display:grid;grid-template-columns:1fr 130px;gap:4px 10px;align-items:center;background:var(--tint);border-radius:12px;padding:8px 12px;border:1.5px solid transparent}
 .pqn{font-weight:700;font-size:.88rem}
 .pqf{grid-column:1/-1;grid-row:2;direction:ltr;text-align:left;font-size:.8rem;color:var(--blue);background:var(--card);border-radius:8px;padding:4px 8px}
+.calcp{font-size:.82rem;line-height:1.5;color:#5d6b84;margin-top:4px;direction:rtl;text-align:right}.calcp:empty{display:none}.calcp.val b{color:#1f6f6b;font-size:.95rem}.calcp.err{color:#b45309}
+.pqr .calcp{grid-column:1/-1}.calcnote{margin:0 0 8px}
 .pqi{display:flex;align-items:center;gap:4px}.pqi em{font-style:normal;font-weight:700;color:var(--ink-2);font-size:.85rem}
 .pqres{grid-column:1/-1;font-size:.85rem}
 .pqr.good{border-color:var(--teal);background:var(--teal-soft)} .pqr.bad{border-color:var(--red);background:var(--red-soft)}
@@ -2055,6 +2057,31 @@ html.stopen,html.stopen body{overflow:hidden}
 <div class="tip" id="tip" hidden></div>
 
 <script>
+const CALC_SEL=".pqi input",CALC_INLINE_TIP=false;
+/* ---------- calculator inside answer boxes ---------- */
+function calcEval(raw){let s=String(raw==null?'':raw).trim().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/٫/g,'.').replace(/[−–—]/g,'-').replace(/[,،\s$£]/g,'').replace(/×$/,'');
+ if(s[0]==='=')s=s.slice(1);
+ s=s.replace(/×/g,'*').replace(/÷/g,'/').replace(/([\d.)%])[xX](?=[\d.(])/g,'$1*');
+ if(s==='')return NaN;
+ if(/^-?(\d+\.?\d*|\.\d+)%?$/.test(s))return parseFloat(s);
+ if(/^\((\d+\.?\d*|\.\d+)\)$/.test(s))return -parseFloat(s.slice(1,-1));
+ let i=0;
+ const num=()=>{const m=/^(\d+\.?\d*|\.\d+)/.exec(s.slice(i));if(!m)throw 0;i+=m[0].length;let v=parseFloat(m[0]);if(s[i]==='%'){i++;v/=100}return v};
+ const fac=()=>{if(s[i]==='-'){i++;return -fac()}if(s[i]==='+'){i++;return fac()}if(s[i]==='('){i++;const v=add();if(s[i++]!==')')throw 0;if(s[i]==='%'){i++;return v/100}return v}return num()};
+ const pw=()=>{const b=fac();if(s[i]==='^'){i++;return Math.pow(b,pw())}return b};
+ const mul=()=>{let v=pw();while(s[i]==='*'||s[i]==='/'){const o=s[i++],r=pw();v=o==='*'?v*r:v/r}return v};
+ const add=()=>{let v=mul();while(s[i]==='+'||s[i]==='-'){const o=s[i++],r=mul();v=o==='+'?v+r:v-r}return v};
+ try{const v=add();return i===s.length&&isFinite(v)?v:NaN}catch(e){return NaN}}
+const CALC_TIP='تقدر تكتب الحسبة نفسها في الخانة والدفتر يحسبها، زي <span dir="ltr">98+25-47</span> أو <span dir="ltr">3300*10%</span>';
+function calcIsExpr(v){const s=String(v).trim().replace(/^=/,'').replace(/^[-(]/,'');return /[+*/×÷^()x]|[\d.%]\s*[-−]/i.test(s)}
+function calcPrev(inp){let p=inp.__cp;if(!p){const box=inp.closest('.din,.pqi')||inp;p=box.nextElementSibling&&box.nextElementSibling.classList.contains('calcp')?box.nextElementSibling:null;
+  if(!p){p=document.createElement('div');p.className='calcp';box.insertAdjacentElement('afterend',p)}inp.__cp=p}
+ const s=inp.value.trim();
+ if(!s){p.className='calcp tip';p.innerHTML=!CALC_INLINE_TIP?'':CALC_TIP;return}
+ if(!calcIsExpr(s)){p.className='calcp';p.innerHTML='';return}
+ const v=calcEval(s);p.className='calcp '+(isNaN(v)?'err':'val');
+ p.innerHTML=isNaN(v)?'الحسبة لسه مش كاملة':'الناتج: <b dir="ltr">'+(Math.round(v*1e6)/1e6).toLocaleString('en-US',{maximumFractionDigits:4})+'</b>'}
+document.addEventListener('input',e=>{const t=e.target;if(t.matches&&t.matches(CALC_SEL))calcPrev(t)});
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const fmt=(x,d=0)=>{if(!isFinite(x))return "n/m";return x.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d})};
 const pct=(x,d=1)=>isFinite(x)?fmt(x*100,d)+"%":"n/m";
@@ -2843,7 +2870,7 @@ function calc(g){
  if(g.newSt)T.push("الـ Common stock زاد السنة دي، فالـ ordinary SE أول وآخر المدة مختلفين.");
  g.traps=T;return g}
 
-const PQ=(G)=>`<div class="pq">${G.Q.map((q,i)=>`<label class="pqr" id="pq_${q.k}"><span class="pqn">(${String.fromCharCode(97+i)}) ${q.n}</span><span class="pqf">${q.f}<i class="arh">${q.fa}</i></span><span class="pqi"><input type="text" inputmode="decimal" id="pa_${q.k}"><em>${q.u==="$"?G.cur:q.u}</em></span><span class="pqres"></span></label>`).join("")}</div>`;
+const PQ=(G)=>`<div class="calcp tip calcnote">${CALC_TIP}</div><div class="pq">${G.Q.map((q,i)=>`<label class="pqr" id="pq_${q.k}"><span class="pqn">(${String.fromCharCode(97+i)}) ${q.n}</span><span class="pqf">${q.f}<i class="arh">${q.fa}</i></span><span class="pqi"><input type="text" inputmode="text" autocomplete="off" placeholder="رقم أو حسبة" id="pa_${q.k}"><em>${q.u==="$"?G.cur:q.u}</em></span><span class="pqres"></span></label>`).join("")}</div>`;
 function renderGen(){$("#pr_body").innerHTML=G.html+PQ(G);$("#pr_after").hidden=true;$("#pr_check").disabled=false;checked=false;$("#pr_score").textContent=""}
 const sortList=L=>L.filter(r=>r[1]).sort((a,b)=>a[0].localeCompare(b[0]));
 function buildCBS(g){const c=g.cur,L=[["Cash",g.cash],["Short-term investments",g.sti],["Notes receivable (due in 6 months)",g.nr],["Inventory",g.inv],["Prepaid expenses",g.pre],["Supplies",g.sup],[g.ltiL,g.lti],["Land",g.land],["Equipment",g.equip],["Accumulated depreciation—equipment",g.ad],["Patents",g.pat],["Accounts payable",g.ap],["Salaries and wages payable",g.sal],["Unearned service revenue",g.unr],["Income taxes payable",g.itp],["Notes payable (due next year)",g.cp],["Notes payable (due in 5 years)",g.ltd-g.cp],["Preferred stock",g.pref],["Common stock",g.cs],["Sales revenue",g.netS],["Cost of goods sold",g.cogs],["Dividends",g.cdiv]];
@@ -3131,12 +3158,12 @@ function render(){const g=G,c=g.cur,f=x=>x?fmt(x):"—",p=x=>`(${fmt(x)})`;
  html+=`<div class="q given"><b>Instructions:</b> Compute the following ratios for this year. The formulas are provided under each ratio, as in the exam. Enter percentages as numbers (e.g. 12.5).</div>`;
  const PFA={cr:"كل الأصول المتداولة ÷ كل الالتزامات المتداولة",qr:"الأصول السريعة ÷ الالتزامات المتداولة",art:"المبيعات الآجلة ÷ متوسط المديونين",it:"تكلفة البضاعة المباعة ÷ متوسط المخزون",pm:"صافي الربح ÷ صافي المبيعات",at:"صافي المبيعات ÷ متوسط إجمالي الأصول",roa:"صافي الربح ÷ متوسط إجمالي الأصول",roe:"الربح بعد توزيعات الممتاز ÷ متوسط حقوق المساهمين العاديين",dta:"كل الالتزامات ÷ إجمالي الأصول",tie:"الربح قبل الفوايد والضرايب ÷ الفوايد"};
  const PFM={cr:"Current assets ÷ Current liabilities",qr:"(Cash + Short-term investments + Receivables, net) ÷ Current liabilities",art:"Net credit sales ÷ Average net accounts receivable",it:"Cost of goods sold ÷ Average inventory",pm:"Net income ÷ Net sales",at:"Net sales ÷ Average total assets",roa:"Net income ÷ Average total assets",roe:"(Net income − Preferred dividends) ÷ Average ordinary shareholders' equity",dta:"Total liabilities ÷ Total assets",tie:"(Income before income taxes + Interest expense) ÷ Interest expense"};
- html+=`<div class="pq">${g.Q.map((q,i)=>`<label class="pqr" id="pq_${q.k}"><span class="pqn">(${String.fromCharCode(97+i)}) ${q.n}</span><span class="pqf">${PFM[q.k]}<i class="arh">${PFA[q.k]}</i></span><span class="pqi"><input type="number" step="any" inputmode="decimal" id="pa_${q.k}"><em>${q.u}</em></span><span class="pqres"></span></label>`).join("")}</div>`;
+ html+=`<div class="calcp tip calcnote">${CALC_TIP}</div><div class="pq">${g.Q.map((q,i)=>`<label class="pqr" id="pq_${q.k}"><span class="pqn">(${String.fromCharCode(97+i)}) ${q.n}</span><span class="pqf">${PFM[q.k]}<i class="arh">${PFA[q.k]}</i></span><span class="pqi"><input type="text" inputmode="text" autocomplete="off" placeholder="رقم أو حسبة" id="pa_${q.k}"><em>${q.u}</em></span><span class="pqres"></span></label>`).join("")}</div>`;
  $("#pr_body").innerHTML=html;$("#pr_after").hidden=true;$("#pr_check").disabled=false;checked=false;$("#pr_score").textContent="";G.type="ratios";
 }
 const FV=q=>q.u==="%"?fmt(q.v,1)+"%":q.u==="$"?G.cur+fmt(q.v):q.u==="u"?fmt(q.v)+" units":q.u==="pu"?G.cur+fmt(q.v,2):q.u===":1"?fmt(q.v,2)+" : 1":fmt(q.v,2)+" times";
 function check(){if(!G||checked)return;checked=true;stopTimer(true);let ok=0;
- G.Q.forEach(q=>{const el=$("#pa_"+q.k),u=parseFloat(String(el.value).replace(/,/g,"")),lab=$("#pq_"+q.k);let good=false;
+ G.Q.forEach(q=>{const el=$("#pa_"+q.k),u=calcEval(el.value),lab=$("#pq_"+q.k);let good=false;
   if(isFinite(u)){const tol=q.u==="$"?Math.max(2,Math.abs(q.v)*.001):q.u==="u"?Math.max(1,Math.abs(q.v)*.001):q.u==="pu"?Math.max(.011,Math.abs(q.v)*.002):Math.max(Math.abs(q.v)*.015,.02);good=Math.abs(u-q.v)<=tol||(q.u==="%"&&Math.abs(u*100-q.v)<=tol)}
   if(good)ok++;lab.classList.add(good?"good":"bad");el.disabled=true;
   lab.querySelector(".pqres").innerHTML=`${good?"✓ صح":"✗ غلط"} · الإجابة: <b>${FV(q)}</b>`});
