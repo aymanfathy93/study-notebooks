@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>رأيك يفرق · فكرة غسالة جديدة</title>
+<meta name="description" content="استبيان قصير 4 دقايق عن فكرة غسالة جديدة. مشروع طلبة MBA.">
+<meta property="og:title" content="رأيك يفرق · فكرة غسالة جديدة">
+<meta property="og:description" content="4 دقايق: اتفرج على فيديو قصير وقولنا رأيك.">
+<meta name="theme-color" content="#0B2540">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B2540;--soft:#4A5E70;--acc:#0A7EA4;--aqua:#3CC8E0;--pale:#E9F6FA;--line:#D5E3EA;--bg:#F5FAFC;--ok:#12805C;--r:16px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;min-height:100dvh}
+.top{position:sticky;top:0;z-index:5;background:rgba(245,250,252,.92);backdrop-filter:blur(8px);padding:12px 18px 10px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--soft);font-weight:600}
+.brand b{color:var(--ink);font-weight:700;letter-spacing:.2px}
+.prog{height:6px;background:#DCEAF0;border-radius:99px;margin-top:9px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--aqua),var(--acc));border-radius:99px;transition:width .45s ease}
+main{flex:1;display:flex;justify-content:center;padding:22px 18px 120px}
+.card{width:100%;max-width:560px;animation:in .38s ease both}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.sec{display:inline-block;font-size:12.5px;font-weight:700;color:var(--acc);background:var(--pale);padding:4px 12px;border-radius:99px;margin-bottom:12px}
+h1{font-size:clamp(25px,6.4vw,32px);line-height:1.35;margin:0 0 10px}
+h2{font-size:clamp(20px,5.4vw,24px);line-height:1.5;margin:0 0 6px}
+.hint{color:var(--soft);font-size:14.5px;margin:0 0 18px;line-height:1.7}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:right;font:inherit;font-size:16.5px;font-weight:500;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:15px 16px;cursor:pointer;transition:border-color .15s,background .15s,transform .1s}
+.opt:active{transform:scale(.985)}
+.opt .k{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:13px;color:var(--soft);font-weight:700}
+.opt.on{border-color:var(--acc);background:var(--pale)}
+.opt.on .k{background:var(--acc);border-color:var(--acc);color:#fff}
+.grid2{grid-template-columns:1fr 1fr}
+.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.scale .opt{flex-direction:column;justify-content:center;text-align:center;padding:12px 4px;font-size:13px;gap:6px;min-height:88px}
+.scale .opt .em{font-size:24px}
+.nps{display:grid;grid-template-columns:repeat(11,1fr);gap:4px;direction:ltr}
+.nps button,.r10 button{font:inherit;font-weight:700;font-size:15px;padding:12px 0;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.nps button.on,.r10 button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.ends{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-top:8px}
+.rows{display:grid;gap:14px}
+.row{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 12px 10px}
+.row.done{border-color:#9FD3E4}
+.row .nm{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin-bottom:9px;font-size:15.5px}
+.row .nm .v{font-size:13px;color:var(--acc)}
+.r10{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;direction:ltr}
+.r10 button{padding:9px 0;font-size:14px}
+.skip{font:inherit;font-size:12.5px;color:var(--soft);background:none;border:1px dashed var(--line);border-radius:99px;padding:3px 10px;cursor:pointer}
+.skip.on{background:#EEF2F4;color:var(--ink);border-style:solid}
+.stmt{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:13px}
+.stmt p{margin:0 0 10px;font-weight:600;font-size:15.5px;line-height:1.6}
+.ag{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+.ag button{font:inherit;font-size:12px;line-height:1.3;padding:9px 2px;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;min-height:48px}
+.ag button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-size:15px;font-weight:600;padding:11px 15px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;direction:rtl}
+.chips button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+textarea{width:100%;font:inherit;font-size:16px;border:1.5px solid var(--line);border-radius:14px;padding:14px;min-height:120px;resize:vertical;background:#fff;color:var(--ink)}
+textarea:focus{outline:none;border-color:var(--acc)}
+.vid{position:relative;border-radius:18px;overflow:hidden;background:#0B2540;aspect-ratio:9/16;max-height:68vh;margin:0 auto 14px;box-shadow:0 14px 40px rgba(11,37,64,.25)}
+.vid video{width:100%;height:100%;display:block;object-fit:contain;background:#0B2540}
+.vbar{height:5px;background:#DCEAF0;border-radius:99px;overflow:hidden;margin-bottom:6px}.vbar i{display:block;height:100%;width:0;background:var(--aqua)}
+.vnote{font-size:13px;color:var(--soft);text-align:center}
+.foot{position:fixed;inset:auto 0 0 0;padding:12px 18px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 70%,rgba(245,250,252,0));display:flex;gap:10px;justify-content:center}
+.foot .in{width:100%;max-width:560px;display:flex;gap:10px}
+.btn{flex:1;font:inherit;font-size:17px;font-weight:700;padding:15px;border-radius:14px;border:0;background:var(--ink);color:#fff;cursor:pointer;transition:opacity .2s}
+.btn:disabled{opacity:.35;cursor:default}
+.back{flex:none;font:inherit;font-size:15px;font-weight:600;padding:15px 18px;border-radius:14px;border:1.5px solid var(--line);background:#fff;color:var(--soft);cursor:pointer}
+.hero{text-align:center;padding-top:4vh}
+.hero .logo{width:96px;height:96px;margin:0 auto 18px;display:block}
+.hero ul{list-style:none;padding:0;margin:20px auto 0;display:grid;gap:9px;max-width:360px;text-align:right}
+.hero li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:15px;display:flex;gap:10px;align-items:center}
+.hero li span{font-size:19px}
+.tiny{font-size:12.5px;color:var(--soft);margin-top:18px;line-height:1.7}
+.err{color:#B42318;font-size:14px;margin-top:10px;text-align:center}
+.thanks{text-align:center;padding-top:6vh}
+.check{width:84px;height:84px;border-radius:50%;background:var(--pale);display:grid;place-items:center;margin:0 auto 18px}
+.share{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font:inherit;font-weight:700;font-size:16px;padding:14px 22px;border-radius:14px;border:0;background:#1FA855;color:#fff;text-decoration:none}
+.cnt{font-size:12.5px;color:var(--soft);margin-top:6px}
+</style>
+</head>
+<body>
+<div class="top"><div class="brand"><b>AquaLoop · فكرة جديدة</b><span id="step"></span></div><div class="prog"><i id="bar"></i></div></div>
+<main><div class="card" id="card"></div></main>
+<div class="foot" id="foot"><div class="in"><button class="back" id="back" type="button">رجوع</button><button class="btn" id="next" type="button">التالي</button></div></div>
+
+<script>
+const SB_URL='https://xacsmwsxpycfhmeivqeu.supabase.co', SB_KEY='sb_publishable_l0HhD0qUeTSkfa2A7m1BFg_pjH0ihGo';
+const LS='aqs_';
+const ls={get:k=>{try{return localStorage.getItem(LS+k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(LS+k,v)}catch(e){}}};
+const params=new URLSearchParams(location.search);
+let variant=ls.get('v'); if(params.get('v')==='A'||params.get('v')==='B') variant=params.get('v');
+if(!variant){variant=Math.random()<.5?'A':'B'; ls.set('v',variant);}
+const isTest=params.has('test');
+const BRANDS=['LG','Samsung','Toshiba','Tornado'];
+const PRICES=[0,500,1000,1500,2000,3000,4000,5000,7500,10000];
+const fmt=n=>n===0?'ولا جنيه':n.toLocaleString('ar-EG')+' جنيه';
+
+/* question bank: t=type, id, sec=section label */
+const Q=[
+ {t:'intro'},
+ {sec:'عنك وعن بيتك',id:'decider',t:'one',q:'مين بياخد قرار شراء الغسالة في بيتكم؟',o:['أنا','شريك حياتي','بنقرر سوا','حد تاني في العيلة']},
+ {sec:'عنك وعن بيتك',id:'hh',t:'one',q:'كام فرد عايشين في البيت؟',o:['1 أو 2','3 أو 4','5 أو 6','7 أو أكتر'],g2:1},
+ {sec:'عنك وعن بيتك',id:'washes',t:'one',q:'بتشغلوا الغسالة كام مرة في الأسبوع؟',o:['مرة أو مرتين','3 لـ 4 مرات','5 لـ 7 مرات','أكتر من 7'],g2:1},
+ {sec:'غسالتك الحالية',id:'cur_type',t:'one',q:'غسالتك الحالية نوعها إيه؟',o:['أوتوماتيك','نص أوتوماتيك','عادي','معنديش غسالة دلوقتي']},
+ {sec:'غسالتك الحالية',id:'cur_brand',t:'one',q:'ماركتها إيه؟',o:['LG','Samsung','Toshiba','Tornado','Zanussi','Fresh','Beko','ماركة تانية'],g2:1,skipIf:a=>a.cur_type==='معنديش غسالة دلوقتي'},
+ {sec:'غسالتك الحالية',id:'cur_age',t:'one',q:'بقالها معاك كام سنة؟',o:['أقل من 3 سنين','3 لـ 6 سنين','7 لـ 10 سنين','أكتر من 10'],g2:1,skipIf:a=>a.cur_type==='معنديش غسالة دلوقتي'},
+ {sec:'المية في بيتك',id:'cuts',t:'one',q:'المية بتقطع عندكم قد إيه؟',o:['تقريبًا كل يوم','مرة أو أكتر في الأسبوع','مرة أو مرتين في الشهر','نادرًا أو مبتقطعش']},
+ {sec:'المية في بيتك',id:'bill',t:'one',q:'فاتورة المية الشهرية تقريبًا كام؟',o:['أقل من 50 جنيه','50 لـ 100 جنيه','100 لـ 200 جنيه','أكتر من 200 جنيه','معرفش'],g2:1},
+ {sec:'رأيك في الماركات',id:'b_quality',t:'brands',q:'قيّم كل ماركة في الجودة والاعتمادية',h:'1 ضعيفة جدًا · 10 ممتازة'},
+ {sec:'رأيك في الماركات',id:'b_value',t:'brands',q:'وقيّمها في السعر مقابل اللي بتاخده',h:'1 غالية على اللي بتقدمه · 10 تستاهل سعرها جدًا'},
+ {sec:'الفكرة الجديدة',id:'video',t:'video'},
+ {sec:'بعد الفيديو',id:'attn',t:'one',q:'الغسالة اللي في الفيديو بتعيد استخدام أنهي مية؟',o:['مية الحنفية','مية آخر شطفة','مية الغسلة الأولى','مية التكييف']},
+ {sec:'بعد الفيديو',id:'intent',t:'scale',q:'لو هتشتري غسالة السنة دي، قد إيه ممكن تشتري AquaLoop؟',o:[['😕','أكيد مش هشتريها'],['🙁','غالبًا لأ'],['😐','مش متأكد'],['🙂','غالبًا آه'],['😍','أكيد هشتريها']]},
+ {sec:'بعد الفيديو',id:'aq_quality',t:'r10one',q:'من اللي شفته، تتوقع جودتها واعتماديتها قد إيه؟',h:'1 ضعيفة جدًا · 10 ممتازة'},
+ {sec:'إيه رأيك فيها',id:'rogers',t:'agree',q:'قد إيه موافق على الجمل دي؟',items:[
+   ['adv','فكرتها أحسن بوضوح من الغسالة العادية'],
+   ['comp','تناسب عاداتي في الغسيل وظروف بيتي'],
+   ['simple','شكلها سهلة الاستخدام ومش معقدة'],
+   ['trial','هشتريها أسهل لو أقدر أجربها أو أرجّعها في أول شهر'],
+   ['observe','فايدتها هتبان قدامي وأقدر أحكي عنها لغيري']]},
+ {sec:'إيه رأيك فيها',id:'adopter',t:'one',q:'لما جهاز جديد بفكرة جديدة ينزل السوق، انت غالبًا...',o:['بشتريه من أول ما ينزل','بشتريه بدري بعد ما أقرا عنه شوية','بستنى ناس كتير حواليا تجربه الأول','بستنى لما ينتشر وسعره ينزل','غالبًا مش بغيّر اللي عندي']},
+ {sec:'السعر',id:'vw',t:'vw'},
+ {sec:'إيه رأيك فيها',id:'best',t:'one',q:'إيه أكتر حاجة عجبتك فيها؟',o:['إنها بتعيد استخدام المية','عداد اللترات اللي وفرتها','حساس نضافة المية','زرار تقفل بيه الخاصية','الضمان المكتوب','ولا حاجة فيهم']},
+ {sec:'إيه رأيك فيها',id:'worry',t:'many',max:2,q:'إيه اللي ممكن يقلقك؟',h:'اختار لحد 2',o:['نضافة المية وريحة الهدوم','أعطال الفلتر أو الخزان','الزيادة في السعر','الغسلة تاخد وقت أطول','الصيانة وقطع الغيار','مفيش حاجة تقلقني']},
+ {sec:'إيه رأيك فيها',id:'tagline',t:'one',q:'أنهي جملة تقنعك أكتر؟',o:['كل شطفة بتشتغل مرتين. مضمونة.','غسيل نضيف بمية أقل.','وفّر مية بيتك من غير ما تحس.']},
+ {sec:'إيه رأيك فيها',id:'nps',t:'nps',q:'قد إيه ممكن ترشّح AquaLoop لحد صاحبك أو قريبك؟'},
+ {sec:'عنك',id:'gender',t:'one',q:'انت...',o:['راجل','ست'],g2:1},
+ {sec:'عنك',id:'age',t:'one',q:'سنك كام؟',o:['18 لـ 24','25 لـ 34','35 لـ 44','45 لـ 54','55 أو أكتر'],g2:1},
+ {sec:'عنك',id:'region',t:'one',q:'ساكن فين؟',o:['القاهرة','الجيزة','الإسكندرية','الدلتا','القناة وسينا','الصعيد','بره مصر'],g2:1},
+ {sec:'آخر سؤال',id:'note',t:'text',q:'عايز تقول حاجة لفريق المنتج؟',h:'اختياري'},
+];
+
+const A={}; let i=0; const t0=Date.now(); let vidMax=0, started=false, sending=false;
+const $=s=>document.querySelector(s), card=$('#card'), nextB=$('#next'), backB=$('#back');
+const visible=()=>Q.filter(q=>!(q.skipIf&&q.skipIf(A)));
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+
+if(ls.get('done')&&!isTest){ renderThanks(true); } else render();
+
+function render(){
+ const V=visible(); const q=V[i];
+ const n=V.length-1; $('#bar').style.width=(i/n*100)+'%'; $('#step').textContent=i?`${i} من ${n}`:'';
+ backB.style.display=i>0?'':'none'; nextB.textContent=i===0?'يلا نبدأ':(i===n?'إرسال':'التالي');
+ card.style.animation='none'; card.offsetHeight; card.style.animation='';
+ let h=q.sec?`<span class="sec">${q.sec}</span>`:'';
+ if(q.t==='intro'){
+  h=`<div class="hero">${logo()}<h1>رأيك يفرق في غسالة جديدة</h1><p class="hint">إحنا طلبة MBA في E-JUST، بنختبر فكرة غسالة جديدة اقترحناها في مشروع دراسي. هتتفرج على فيديو قصير وتجاوب كام سؤال بالضغط بس.</p>
+  <ul><li><span>⏱️</span>حوالي 4 دقايق</li><li><span>🎬</span>فيديو دقيقة واحدة</li><li><span>🔒</span>من غير اسم ولا رقم تليفون</li></ul>
+  <p class="tiny">الإجابات بتُستخدم في مشروع دراسي بس.</p></div>`;
+ } else if(q.t==='one'){
+  h+=`<h2>${q.q}</h2>${q.h?`<p class="hint">${q.h}</p>`:'<div style="height:12px"></div>'}<div class="opts${q.g2?' grid2':''}">`+q.o.map((o,k)=>`<button class="opt${A[q.id]===o?' on':''}" data-v="${esc(o)}"><span class="k">${k+1}</span>${o}</button>`).join('')+'</div>';
+ } else if(q.t==='many'){
+  const cur=A[q.id]||[];
+  h+=`<h2>${q.q}</h2><p class="hint">${q.h}</p><div class="opts">`+q.o.map((o,k)=>`<button class="opt${cur.includes(o)?' on':''}" data-m="${esc(o)}"><span class="k">${k+1}</span>${o}</button>`).join('')+'</div>';
+ } else if(q.t==='scale'){
+  h+=`<h2>${q.q}</h2><div style="height:12px"></div><div class="scale">`+q.o.map((o,k)=>`<button class="opt${A[q.id]===k+1?' on':''}" data-s="${k+1}"><span class="em">${o[0]}</span>${o[1]}</button>`).join('')+'</div>';
+ } else if(q.t==='brands'){
+  const cur=A[q.id]||{};
+  h+=`<h2>${q.q}</h2><p class="hint">${q.h}</p><div class="rows">`+BRANDS.map(b=>`<div class="row${cur[b]!==undefined?' done':''}" data-b="${b}"><div class="nm"><span>${b}</span><button class="skip${cur[b]===null?' on':''}" data-x="${b}">معرفهاش</button></div><div class="r10">`+[...Array(10)].map((_,k)=>`<button class="${cur[b]===k+1?'on':''}" data-r="${k+1}">${k+1}</button>`).join('')+'</div></div>').join('')+'</div>';
+ } else if(q.t==='r10one'){
+  h+=`<h2>${q.q}</h2><p class="hint">${q.h}</p><div class="r10" style="gap:6px">`+[...Array(10)].map((_,k)=>`<button class="${A[q.id]===k+1?'on':''}" data-o="${k+1}" style="padding:14px 0">${k+1}</button>`).join('')+'</div>';
+ } else if(q.t==='agree'){
+  const cur=A[q.id]||{}; const L=['مش موافق خالص','مش موافق','محايد','موافق','موافق جدًا'];
+  h+=`<h2>${q.q}</h2><div style="height:10px"></div><div class="rows">`+q.items.map(([k,s])=>`<div class="stmt"><p>${s}</p><div class="ag" data-g="${k}">`+L.map((l,j)=>`<button class="${cur[k]===j+1?'on':''}" data-a="${j+1}">${l}</button>`).join('')+'</div></div>').join('')+'</div>';
+ } else if(q.t==='nps'){
+  h+=`<h2>${q.q}</h2><div style="height:14px"></div><div class="nps">`+[...Array(11)].map((_,k)=>`<button class="${A[q.id]===k?'on':''}" data-n="${k}">${k}</button>`).join('')+`</div><div class="ends"><span>0 مستحيل</span><span>10 أكيد</span></div>`;
+ } else if(q.t==='vw'){
+  const cur=A.vw||{}; const P=[['too_cheap','أقل زيادة لو السعر نزل عنها هتشك في جودتها؟'],['cheap','زيادة تشوفها سعر كويس ولقطة؟'],['expensive','زيادة تبدأ تحسها غالية بس ممكن تفكر فيها؟'],['too_exp','زيادة غالية لدرجة إنك مش هتشتريها خالص؟']];
+  h+=`<h2>لو غسالة أوتوماتيك عادية بسعر معين، تدفع زيادة قد إيه علشان تبقى AquaLoop بنفس الحجم؟</h2><p class="hint">جاوب الـ 4 أسئلة بالزيادة على سعر الغسالة العادية</p><div class="rows">`+P.map(([k,s],j)=>`<div class="stmt"><p>${j+1}. ${s}</p><div class="chips" data-p="${k}">`+PRICES.map(p=>`<button class="${cur[k]===p?'on':''}" data-pv="${p}">${fmt(p)}</button>`).join('')+'</div></div>').join('')+'</div>';
+ } else if(q.t==='video'){
+  const src=variant==='A'?'va.mp4':'vb.mp4';
+  h+=`<h2>اتفرج على الفكرة (دقيقة واحدة)</h2><p class="hint">شغّل الصوت لو تقدر 🔊</p><div class="vid"><video id="vd" playsinline controls preload="auto" poster="poster.jpg" src="${src}"></video></div><div class="vbar"><i id="vb"></i></div><p class="vnote" id="vn">زرار التالي هيشتغل بعد الفيديو</p>`;
+ } else if(q.t==='text'){
+  h+=`<h2>${q.q}</h2><p class="hint">${q.h}</p><textarea id="tx" maxlength="600" placeholder="اكتب هنا...">${esc(A.note||'')}</textarea><p class="err" id="er"></p>`;
+ }
+ card.innerHTML=h; wire(q); valid(q);
+ window.scrollTo({top:0,behavior:'instant'});
+}
+
+function wire(q){
+ card.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{A[q.id]=b.dataset.v; mark(b,'[data-v]'); autoNext();});
+ card.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{let c=A[q.id]||[];const v=b.dataset.m;
+   if(v==='مفيش حاجة تقلقني') c=c.includes(v)?[]:[v]; else{c=c.filter(x=>x!=='مفيش حاجة تقلقني'); if(c.includes(v)) c=c.filter(x=>x!==v); else if(c.length<q.max) c=[...c,v]; else c=[...c.slice(1),v];}
+   A[q.id]=c; card.querySelectorAll('[data-m]').forEach(x=>x.classList.toggle('on',c.includes(x.dataset.m))); valid(q);});
+ card.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{A[q.id]=+b.dataset.s; mark(b,'[data-s]'); autoNext();});
+ card.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{A[q.id]=+b.dataset.o; mark(b,'[data-o]'); autoNext();});
+ card.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{A[q.id]=+b.dataset.n; mark(b,'[data-n]'); autoNext();});
+ card.querySelectorAll('.row').forEach(r=>{const br=r.dataset.b;
+   r.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{(A[q.id]=A[q.id]||{})[br]=+b.dataset.r; r.querySelectorAll('[data-r]').forEach(x=>x.classList.toggle('on',x===b)); r.querySelector('.skip').classList.remove('on'); r.classList.add('done'); valid(q);});
+   r.querySelector('.skip').onclick=e=>{(A[q.id]=A[q.id]||{})[br]=null; r.querySelectorAll('[data-r]').forEach(x=>x.classList.remove('on')); e.target.classList.add('on'); r.classList.add('done'); valid(q);};});
+ card.querySelectorAll('.ag').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>{(A[q.id]=A[q.id]||{})[g.dataset.g]=+b.dataset.a; g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b)); valid(q);}));
+ card.querySelectorAll('[data-p]').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>{(A.vw=A.vw||{})[g.dataset.p]=+b.dataset.pv; g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b)); valid(q);}));
+ const tx=card.querySelector('#tx'); if(tx) tx.oninput=()=>{A.note=tx.value;};
+ const v=card.querySelector('#vd'); if(v){
+   if(!started){started=true; logStart();}
+   const upd=()=>{ if(v.duration){ const p=Math.round(v.currentTime/v.duration*100); if(p>vidMax) vidMax=p; $('#vb').style.width=vidMax+'%'; valid(q);} };
+   v.ontimeupdate=upd; v.onended=()=>{vidMax=100;upd();};
+   v.onerror=()=>{ $('#vn').textContent='الفيديو مش راضي يشتغل؟ تقدر تكمّل عادي.'; vidFail=true; valid(q); };
+   setTimeout(()=>{ if(vidMax<10){ vidFail=true; $('#vn').textContent='لو الفيديو مش شغال عندك، تقدر تكمّل.'; valid(q);} },45000);
+ }
+}
+let vidFail=false;
+function mark(b,sel){card.querySelectorAll(sel).forEach(x=>x.classList.toggle('on',x===b));}
+function autoNext(){valid(visible()[i]); setTimeout(()=>go(1),260);}
+function valid(q){
+ let ok=true; const a=A[q.id];
+ if(['one','scale','r10one','nps'].includes(q.t)) ok=a!==undefined;
+ if(q.t==='many') ok=a&&a.length>0;
+ if(q.t==='brands') ok=a&&BRANDS.every(b=>a[b]!==undefined);
+ if(q.t==='agree') ok=a&&q.items.every(([k])=>a[k]);
+ if(q.t==='vw'){const w=A.vw||{}; ok=['too_cheap','cheap','expensive','too_exp'].every(k=>w[k]!==undefined);}
+ if(q.t==='video') ok=vidMax>=85||vidFail;
+ nextB.disabled=!ok||sending; return ok;
+}
+function go(d){
+ const V=visible();
+ if(d>0&&!valid(V[i])) return;
+ if(d>0&&i===V.length-1) return submit();
+ i=Math.max(0,Math.min(V.length-1,i+d)); render();
+}
+nextB.onclick=()=>go(1); backB.onclick=()=>go(-1);
+
+async function logStart(){ if(isTest) return; try{ await fetch(SB_URL+'/rest/v1/starts',{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({variant})}); }catch(e){} }
+async function submit(){
+ sending=true; nextB.disabled=true; nextB.textContent='بيتبعت...';
+ const answers={...A}; if(answers.note) answers.note=answers.note.slice(0,600); if(isTest) answers._test=true;
+ const body={variant,answers,duration_sec:Math.min(7200,Math.round((Date.now()-t0)/1000)),video_pct:Math.min(100,vidMax),attention_ok:A.attn==='مية آخر شطفة'};
+ try{
+  const r=await fetch(SB_URL+'/rest/v1/responses',{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(body)});
+  if(!r.ok) throw new Error(r.status);
+  if(!isTest) ls.set('done','1'); renderThanks(false);
+ }catch(e){ sending=false; valid(visible()[i]); nextB.textContent='إرسال'; const er=$('#er'); if(er) er.textContent='حصلت مشكلة في الإرسال، اتأكد من النت وجرّب تاني.'; }
+}
+function renderThanks(again){
+ $('#bar').style.width='100%'; $('#step').textContent=''; $('#foot').style.display='none';
+ const url=location.origin+location.pathname; const msg=encodeURIComponent('ساعدنا بـ 4 دقايق في مشروع MBA عن فكرة غسالة جديدة 👇\n'+url);
+ card.innerHTML=`<div class="thanks"><div class="check"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#0A7EA4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+ <h1>${again?'انت جاوبت قبل كده 🙏':'شكرًا جدًا! 🙏'}</h1><p class="hint">${again?'رأيك وصلنا فعلًا.':'رأيك وصلنا وهيفرق معانا في المشروع.'} لو تقدر تبعت الاستبيان لحد من أهلك أو صحابك، هتساعدنا جدًا.</p>
+ <a class="share" href="https://wa.me/?text=${msg}" target="_blank" rel="noopener">ابعته على واتساب</a></div>`;
+}
+function logo(){return `<svg class="logo" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="44" fill="#E9F6FA"/><circle cx="48" cy="48" r="30" fill="none" stroke="#3CC8E0" stroke-width="6" stroke-dasharray="150 40" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 48 48" to="360 48 48" dur="6s" repeatCount="indefinite"/></circle><path d="M48 33c6 8 10 13 10 18a10 10 0 0 1-20 0c0-5 4-10 10-18z" fill="#0A7EA4"/></svg>`;}
+</script>
+</body>
+</html>
