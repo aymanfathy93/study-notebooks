@@ -707,12 +707,12 @@ td.arc{direction:rtl;text-align:right}
 
 
 /* ===== v4: weeks, modes, start screen, interactive practice, exam mode (same system as the Finance notebook) ===== */
-:root{--c-w1:#1F6FE0;--c-w2:#0E9F8E;--c-w3:#D9741A;--c-w4:#7A55D3;--c-w5:#C2417A;--c-w7:#23965A;--c-w8:#C0392B;--c-dl:#7C8BA3}
-.c-w1{--cc:var(--c-w1)}.c-w2{--cc:var(--c-w2)}.c-w3{--cc:var(--c-w3)}.c-w4{--cc:var(--c-w4)}.c-w5{--cc:var(--c-w5)}.c-w7{--cc:var(--c-w7)}.c-w8{--cc:var(--c-w8)}.c-dl{--cc:var(--c-dl)}
+:root{--c-w1:#1F6FE0;--c-w2:#0E9F8E;--c-w3:#D9741A;--c-w4:#7A55D3;--c-w5:#C2417A;--c-w7:#23965A;--c-w8:#C0392B;--c-w10:#0E7490;--c-dl:#7C8BA3}
+.c-w1{--cc:var(--c-w1)}.c-w2{--cc:var(--c-w2)}.c-w3{--cc:var(--c-w3)}.c-w4{--cc:var(--c-w4)}.c-w5{--cc:var(--c-w5)}.c-w7{--cc:var(--c-w7)}.c-w8{--cc:var(--c-w8)}.c-w10{--cc:var(--c-w10)}.c-dl{--cc:var(--c-dl)}
 .chx{display:none!important}
 .chtag{display:inline-block;font-size:.74rem;font-weight:800;border-radius:99px;padding:1px 10px;color:var(--cc,var(--ink-2));background:color-mix(in srgb,var(--cc,var(--ink-2)) 13%,transparent);direction:ltr;white-space:nowrap}
 .tabrow button.mh{display:none!important}
-.tabrow button[data-ch="w1"] .ic{color:var(--c-w1)}.tabrow button[data-ch="w2"] .ic{color:var(--c-w2)}.tabrow button[data-ch="w3"] .ic{color:var(--c-w3)}.tabrow button[data-ch="w4"] .ic{color:var(--c-w4)}.tabrow button[data-ch="w5"] .ic{color:var(--c-w5)}.tabrow button[data-ch="w7"] .ic{color:var(--c-w7)}.tabrow button[data-ch="w8"] .ic{color:var(--c-w8)}
+.tabrow button[data-ch="w1"] .ic{color:var(--c-w1)}.tabrow button[data-ch="w2"] .ic{color:var(--c-w2)}.tabrow button[data-ch="w3"] .ic{color:var(--c-w3)}.tabrow button[data-ch="w4"] .ic{color:var(--c-w4)}.tabrow button[data-ch="w5"] .ic{color:var(--c-w5)}.tabrow button[data-ch="w7"] .ic{color:var(--c-w7)}.tabrow button[data-ch="w8"] .ic{color:var(--c-w8)}.tabrow button[data-ch="w10"] .ic{color:var(--c-w10)}
 .tabrow button[aria-selected="true"] .ic{color:#fff!important}
 @media (min-width:1000px){.tabrow button .ic{color:#fff!important}}
 /* modes bar */
@@ -887,6 +887,8 @@ header.mast .scope{display:none}
    <div class="mapn c-w7"><b>W7 · Human capital theory</b><span>المهارة رأس مال: عام ولا خاص، ومين يدفع، وإزاي التدريب يجيب عائد.</span></div>
    <div class="mapa">↓ وإزاي نخليهم متحفزين ونحتفظ بيهم؟</div>
    <div class="mapn c-w8"><b>W8 · Motivation &amp; benefits</b><span>نظريات التحفيز والعدالة، و Total Rewards، وتكلفة المزايا.</span></div>
+   <div class="mapa">↓ ومين بيحرّك الناس دي كلها؟</div>
+   <div class="mapn c-w10"><b>W10 · Leadership</b><span>مصادر القوة، ونظريات القيادة من الصفات للموقف، والذكاء العاطفي، والقيادة عبر الثقافات.</span></div>
   </div></div>
  </div>
 </div>
@@ -906,6 +908,7 @@ header.mast .scope{display:none}
   <button role="tab" data-t="drill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg><span>تدريب تفاعلي</span></button>
   <button role="tab" data-t="names"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span>فخ المسميات</span></button>
   <button role="tab" data-t="prac"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg><span>تدريب مقالي</span></button>
+  <button role="tab" data-t="w10" data-ch="w10"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></svg><span>W10 · القيادة</span></button>
   <button role="tab" data-t="case" data-ch="dl"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2"/></svg><span>حالة Delta</span></button>
   <button role="tab" data-t="rev"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg><span>Quiz سريع</span></button>
   <button role="tab" data-t="exams"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><span>امتحانات تجريبية</span></button>
@@ -927,6 +930,7 @@ header.mast .scope{display:none}
     <span class="chip">W5 · Employee Resourcing</span>
     <span class="chip">W7 · The Human Capital Theory</span>
     <span class="chip">W8 · Motivation and Benefits</span>
+    <span class="chip">W10 · Leadership</span>
     <span class="chip">Delta Group Case</span>
   </div>
   <div class="chsum"><div class="chs-l" id="chs-l"></div><div class="chs-b"><button class="btn" id="chg">غيّر الأسابيع</button><button class="btn" id="gls" aria-expanded="false" aria-controls="glossp">قاموس الاختصارات</button><button class="btn" id="thm">الوضع الغامق</button></div></div>
@@ -1797,6 +1801,287 @@ header.mast .scope{display:none}
 </section>
 
 <!-- ================= NAMES ================= -->
+<!-- ================= W10 ================= -->
+<section id="w10" hidden>
+  <div class="sh"><div class="ref">WEEK 10 · LEADERSHIP</div><h2>القيادة</h2></div>
+  <div class="board" id="bd_w10"></div>
+
+  <details class="theory" open><summary>نظري مختصر · يعني إيه قيادة؟</summary>
+    <div class="key"><b>Leadership (adapted from Yukl):</b><div class="ltr-line">The process of influencing others to understand and agree on what needs to be done, and how to do it effectively, while enabling individual and collective effort toward a shared goal.</div>يعني: القيادة عملية تأثير، مش منصب. أي حد يقدر يقود بلقب أو من غيره.</div>
+    <div class="grid g3">
+      <div class="card"><h4>1 · Influence</h4><p>بتشتغل بالإقناع والخبرة والإلهام، مش بالسلطة الرسمية بس.</p></div>
+      <div class="card"><h4>2 · Direction</h4><p>القائد بيوضّح الصورة وقت الغموض، ويحط رؤية، ويوجّه الناس والموارد لهدف واحد.</p></div>
+      <div class="card"><h4>3 · People-centred</h4><p>القيادة علاقة: بتحصل بين القائد والتابعين، جوه مجموعة، وفي سياق معيّن.</p></div>
+    </div>
+    <div class="grid g3">
+      <div class="card"><h4>Northouse</h4><p>عملية بيأثر فيها شخص على مجموعة علشان يحققوا هدف مشترك.</p><div class="arh">3 كلمات: process · influence · group goals</div></div>
+      <div class="card"><h4>Kotter (1990)</h4><p>القيادة = التعامل مع <b>التغيير</b>. الإدارة = التعامل مع <b>التعقيد</b>.</p></div>
+      <div class="card"><h4>Heifetz</h4><p>القيادة = تحريك الناس علشان يواجهوا تحديات صعبة ملهاش حل جاهز (adaptive challenges).</p></div>
+    </div>
+  </details>
+
+  <div class="blk">
+    <h3>مصادر القوة: French &amp; Raven (1959)</h3>
+    <div class="grid g2">
+      <div class="card"><h4>Positional power · من المنصب</h4>
+        <p><b>Legitimate:</b> سلطة رسمية من مكانك في الهيكل.</p>
+        <p><b>Reward:</b> تقدر تدّي مرتب أو ترقية أو تقدير أو شغل مرغوب.</p>
+        <p><b>Coercive:</b> تقدر تعاقب: جزاء، أو منع موارد، أو فصل.</p></div>
+      <div class="card"><h4>Personal power · من الشخص نفسه</h4>
+        <p><b>Expert:</b> معرفة أو مهارة متخصصة الناس محتاجاها وبتحترمها.</p>
+        <p><b>Referent:</b> إعجاب وتقدير: الناس عايزة تبقى زيك.</p>
+        <p><b>Information</b> (إضافة لاحقة، Raven 1965): التحكم في معلومات مهمة والوصول ليها.</p></div>
+    </div>
+    <div class="tbl"><table class="cmp2"><thead><tr><th>Power base</th><th>Typical result</th></tr></thead><tbody>
+      <tr><td>Expert · Referent (personal)</td><td>Commitment · التزام حقيقي</td></tr>
+      <tr><td>Legitimate · Reward</td><td>Compliance · تنفيذ بس</td></tr>
+      <tr><td>Coercive</td><td>Resistance · مقاومة</td></tr>
+    </tbody></table></div>
+    <div class="key"><b>Influence tactics (Yukl):</b> أكتر أساليب التأثير فاعلية: rational persuasion (إقناع بالمنطق)، و inspirational appeals (إلهام)، و consultation (استشارة). وأقلها: pressure (ضغط)، و appeals to authority (التحجج بالسلطة).</div>
+  </div>
+  <div class="tool"><h3>أنهي مصدر قوة؟</h3><div class="drill" id="dr_pow"></div></div>
+
+  <div class="blk">
+    <h3>القيادة ضد الإدارة (Kotter)</h3>
+    <div class="tbl"><table class="cmp2"><thead><tr><th></th><th>Management · coping with complexity</th><th>Leadership · coping with change</th></tr></thead><tbody>
+      <tr><td>Agenda</td><td>Planning &amp; budgeting: targets, steps, timelines, resources</td><td>Setting direction: vision and strategies to reach it</td></tr>
+      <tr><td>People</td><td>Organising &amp; staffing: structures, roles, delegation, systems</td><td>Aligning people: communicating direction, building coalitions</td></tr>
+      <tr><td>Execution</td><td>Controlling &amp; problem-solving: results vs plan</td><td>Motivating &amp; inspiring: values, needs, emotions</td></tr>
+      <tr><td>Outcome</td><td>Predictability, order, consistent results</td><td>Change, often dramatic and useful</td></tr>
+      <tr><td>Key question</td><td>How and when should this happen?</td><td>What should we be doing, and why?</td></tr>
+    </tbody></table></div>
+    <div class="grid g3">
+      <div class="card"><h4>Zaleznik (1977)</h4><p>المدير والقائد شخصيتين مختلفتين: المدير بيدوّر على النظام، والقائد بيستحمل الفوضى.</p></div>
+      <div class="card"><h4>Kotter (1990)</h4><p>نظامين مختلفين بس بيكمّلوا بعض، والشركة محتاجة الاتنين.</p></div>
+      <div class="card"><h4>Mintzberg</h4><p>الفصل بينهم مش مفيد: المدير الكويس بيقود، والقائد الكويس بيدير.</p></div>
+    </div>
+    <div class="trap"><b>Over-managed ≠ Over-led</b><span class="tar">شركة إدارة كتير وقيادة قليلة بتجمد (stagnate). وشركة قيادة كتير وإدارة قليلة بتبقى فوضى (chaotic).</span></div>
+  </div>
+
+  <div class="blk">
+    <h3>أساليب القيادة والإدارة</h3>
+    <div class="tbl"><table class="cmp2"><thead><tr><th>Style</th><th>Typical characteristics</th><th>Most appropriate when</th></tr></thead><tbody>
+      <tr><td>Autocratic / Directive</td><td>Centralized decisions, clear instructions, close control</td><td>Crisis, inexperienced staff, safety-critical or urgent work</td></tr>
+      <tr><td>Participative / Democratic</td><td>Consultation, employee voice, shared problem-solving</td><td>Knowledge workers, experienced teams, need for commitment and creativity</td></tr>
+      <tr><td>Transformational</td><td>Vision, inspiration, empowerment, innovation</td><td>Transformation, innovation, cultural change, growth</td></tr>
+      <tr><td>Transactional</td><td>Targets, KPIs, rewards, monitoring, consequences</td><td>Structured, routine operations; sales or production</td></tr>
+      <tr><td>Laissez-faire / Delegative</td><td>High autonomy, delegation, low intervention</td><td>Highly skilled, self-motivated professionals</td></tr>
+      <tr><td>Servant</td><td>Empathy, listening, development, trust</td><td>People-oriented cultures, professional services</td></tr>
+      <tr><td>Coaching</td><td>Continuous feedback, development plans, mentoring</td><td>Talent development, succession, high potentials</td></tr>
+      <tr><td>Bureaucratic</td><td>Rules, compliance, consistency, formal processes</td><td>Government, banking, healthcare, regulated or safety-sensitive work</td></tr>
+      <tr><td>Situational</td><td>Diagnoses and adapts direction and support</td><td>Employees at different levels of experience and capability</td></tr>
+      <tr><td>Charismatic</td><td>Strong personal influence, persuasion, enthusiasm</td><td>Start-ups, major change; risk of dependency on the leader</td></tr>
+    </tbody></table></div>
+    <div class="key"><b>الفكرة:</b> مفيش أسلوب صح دايماً. السياق التنظيمي بيحدد الأسلوب المناسب، والأسلوب بيأثر على تجربة الموظف وسلوكه، وده بيأثر على الأداء.</div>
+  </div>
+  <div class="tool"><h3>أنهي أسلوب قيادة يناسب الموقف؟</h3><div class="drill" id="dr_sty"></div></div>
+
+  <div class="blk">
+    <h3>تطوّر نظريات القيادة</h3>
+    <div id="fl_evo"></div>
+    <div class="key"><b>التحوّل الأساسي:</b> من القائد كبطل فردي، لقيادة كعلاقة وعملية مشتركة بتعتمد على السياق. وكل مرحلة جت ترد على عيوب اللي قبلها.</div>
+  </div>
+
+  <div class="blk">
+    <h3>Trait theory: القادة بيتولدوا ولا بيتصنعوا؟</h3>
+    <div class="grid g2">
+      <div class="card"><h4>صفات القائد</h4><ul class="pts"><li><b>Confidence:</b> ثقة في حكمه وقراراته</li><li><b>Integrity:</b> أمانة وثبات على القيم</li><li><b>Drive:</b> طموح وطاقة ومثابرة ومبادرة</li><li><b>Sociability:</b> دفء وسهولة في العلاقات</li><li><b>Cognitive ability:</b> ذكاء وحكم ومعرفة بالشغل</li></ul></div>
+      <div class="vz"><div class="vzt">Big Five &amp; leadership: correlation (Judge et al., 2002)</div><div class="hb2" id="bf_bars"></div></div>
+    </div>
+    <div class="grid g2">
+      <div class="card"><h4>الدليل</h4><p>الـ Big Five مع بعض ليهم ارتباط حوالي <b>.48</b> بالقيادة. والـ Extraversion أقوى مؤشر، خصوصاً لظهور القائد (leader emergence).</p></div>
+      <div class="card"><h4>العيوب</h4><p>مفيش قايمة صفات عالمية. الصفات بتتنبأ بمين هيظهر كقائد أكتر من مين هيبقى قائد فعّال، والسياق والسلوك مهمين بنفس القدر.</p></div>
+    </div>
+  </div>
+
+  <div class="blk">
+    <h3>Behavioural theories: القائد بيعمل إيه؟</h3>
+    <div class="grid g2">
+      <div class="card"><h4>Task-oriented</h4><p class="muted">Initiating structure (Ohio State) · Production-centred (Michigan)</p><ul class="pts"><li>بيحدد الأدوار والأهداف والمواعيد والمعايير</li><li>بينظم الشغل ويخطط ويجدول</li><li>بيتابع الأداء ويصلّح الانحراف</li><li>لو زاد: شغل جاف والروح المعنوية بتقل</li></ul></div>
+      <div class="card"><h4>People-oriented</h4><p class="muted">Consideration (Ohio State) · Employee-centred (Michigan)</p><ul class="pts"><li>بيبني ثقة واحترام ودفء</li><li>مهتم براحة الناس وتطويرهم</li><li>بيسمع ويستشير ويشجع الكلام المفتوح</li><li>لو زاد: الشغل مش منظم كفاية</li></ul></div>
+    </div>
+    <div class="key"><b>Judge, Piccolo &amp; Ilies (2004):</b> Consideration ارتباطها <b>.48</b> و Initiating structure ارتباطها <b>.29</b>. الاتنين مهمين: الـ consideration مرتبطة أكتر برضا التابعين وتحفيزهم، والـ initiating structure مرتبطة أكتر بأداء المجموعة والشركة.</div>
+  </div>
+
+  <div class="tool" id="gridTool">
+    <h3>Managerial Grid (Blake &amp; Mouton, 1964)</h3>
+    <div class="scen" id="mg_sc"><button data-s="11">مدير غايب</button><button data-s="91">إنتاج وبس</button><button data-s="19">الناس مبسوطة والنتايج ضعيفة</button><button data-s="55">نص نص</button><button data-s="99">فريق ملتزم ونتايج عالية</button></div>
+    <div class="lesson" id="mg_ls"></div>
+    <div class="viz3"><div class="vz"><div class="vzt">Concern for people (up) × Concern for results (right)</div><div id="mg_svg"></div></div><div class="kpis" id="mg_out"></div></div>
+  </div>
+
+  <div class="blk">
+    <h3>Fiedler's Contingency Model</h3>
+    <div class="key"><b>الفكرة:</b> أسلوب القائد <b>ثابت</b> مش بيتغير، والفاعلية بتيجي من إنك تطابق القائد مع الموقف، أو تغيّر الموقف نفسه.</div>
+    <div id="fl_fied"></div>
+    <div class="grid g3">
+      <div class="card"><h4>Leader-member relations</h4><p>ثقة واحترام التابعين للقائد. <b>أهم عامل.</b></p></div>
+      <div class="card"><h4>Task structure</h4><p>الشغل واضح قد إيه: إجراءات وأهداف قابلة للقياس.</p></div>
+      <div class="card"><h4>Position power</h4><p>سلطة رسمية: تعيين وفصل ومكافأة وجزاء وترقية.</p></div>
+    </div>
+  </div>
+  <div class="tool" id="fdTool">
+    <h3>Fiedler: أنهي قائد يناسب الموقف ده؟</h3>
+    <div class="scen" id="fd_sc"><button data-s="fav">موقف مريح جداً</button><button data-s="mid">موقف متوسط</button><button data-s="unf">موقف صعب جداً</button></div>
+    <div class="lesson" id="fd_ls"></div>
+    <div class="kpis" id="fd_out"></div>
+  </div>
+
+  <div class="blk">
+    <h3>Path-Goal Theory (House)</h3>
+    <div class="key"><b>الفكرة:</b> القائد بيمهّد الطريق علشان التابعين يوصلوا لأهدافهم: بيقدّم اللي ناقص في المهمة والفريق، ويشيل العوائق. <b>المعادلة:</b> سلوك القائد + خصائص التابع والمهمة ← تحفيز التابع ← أداء ورضا.</div>
+    <div class="grid g4">
+      <div class="card"><h4>1 · Directive</h4><p>بيقول المطلوب ويجدول ويدّي توجيه محدد.</p><div class="arh">مهام غامضة، موظفين قليلين الخبرة، أو اللي شايفين إن اللي بيحصل لهم بإيد غيرهم (external locus of control)</div></div>
+      <div class="card"><h4>2 · Supportive</h4><p>ودود وقريب ومهتم براحة التابعين.</p><div class="arh">مهام روتينية مرهقة أو مملة أو خطيرة</div></div>
+      <div class="card"><h4>3 · Participative</h4><p>بيستشير ويستخدم أفكارهم قبل القرار.</p><div class="arh">موظفين خبرة ومهتمين بالشغل، شايفين إنهم متحكمين في نتايجهم (internal locus of control)</div></div>
+      <div class="card"><h4>4 · Achievement-oriented</h4><p>بيحط أهداف صعبة ويبيّن ثقته فيهم.</p><div class="arh">مهام معقدة ومش متكررة، وموظفين عندهم رغبة عالية في الإنجاز</div></div>
+    </div>
+  </div>
+
+  <div class="tool" id="slTool">
+    <h3>Situational Leadership II (Hersey &amp; Blanchard)</h3>
+    <div class="scen" id="sl_sc"><button data-s="d1">خريج جديد متحمس</button><button data-s="d2">بعد 3 شهور اتحبط</button><button data-s="d3">فني شاطر بس متردد</button><button data-s="d4">خبير معتمد على نفسه</button><button data-s="dl">عمال خبرة على خط أوتوماتيك جديد</button></div>
+    <div class="lesson" id="sl_ls"></div>
+    <div class="viz3"><div class="vz"><div class="vzt">Supportive behaviour (up) × Directive behaviour (right)</div><div id="sl_grid"></div></div><div class="kpis" id="sl_out"></div></div>
+  </div>
+  <div class="blk">
+    <div class="grid g2">
+      <div class="card"><h4>إزاي تستخدمه</h4><ol class="steps"><li>شخّص الـ competence والـ commitment بتوع الموظف <b>في مهمة معيّنة</b>، مش الشخص ككل.</li><li>غيّر أسلوبك للأسلوب المناسب.</li><li>طوّر الناس من D1 لـ D4 وغيّر أسلوبك وهما بيكبروا.</li></ol></div>
+      <div class="card"><h4>النقد</h4><p>سهل ومنتشر جداً في التدريب، بس الدليل العلمي عليه مختلط، وفرض إن الـ D2 عنده commitment قليل عليه جدل.</p></div>
+    </div>
+  </div>
+  <div class="tool"><h3>الموظف ده في أنهي مستوى، وتستخدم معاه أنهي أسلوب؟</h3><div class="drill" id="dr_sl"></div></div>
+
+  <div class="blk">
+    <h3>نماذج الـ contingency في نظرة واحدة</h3>
+    <div class="tbl"><table class="cmp2"><thead><tr><th>Model</th><th>Key situational variable</th><th>Can leaders flex?</th><th>Practical implication</th></tr></thead><tbody>
+      <tr><td>Fiedler (1967)</td><td>Leader-member relations, task structure, position power</td><td>No, style is fixed</td><td>Match leaders to situations, or re-engineer the situation</td></tr>
+      <tr><td>Path-Goal (House)</td><td>Follower characteristics and task / environment</td><td>Yes</td><td>Supply what the task and team lack; remove obstacles</td></tr>
+      <tr><td>Situational (Hersey &amp; Blanchard)</td><td>Follower competence and commitment</td><td>Yes</td><td>Diagnose each person on each task, then adapt direction and support</td></tr>
+      <tr><td>Normative decision model (Vroom &amp; Yetton, 1973)</td><td>Decision quality, need for acceptance, time, information</td><td>Yes</td><td>Choose how much to involve the team: autocratic, consultative or group decision</td></tr>
+    </tbody></table></div>
+    <div class="key"><b>الخيط المشترك:</b> مفيش طريقة واحدة أحسن للقيادة. الفاعلية = التوافق بين سلوك القائد والموقف.</div>
+  </div>
+
+  <div class="blk">
+    <h3>Transactional ضد Transformational (Burns 1978، Bass 1985)</h3>
+    <div class="grid g2">
+      <div class="card"><h4>Transactional · مبنية على التبادل</h4><ul class="pts"><li><b>Contingent reward:</b> نتفق على الأهداف، وأكافئ لما تتحقق</li><li><b>Management by exception (active):</b> بيراقب الانحرافات ويصلّحها</li><li><b>Management by exception (passive):</b> بيتدخل بس لما المشكلة تكبر</li><li><b>أنسب مكان:</b> بيئات مستقرة وواضحة: تشغيل، مبيعات، إنتاج</li></ul></div>
+      <div class="card"><h4>Transformational · الـ 4 I's</h4><ul class="pts"><li><b>Idealised influence:</b> قدوة بيكسب الثقة والاحترام</li><li><b>Inspirational motivation:</b> رؤية مقنعة ومتفائلة</li><li><b>Intellectual stimulation:</b> بيتحدى الافتراضات ويشجع الإبداع</li><li><b>Individualised consideration:</b> بيعمل coaching و mentoring لكل واحد</li></ul></div>
+    </div>
+    <div class="grid g2">
+      <div class="vz"><div class="vzt">Full Range Leadership: overall validity (Judge &amp; Piccolo, 2004)</div><div class="hb2" id="fr_bars"></div></div>
+      <div class="card"><h4>Full Range Leadership (Bass &amp; Avolio)</h4><p>من الأكثر نشاطاً وفاعلية للأقل: Transformational ← Contingent reward ← MBE active ← MBE passive ← Laissez-faire.</p><div class="key"><b>الخلاصة:</b> الـ contingent reward تقريباً فعّالة زي الـ transformational. والقيادة السلبية (passive)، مش القيادة الحازمة، هي اللي بتعمل أكبر ضرر.</div></div>
+    </div>
+  </div>
+  <div class="tool"><h3>Transactional ولا Transformational؟</h3><div class="drill" id="dr_tt"></div></div>
+
+  <div class="blk">
+    <h3>LMX و Servant و Authentic</h3>
+    <div class="grid g2">
+      <div class="card"><h4>Leader-Member Exchange (LMX)</h4><p>القائد بيعمل علاقة بجودة مختلفة مع كل تابع.</p>
+        <p><b>In-group (high-quality):</b> ثقة واحترام والتزام متبادل، معلومات واستقلالية وشغل فيه تحدي أكتر، وأداء ورضا والتزام أعلى.</p>
+        <p><b>Out-group (low-quality):</b> العلاقة في حدود العقد بس، اهتمام وفرص تطوير أقل، ونية ترك وإحساس بالظلم أعلى.</p>
+        <div class="arh">دورة العلاقة (Graen &amp; Uhl-Bien، 1995): Stranger (رسمي ومصلحة شخصية) ← Acquaintance (اختبار وتبادل معلومات وموارد) ← Mature partnership (ثقة عالية ومصلحة مشتركة)</div>
+        <div class="key"><b>للمدير:</b> ادّي كل واحد في الفريق فرصة يبني علاقة كويسة معاك. الـ in-group والـ out-group من غير ضبط بيضروا العدالة والـ inclusion وتماسك الفريق.</div></div>
+      <div class="card"><h4>Servant Leadership (Greenleaf، 1970)</h4><p>القائد خادم الأول. الاختبار: هل اللي بيخدمهم بيكبروا كبشر؟</p>
+        <p><b>Spears' 10 characteristics:</b> Listening · Empathy · Healing · Awareness · Persuasion · Conceptualisation · Foresight · Stewardship · Commitment to growth · Building community</p>
+        <p class="muted">بيقوّي الناس ويبني قدراتهم بدل ما يركّز السيطرة فوق.</p>
+        <h4>Authentic Leadership (George 2003، Walumbwa 2008)</h4><p>القيادة من قيم حقيقية حتى تحت الضغط:</p>
+        <ol class="steps"><li><b>Self-awareness:</b> عارف نقط قوته وحدوده وقيمه</li><li><b>Relational transparency:</b> بيشارك أفكاره ومشاعره الحقيقية بشكل مناسب</li><li><b>Balanced processing:</b> بيوزن كل الأدلة حتى اللي ضده</li><li><b>Internalised moral perspective:</b> قيمه الداخلية بتوجهه مش الضغط الخارجي</li></ol></div>
+    </div>
+  </div>
+
+  <div class="blk">
+    <h3>Level 5 و Adaptive Leadership</h3>
+    <div class="grid g2">
+      <div class="card"><h4>Level 5 (Collins، 2001 · Good to Great)</h4><ol class="steps"><li>Highly Capable Individual: موهبة ومهارات وعادات كويسة</li><li>Contributing Team Member: بيشتغل كويس في فريق</li><li>Competent Manager: بينظم الناس والموارد</li><li>Effective Leader: بيخلق التزام برؤية</li><li><b>Level 5 Executive:</b> تواضع شخصي + إرادة مهنية قوية</li></ol><div class="key"><b>Window and mirror:</b> وقت النجاح بيبص من الشباك ويدّي الفضل لغيره، ووقت الفشل بيبص في المراية ويتحمل المسؤولية.</div></div>
+      <div class="card"><h4>Adaptive Leadership (Heifetz &amp; Laurie، 1997)</h4>
+        <div class="tbl"><table class="cmp2"><thead><tr><th></th><th>Technical challenge</th><th>Adaptive challenge</th></tr></thead><tbody>
+          <tr><td>Problem</td><td>Clearly defined</td><td>Requires learning to define</td></tr>
+          <tr><td>Solution</td><td>Known, expert-led</td><td>New values, beliefs, behaviours</td></tr>
+          <tr><td>Locus of work</td><td>Authority / experts</td><td>The people with the problem</td></tr>
+          <tr><td>Example</td><td>Implement a new ERP system</td><td>Shift to a customer-centric culture</td></tr>
+        </tbody></table></div>
+        <p class="muted">سلوكيات القائد: Get on the balcony (شوف الصورة من فوق) · حدّد التحدي الـ adaptive · نظّم الضغط · حافظ على التركيز · رجّع الشغل للناس · احمي الأصوات اللي من تحت.</p></div>
+    </div>
+  </div>
+  <div class="tool"><h3>التحدي ده Technical ولا Adaptive؟</h3><div class="drill" id="dr_ta"></div></div>
+
+  <div class="blk">
+    <h3>الذكاء العاطفي: Goleman (1998)</h3>
+    <div class="grid g3">
+      <div class="card"><h4>1 · Self-awareness</h4><p>تعرف مزاجك ومشاعرك ودوافعك وأثرها على غيرك.</p><div class="arh">ثقة بالنفس، تقييم واقعي لنفسك، تقدر تضحك على نفسك</div></div>
+      <div class="card"><h4>2 · Self-regulation</h4><p>تتحكم في الاندفاع أو توجّهه، وتفكر قبل ما تتصرف.</p><div class="arh">جدير بالثقة، مرتاح مع الغموض، منفتح على التغيير</div></div>
+      <div class="card"><h4>3 · Motivation</h4><p>شغف بالشغل لأسباب أكبر من الفلوس والمكانة.</p><div class="arh">رغبة قوية في الإنجاز، تفاؤل بعد الفشل، التزام</div></div>
+      <div class="card"><h4>4 · Empathy</h4><p>تفهم التركيبة العاطفية للناس.</p><div class="arh">تبني المواهب وتحتفظ بيها، حساسية للثقافات المختلفة</div></div>
+      <div class="card"><h4>5 · Social skill</h4><p>تدير العلاقات وتبني شبكات وتلاقي أرضية مشتركة.</p><div class="arh">تقود التغيير، مقنع، تبني فرق</div></div>
+      <div class="card"><h4>ليه مهم؟</h4><p>في المستويات العليا الـ EI هو أغلب الفرق بين النجوم والعاديين. المهارة الفنية والـ IQ "حد أدنى" بس. والـ EI بيتطور بالـ feedback والـ coaching والممارسة.</p></div>
+    </div>
+    <p class="muted">أول 3 = Managing yourself (إدارة نفسك). آخر 2 = Managing relationships (إدارة العلاقات).</p>
+  </div>
+
+  <div class="blk">
+    <h3>أساليب Goleman الستة (2000) وأثرها على المناخ</h3>
+    <div class="tbl"><table class="cmp2"><thead><tr><th>Style</th><th>In a phrase</th><th>Works best when</th><th>Climate</th></tr></thead><tbody>
+      <tr><td>Coercive</td><td>"Do what I tell you."</td><td>Crisis, turnaround, problem employees</td><td>Negative</td></tr>
+      <tr><td>Authoritative</td><td>"Come with me."</td><td>Change needs a new vision or clear direction</td><td>Most strongly positive</td></tr>
+      <tr><td>Affiliative</td><td>"People come first."</td><td>Healing rifts; motivating under stress</td><td>Positive</td></tr>
+      <tr><td>Democratic</td><td>"What do you think?"</td><td>Building buy-in; drawing on expertise</td><td>Positive</td></tr>
+      <tr><td>Pacesetting</td><td>"Do as I do, now."</td><td>Fast results from a skilled, motivated team</td><td>Negative</td></tr>
+      <tr><td>Coaching</td><td>"Try this."</td><td>Improving performance; long-term strengths</td><td>Positive</td></tr>
+    </tbody></table></div>
+    <div class="key"><b>الفكرة:</b> القادة اللي عندهم أحسن مناخ ونتايج بيستخدموا 4 أساليب أو أكتر، وبيبدّلوا بينهم بسهولة زي لاعب الجولف اللي بيختار المضرب المناسب.</div>
+  </div>
+  <div class="tool"><h3>أنهي أسلوب من أساليب Goleman؟</h3><div class="drill" id="dr_gs"></div></div>
+
+  <div class="blk">
+    <h3>القيادة عبر الثقافات: GLOBE (House et al.، 2004)</h3>
+    <p class="muted">62 مجتمع، وحوالي 17,000 مدير متوسط.</p>
+    <div class="tbl"><table class="cmp2"><thead><tr><th>Dimension</th><th>Meaning</th><th>Endorsed</th></tr></thead><tbody>
+      <tr><td>Charismatic / Value-based</td><td>Inspires, motivates, expects high performance based on core values</td><td>Universal +</td></tr>
+      <tr><td>Team-oriented</td><td>Builds teams and a common purpose</td><td>Universal +</td></tr>
+      <tr><td>Participative</td><td>Involves others in making and implementing decisions</td><td>Varies</td></tr>
+      <tr><td>Humane-oriented</td><td>Supportive, considerate, compassionate, generous</td><td>Varies</td></tr>
+      <tr><td>Autonomous</td><td>Independent, individualistic, self-centred</td><td>Varies</td></tr>
+      <tr><td>Self-protective</td><td>Status-conscious, face-saving, procedural</td><td>Mostly −</td></tr>
+    </tbody></table></div>
+    <div class="grid g2">
+      <div class="card"><h4>Middle East cluster (مصر، الكويت، المغرب، قطر، تركيا)</h4><ul class="pts"><li>الـ charismatic والـ team-oriented لسه مقبولين، بس أقل من باقي المجموعات</li><li>السلوكيات الـ self-protective (المكانة، حفظ ماء الوجه) مقبولة أكتر من أي مكان تاني</li><li>الـ participative قيمته أقل. العيلة والتسلسل الهرمي والعلاقات ليهم وزن كبير</li><li>Hofstede: مصر عندها power distance عالي (70)، فالسلطة الواضحة المرئية غالباً متوقعة</li></ul></div>
+      <div class="card"><h4>الدرس للقائد العالمي</h4><p>خلّي قيمك الأساسية ثابتة، وغيّر طريقة الاستشارة واتخاذ القرار وإظهار الاحترام حسب الثقافة.</p></div>
+    </div>
+  </div>
+
+  <div class="blk">
+    <h3>اختيار الأسلوب المناسب: تشخيص بـ 4 عوامل</h3>
+    <div class="tbl"><table class="cmp2"><thead><tr><th>Factor</th><th>Question</th><th>Points to</th></tr></thead><tbody>
+      <tr><td>The Task</td><td>Routine and well-defined, or novel and ambiguous? Urgent or safety-critical?</td><td>Routine → transactional, bureaucratic · Novel → participative, transformational</td></tr>
+      <tr><td>The Team</td><td>How competent, committed and experienced is each person on this task?</td><td>Low → directing, coaching · High → supporting, delegating</td></tr>
+      <tr><td>The Context</td><td>Stable or in crisis? What does the culture expect?</td><td>Crisis → directive, then authoritative · Change → transformational, adaptive</td></tr>
+      <tr><td>The Leader</td><td>My natural style, power bases, EI strengths and blind spots?</td><td>Widen the repertoire; build teams that complement your gaps</td></tr>
+    </tbody></table></div>
+  </div>
+
+  <div class="blk">
+    <h3>حالتين من المحاضرة</h3>
+    <div class="grid g2">
+      <div class="card"><h4>Satya Nadella · Microsoft (2014)</h4><p><b>الموقف:</b> الشركة فاتها الموبايل والبحث، وثقافتها منعزلة وفيها منافسة شديدة بين الأقسام.</p><p><b>اللي عمله:</b> صاغ الرسالة من جديد حوالين تمكين كل شخص، ونشر الـ growth mindset (من "know-it-all" لـ "learn-it-all")، وحط الـ empathy في المركز، وتحوّل للـ cloud واتشارك مع منافسين قدام.</p><div class="arh">النظريات: Transformational (رؤية جديدة و intellectual stimulation)، و EI (empathy و self-awareness)، و Adaptive (تغيير الثقافة تحدي adaptive). القيمة السوقية من حوالي 300 مليار دولار في 2014 لأكتر من 3 تريليون في 2024.</div></div>
+      <div class="card"><h4>Alan Mulally · Ford (2006)</h4><p><b>الموقف:</b> خسارة حوالي 12.7 مليار دولار، وعمليات إقليمية متفرقة، واقتراض حوالي 23.6 مليار برهن الأصول.</p><p><b>اللي عمله:</b> "One Ford" (فريق واحد، خطة واحدة، هدف واحد)، واجتماع Business Plan Review أسبوعي بألوان أحمر وأصفر وأخضر. لما أول مدير عرض "أحمر"، Mulally سقّف له، فبقى آمن إن المشاكل تطلع.</p><div class="arh">النظريات: Transactional (مؤشرات ومتابعة active ومحاسبة)، و Transformational (رؤية مشتركة)، و psychological safety. الشركة الوحيدة في ديترويت اللي ماخدتش دعم حكومي، ورجعت للربح في 2009.</div></div>
+    </div>
+  </div>
+
+  <div class="traps">
+    <div class="trap"><b>Leadership ≠ position</b><span class="tar">القيادة عملية تأثير. ممكن تقود من غير لقب، وممكن يكون معاك لقب ومش بتقود.</span></div>
+    <div class="trap"><b>Fiedler: style is fixed</b><span class="tar">عند Fiedler القائد مش بيغير أسلوبه: إمّا تغيّر القائد أو تغيّر الموقف. في Path-Goal و Situational القائد بيتكيّف.</span></div>
+    <div class="trap"><b>Diagnose per task, not per person</b><span class="tar">في Situational Leadership الموظف الخبير ممكن يبقى D1 أو D2 في مهمة جديدة عليه.</span></div>
+    <div class="trap"><b>Passive leadership does the most damage</b><span class="tar">الـ laissez-faire ارتباطها سالب (−.37)، والـ contingent reward فعّالة تقريباً زي الـ transformational.</span></div>
+    <div class="trap"><b>Traits predict emergence more than effectiveness</b><span class="tar">الصفات بتقول مين هيظهر كقائد، مش مين هيبقى فعّال.</span></div>
+    <div class="trap"><b>Coercive ≠ Authoritative (Goleman)</b><span class="tar">Coercive = "اعمل اللي بقولك عليه" ومناخه سلبي. Authoritative = "تعالى معايا" برؤية، وأكتر أسلوب مناخه إيجابي.</span></div>
+  </div>
+
+  <div class="blk"><h3>أسئلة بنمط الامتحان</h3><div class="grid g2" id="p_w10"></div></div>
+</section>
+
 <section id="names" hidden>
   <div class="sh"><div class="ref">CONFUSING PAIRS</div><h2>فخ المسميات</h2></div>
   <div class="blk"><h3 data-ck="nm_tbl">الأزواج اللي بتتلخبط</h3><div class="tbl"><table class="cmp2" id="nm_tbl"></table></div></div>
@@ -1808,7 +2093,7 @@ header.mast .scope{display:none}
   <div class="sh"><div class="ref">ESSAY PRACTICE</div><h2>تدريب مقالي: سؤال جديد كل مرة</h2></div>
   <div class="tool">
     <div class="scen">
-      <label class="sel">الأسبوع <select id="pr_wk"><option value="all">كل الأسابيع</option><option value="1">Week 1</option><option value="2">Week 2</option><option value="3">Week 3</option><option value="4">Week 4</option><option value="5">Week 5</option><option value="7">Week 7</option><option value="8">Week 8</option></select></label>
+      <label class="sel">الأسبوع <select id="pr_wk"><option value="all">كل الأسابيع</option><option value="1">Week 1</option><option value="2">Week 2</option><option value="3">Week 3</option><option value="4">Week 4</option><option value="5">Week 5</option><option value="7">Week 7</option><option value="8">Week 8</option><option value="10">Week 10</option></select></label>
       <label class="sel">التايمر <select id="pr_time"><option value="0">من غير</option><option value="8">8 دقايق</option><option value="12">12 دقيقة</option><option value="20">20 دقيقة</option></select></label>
       <button class="btn pri" id="pr_new">سؤال جديد</button>
       <span class="timer" id="pr_timer"></span>
@@ -1963,9 +2248,9 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const fmt=(x,d=0)=>{if(!isFinite(x))return "n/m";return x.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d})};
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 /* chosen weeks (start screen) */
-const CHK='mgt_ch_v1',WEEKS=['w1','w2','w3','w4','w5','w7','w8'];
+const CHK='mgt_ch_v1',WEEKS=['w1','w2','w3','w4','w5','w7','w8','w10'];
 let CH=new Set([...WEEKS,'dl']);try{const s=JSON.parse(store.get(CHK)||'null');if(Array.isArray(s)&&s.length)CH=new Set(s)}catch(e){}
-const TABCH={w1:'w1',w2:'w2',w3:'w3',w4:'w4',w5:'w5',w7:'w7',w8:'w8',case:'dl'};
+const TABCH={w1:'w1',w2:'w2',w3:'w3',w4:'w4',w5:'w5',w7:'w7',w8:'w8',w10:'w10',case:'dl'};
 const tabOn=t=>!TABCH[t]||CH.has(TABCH[t]);
 
 /* ---------- tabs ---------- */
@@ -2031,7 +2316,8 @@ board("bd_map",{t:"Managing People at Work",ar:"إدارة الأفراد في �
  {t:"W4 · Planning",ar:"التخطيط",l:["HRP process · 6 activities|العملية والأنشطة","Demand · Supply · Gap|الطلب والعرض","Succession · Challenges|التعاقب والتحديات"]},
  {t:"W5 · Resourcing",ar:"الاستقطاب",l:["Job analysis · JD · PS|تحليل الوظيفة","Sources · Channels|منين نجيب","Selection · Metrics · Legal|نختار ونقيس"]},
  {t:"W7 · Human capital",ar:"رأس المال البشري",l:["General vs Specific|Becker","Investment model|نقل التعلم","Signaling · Criticisms|النقاش"]},
- {t:"W8 · Motivation & Benefits",ar:"التحفيز والمزايا",l:["Content · Process|النظريات","Justice · Self-Determination|العدل والذات","Total Rewards · Cost metrics|المزايا والتكلفة"]}]},
+ {t:"W8 · Motivation & Benefits",ar:"التحفيز والمزايا",l:["Content · Process|النظريات","Justice · Self-Determination|العدل والذات","Total Rewards · Cost metrics|المزايا والتكلفة"]},
+ {t:"W10 · Leadership",ar:"القيادة",l:["Power · Leadership vs management|التأثير","Trait · Behaviour · Contingency|النظريات","Transformational · EI · GLOBE|المناهج الحديثة"]}]},
  `<span class="mk">Define</span><i>→</i><span class="mk">Explain</span><i>→</i><span class="mk">Example</span><i>→</i><span class="mk red">Apply</span>`,"map_board");
 flow("fl_chain",[["W1 · Managers","الأدوات اللي كل مدير بيستخدمها"],["W2 · Context","الظروف اللي بنشتغل فيها"],["W3 · Strategy","نربط الناس بأهداف الشركة"],["W4 · Planning","نحدد الأعداد والمهارات"],["W5 · Resourcing","نجيب الناس ونختارهم"]]);
 
@@ -2481,13 +2767,20 @@ const NMP=[
  ["W8","Procedural justice","Interactional justice","عدالة طريقة القرار، في مقابل عدالة المعاملة والاحترام"],
  ["W8","Distributive justice","Procedural justice","عدالة النتيجة، في مقابل عدالة الطريقة"],
  ["W8","Intrinsic","Extrinsic","من جوه وبيدوم، في مقابل من بره ولو زاد بيطفّي الداخلي"],
- ["W8","Utilization rate","Cost per beneficiary","مين بيستخدم من المستحقين، في مقابل التكلفة على كل مستخدم"]];
+ ["W8","Utilization rate","Cost per beneficiary","مين بيستخدم من المستحقين، في مقابل التكلفة على كل مستخدم"],
+ ["W10","Management","Leadership","التعامل مع التعقيد (تخطيط وتنظيم ورقابة)، في مقابل التعامل مع التغيير (اتجاه وتوحيد وإلهام)"],
+ ["W10","Positional power","Personal power","legitimate و reward و coercive من المنصب، في مقابل expert و referent من الشخص"],
+ ["W10","Fiedler","Situational Leadership","الأسلوب ثابت فغيّر القائد أو الموقف، في مقابل القائد بيغيّر أسلوبه حسب الموظف"],
+ ["W10","Transactional","Transformational","تبادل: هدف ومكافأة ومتابعة، في مقابل رؤية وإلهام وتطوير (4 I's)"],
+ ["W10","Coercive (Goleman)","Authoritative (Goleman)","\"اعمل اللي بقولك\" ومناخه سلبي، في مقابل \"تعالى معايا\" برؤية ومناخه أكتر إيجابية"],
+ ["W10","Technical challenge","Adaptive challenge","مشكلة واضحة وحلها عند الخبراء، في مقابل محتاجة قيم وسلوك جديد من الناس نفسهم"],
+ ["W10","In-group (LMX)","Out-group (LMX)","ثقة واستقلالية وفرص أكتر، في مقابل علاقة في حدود العقد ونية ترك أعلى"]];
 $("#nm_tbl").innerHTML=`<thead><tr><th>Week</th><th>A</th><th>B</th><th>الفرق</th></tr></thead><tbody>${NMP.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td class="arc">${r[3]}</td></tr>`).join("")}</tbody>`;
 
 (function(){
  const cards=NMP.map(r=>({k:r[0]+" · فرّق بين",f:r[1]+" vs "+r[2],b:`<b>${r[1]} · ${r[2]}</b><span>${r[3]}</span>`}));
  [["W1","SMART","Specific · Measurable · Achievable · Relevant · Time-bound"],["W1","SBI","Situation · Behavior · Impact"],["W1","Self-Determination Theory","Autonomy · Competence · Relatedness"],["W1","Delegation steps","Select → Clarify outcome → Grant authority → Check in → Credit & feedback"],["W3","VRIN","Valuable · Rare · Inimitable · Non-substitutable"],["W3","PESTLE","Political · Economic · Social · Technological · Legal · Environmental"],["W3","SHRM process","Analyze → Assess → Identify gaps → Formulate → Implement & evaluate"],["W4","HRP process","Review objectives → Forecast demand → Forecast supply → Analyze gap → Plans"],["W4","Succession","Identify → Assess → Develop → Ready"],["W5","Resourcing process","Job analysis → Attraction → Recruitment → Selection → Onboarding"]].forEach(c=>cards.push({k:c[0]+" · افتكر",f:c[1],b:`<b>${c[2]}</b>`}));
- const wkOf=c=>"w"+c.k.slice(1,2);let order=[],i=0,flip=false;
+ const wkOf=c=>"w"+c.k.split(" ")[0].slice(1);let order=[],i=0,flip=false;
  function pick(){order=cards.map((_,k)=>k).filter(k=>CH.has(wkOf(cards[k])));if(!order.length)order=cards.map((_,k)=>k);i=0;flip=false}pick();
  const box=$("#flash");box.innerHTML=`<div class="fc" tabindex="0" role="button" aria-label="اقلب الكارت"><div class="fcf"></div><div class="fcb" hidden></div></div><div class="fcbar"><button class="btn" id="fc_prev">السابق</button><span class="score" id="fc_n"></span><button class="btn" id="fc_flip">اقلب</button><button class="btn" id="fc_next">التالي</button><button class="btn" id="fc_sh">خلبط</button></div>`;
  const fc=box.querySelector(".fc"),ff=box.querySelector(".fcf"),fb=box.querySelector(".fcb");
@@ -2523,6 +2816,10 @@ $("#nm_tbl").innerHTML=`<thead><tr><th>Week</th><th>A</th><th>B</th><th>الفر
   [8,"Explain the three dimensions of organizational justice.",[["Distributive: outcomes",/distributive|outcome/],["Procedural: decision process",/procedural|process|transparen/],["Interactional: treatment",/interactional|respect|dignity|treat/],["Effect on motivation and trust",/trust|motivat|commit/]]],
   [8,"Describe the Total Rewards framework and how it connects to motivation theories.",[["Five components",/compensation|benefit|wellbeing|recognition|career/],["EVP",/value proposition|evp/],["Link to Maslow or Herzberg",/maslow|herzberg|hygiene/],["Link to Expectancy, Equity or SDT",/expectancy|equity|self.determination|autonomy/]]],
   [8,"Design a benefits program for blue-collar and white-collar employees under a fixed budget.",[["Core benefits for all",/all employees|core|medical|insurance/],["Differentiated by segment",/blue|white|segment|different/],["Equity / fairness justified",/equit|fair|justice/],["Measurement: turnover, utilization, cost",/turnover|utili[sz]ation|cost per|measure/]]],
+  [10,"Distinguish between leadership and management using Kotter's framework. Do organisations need both?",[["Management copes with complexity: planning, organising, controlling",/complex|plan|organi[sz]|control/],["Leadership copes with change: direction, aligning, motivating",/change|direction|align|inspir|motivat/],["The debate: Zaleznik, Kotter, Mintzberg",/zaleznik|mintzberg|complementar/],["Need both: over-managed stagnates, over-led becomes chaotic",/both|stagnat|chao/]]],
+  [10,"Explain French and Raven's bases of power and which ones build commitment.",[["Positional: legitimate, reward, coercive",/legitimate|reward|coercive/],["Personal: expert, referent",/expert|referent/],["Personal power builds commitment; coercive brings resistance",/commit|complian|resist/],["Effective influence tactics: rational persuasion, consultation",/persuasion|consult|inspiration/]]],
+  [10,"Compare Fiedler's contingency model with Hersey and Blanchard's Situational Leadership model.",[["Fiedler: LPC and fixed style",/lpc|fixed/],["Fiedler: relations, task structure, position power",/relation|task structure|position power|favourab/],["Situational: competence and commitment, D1–D4",/competence|commitment|d1|d2|develop/],["Situational: S1 directing to S4 delegating; leader flexes",/direct|coach|support|delegat|flex|adapt/]]],
+  [10,"Compare transactional and transformational leadership, using the Full Range model.",[["Transactional: contingent reward, management by exception",/contingent|exception|exchange/],["Transformational: the 4 I's",/idealised|idealized|inspiration|intellectual|individuali/],["Full Range: contingent reward nearly as effective; laissez-faire worst",/full range|laissez|passive/],["Effective leaders combine both (e.g. Mulally)",/both|combin|mulally|blend/]]],
   [5,"Evaluate six common recruitment channels.",[["Job boards",/job board/],["Referrals",/referral/],["Social media",/social/],["Agencies and campus",/agenc|campus/],["Internal postings",/internal/]]]];
  let cur=null,timer=null,left=0;
  function stop(){if(timer){clearInterval(timer);timer=null}}
@@ -2548,7 +2845,7 @@ $("#rev_tbl").innerHTML=`<thead><tr><th>Week</th><th>القائمة</th><th>ال
  ["W2","Grouping types","4","Functional · Divisional · Matrix · Flat"],["W2","Authority types","3","Hierarchical · Centralized · Decentralized"],["W2","Handy's cultures","4","Power · Role · Task · Person"],["W2","Environment layers","3","Organization · Task · Macro"],["W2","Life cycle stages","4","Start-up · Growth · Maturity · Decline/Renewal"],
  ["W3","HR strategy elements","3","Vertical fit · Horizontal fit · Sustainable advantage"],["W3","SHRM stages","5","Analyze · Assess · Identify gaps · Formulate · Implement"],["W3","VRIN","4","Valuable · Rare · Inimitable · Non-substitutable"],["W3","Enablers / Barriers","5 + 5","Sponsorship · Line of sight · Managers · Data · Communication"],
  ["W4","HRP characteristics","3","Forward-looking · Data-informed · Action-oriented"],["W4","HRP stages","5","Review · Demand · Supply · Gap · Plans"],["W4","HRP activities","6","Demand · Utilization · Current manpower · Supply · Reconciliation · Decisions"],["W4","Demand methods","4","Judgment · Trend · Ratio · Work study"],["W4","Succession steps","4","Identify · Assess · Develop · Ready"],["W4","Challenges","5","Uncertainty · Data · Skills · Budget · Competition"],
- ["W5","Resourcing steps","5","Job analysis · Attraction · Recruitment · Selection · Onboarding"],["W5","Channels","6","Job boards · Referrals · Social · Agencies · Campus · Internal"],["W5","Selection methods","4","Interviews · Psychometric · Assessment centres · Work samples"],["W5","Metrics","3","Time · Cost · Quality of hire"],["W7","Human capital thinkers","4","Smith · Schultz · Becker · Mincer"],["W7","Investment model stages","5","Investment · Capability · Application · Performance · Return"],["W7","Criticisms","5","Structural barriers · Perfect markets · Social capital · Credentialism · Hard to isolate cause"],["W7","HR implications","4","Invest in training · Target specific skills · Career growth · Retention"],["W8","Motivation dimensions","3","Direction · Intensity · Persistence"],["W8","Process theories","3","Expectancy · Equity · Goal-setting"],["W8","Justice dimensions","3","Distributive · Procedural · Interactional"],["W8","Self-Determination needs","3","Autonomy · Competence · Relatedness"],["W8","Total Rewards","5","Compensation · Benefits · Wellbeing · Recognition · Career development"],["W8","Benefit types","6","Financial · Health · Work-life · Development · Family · Recognition"],["W8","Flexible benefits stages","6","Analysis · Segmentation · Design · Financial evaluation · Communication · Monitoring"],["W8","Cost metrics","4","Cost per employee · Benefits-to-payroll · Utilization · Cost per beneficiary"],["W5","Legal & ethical","5","Equal opportunity · Non-discrimination · Privacy · Transparency · Defensible"]
+ ["W5","Resourcing steps","5","Job analysis · Attraction · Recruitment · Selection · Onboarding"],["W5","Channels","6","Job boards · Referrals · Social · Agencies · Campus · Internal"],["W5","Selection methods","4","Interviews · Psychometric · Assessment centres · Work samples"],["W5","Metrics","3","Time · Cost · Quality of hire"],["W7","Human capital thinkers","4","Smith · Schultz · Becker · Mincer"],["W7","Investment model stages","5","Investment · Capability · Application · Performance · Return"],["W7","Criticisms","5","Structural barriers · Perfect markets · Social capital · Credentialism · Hard to isolate cause"],["W7","HR implications","4","Invest in training · Target specific skills · Career growth · Retention"],["W8","Motivation dimensions","3","Direction · Intensity · Persistence"],["W8","Process theories","3","Expectancy · Equity · Goal-setting"],["W10","French & Raven power bases","5 (+1)","Legitimate · Reward · Coercive · Expert · Referent (+ Information)"],["W10","Fiedler's situational factors","3","Leader-member relations · Task structure · Position power"],["W10","Path-Goal behaviours","4","Directive · Supportive · Participative · Achievement-oriented"],["W10","Situational Leadership styles","4","S1 Directing · S2 Coaching · S3 Supporting · S4 Delegating"],["W10","Transformational 4 I's","4","Idealised influence · Inspirational motivation · Intellectual stimulation · Individualised consideration"],["W10","Goleman EI components","5","Self-awareness · Self-regulation · Motivation · Empathy · Social skill"],["W10","Goleman styles","6","Coercive · Authoritative · Affiliative · Democratic · Pacesetting · Coaching"],["W10","Authentic leadership","4","Self-awareness · Relational transparency · Balanced processing · Internalised moral perspective"],["W10","Style diagnostic factors","4","Task · Team · Context · Leader"],["W8","Justice dimensions","3","Distributive · Procedural · Interactional"],["W8","Self-Determination needs","3","Autonomy · Competence · Relatedness"],["W8","Total Rewards","5","Compensation · Benefits · Wellbeing · Recognition · Career development"],["W8","Benefit types","6","Financial · Health · Work-life · Development · Family · Recognition"],["W8","Flexible benefits stages","6","Analysis · Segmentation · Design · Financial evaluation · Communication · Monitoring"],["W8","Cost metrics","4","Cost per employee · Benefits-to-payroll · Utilization · Cost per beneficiary"],["W5","Legal & ethical","5","Equal opportunity · Non-discrimination · Privacy · Transparency · Defensible"]
 ].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td><b>${r[2]}</b></td><td>${r[3]}</td></tr>`).join("")}</tbody>`;
 
 (function(){
@@ -2592,8 +2889,14 @@ $("#rev_tbl").innerHTML=`<thead><tr><th>Week</th><th>القائمة</th><th>ال
   ["Self-Determination Theory's three needs are:",["Pay, security, growth","Autonomy, competence, relatedness","Direction, intensity, persistence","Effort, performance, reward"],1,"Deci & Ryan."],
   ["Which is NOT one of the five Total Rewards components?",["Recognition","Wellbeing","Job description","Career development"],2,"المكوّنات: compensation, benefits, wellbeing, recognition, career development."],
   ["Employees using a benefit ÷ eligible employees × 100 =",["Cost per beneficiary","Utilization rate","Benefits-to-payroll ratio","Cost per employee"],1,"Utilization rate."],
-  ["Low utilization of medical insurance means:",["It should be cancelled","Not necessarily low value: it is protection","Employees dislike it","It is too cheap"],1,"Low utilization ≠ low value في التأمين."]];
- const QW=i=>i<7?"w1":i<12?"w2":i<18?"w3":i<24?"w4":i<30?"w5":i<34?"w7":"w8";
+  ["Low utilization of medical insurance means:",["It should be cancelled","Not necessarily low value: it is protection","Employees dislike it","It is too cheap"],1,"Low utilization ≠ low value في التأمين."],
+  ["According to Kotter, leadership is mainly about coping with:",["Complexity","Change","Budgets","Rules"],1,"Management = complexity · Leadership = change."],
+  ["Which power base most often produces resistance?",["Expert","Referent","Coercive","Reward"],2,"Coercive ← resistance. Expert و referent ← commitment."],
+  ["In Fiedler's model, the leader's style is:",["Fixed, so match the leader to the situation","Changed for each follower","Always relationship-oriented","Chosen by the team"],0,"عند Fiedler الأسلوب ثابت."],
+  ["A capable but cautious employee (D3) needs which style?",["S1 Directing","S2 Coaching","S3 Supporting","S4 Delegating"],2,"D3 ← S3 Supporting: توجيه قليل ودعم عالي."],
+  ["Which has a negative relationship with leadership effectiveness?",["Contingent reward","Transformational","MBE – Active","Laissez-faire"],3,"Laissez-faire −.37: القيادة السلبية أسوأ حاجة."],
+  ["Goleman's style with the most positive effect on climate is:",["Coercive","Pacesetting","Authoritative","Democratic"],2,"Authoritative: \"Come with me.\""]];
+ const QW=i=>i<7?"w1":i<12?"w2":i<18?"w3":i<24?"w4":i<30?"w5":i<34?"w7":i<40?"w8":"w10";
  window.MGT_QN=ch=>Q.filter((_,i)=>QW(i)===ch).length;
  let ok=0,done=0,QV=[];
  function render(){ok=0;done=0;QV=Q.map((_,i)=>i).filter(i=>CH.has(QW(i)));$("#quiz").innerHTML=QV.map((i,n)=>[Q[i],i,n]).map(([q,i,n])=>`<div class="qq" data-i="${i}"><div class="qt"><i>Q${n+1}</i>${q[0]}</div><div class="os">${q[1].map((o,k)=>`<button data-k="${k}">${o}</button>`).join("")}</div><div class="ex" hidden>${q[3]}</div></div>`).join("");
@@ -2733,6 +3036,145 @@ problems("#p_w8",[
   ar:"4 معادلات خطوة بخطوة، وتوصية مبنية على معايير توزيع الميزانية."}
 ]);
 
+
+/* ================= W10 ================= */
+board("bd_w10",{t:"Leadership",ar:"القيادة",s:"a process of influence, not a position",k:"oval",c:[
+ {t:"Foundations",ar:"الأساسيات",l:["Definition · Influence|عملية تأثير","French & Raven|5 مصادر قوة","Leadership vs Management|Kotter"]},
+ {t:"Trait & Behavioural",ar:"الصفات والسلوك",l:["Traits · Big Five|مين بيظهر كقائد","Ohio State · Michigan|مهمة وناس","Managerial Grid|Blake & Mouton"]},
+ {t:"Contingency",ar:"حسب الموقف",l:["Fiedler|أسلوب ثابت","Path-Goal|القائد بيمهد الطريق","Situational II|S1–S4 · D1–D4","Vroom|قد إيه نشرك الفريق"]},
+ {t:"Modern & EI",ar:"المناهج الحديثة",l:["Transactional · Transformational|Full Range","LMX · Servant · Authentic|العلاقة والقيم","Level 5 · Adaptive|تواضع وتحديات جديدة","Goleman EI · 6 styles · GLOBE|الذكاء العاطفي والثقافة"]}]},
+ [["5","French & Raven","Legitimate · Reward · Coercive · Expert · Referent"],["4","Transformational I's","Idealised influence · Inspirational motivation · Intellectual stimulation · Individualised consideration"],["4","Situational styles","Directing · Coaching · Supporting · Delegating"],["6","Goleman styles","Coercive · Authoritative · Affiliative · Democratic · Pacesetting · Coaching"]],"w10_board");
+flow("fl_evo",[["Trait / Great Man","1900s–40s: مين القائد"],["Behavioural","1940s–60s: بيعمل إيه"],["Contingency","1960s–70s: إمتى السلوك ينفع"],["Transformational","1978–90s: إزاي بيلهم"],["Relational & Values","1990s–2000s: LMX، servant، authentic"],["Contemporary","2000s–: مشتركة، adaptive، عالمية"]]);
+flow("fl_fied",[["Identify style","LPC scale: بيوصف أقل زميل بيحب يشتغل معاه. High LPC = relationship. Low LPC = task"],["Assess favourability","العلاقة، وضوح المهمة، سلطة المنصب"],["Match","مريح جداً أو صعب جداً ← task. متوسط ← relationship"]]);
+(function(){
+ function dbar(lab,v,mx){const w=Math.abs(v)/mx*50;return `<div class="hr"><span class="hl">${lab}</span><span class="ht"><span class="hz" style="left:50%"></span><span class="hbar ${v<0?"cr":"cb"}" style="${v<0?`left:${50-w}%`:"left:50%"};width:${w}%"></span></span><span class="hv">${v>0?"+":""}${v.toFixed(2)}</span></div>`}
+ $("#bf_bars").innerHTML=[["Extraversion",.31],["Conscientiousness",.28],["Openness",.24],["Agreeableness",.08],["Neuroticism",-.24]].map(r=>dbar(r[0],r[1],.5)).join("");
+ $("#fr_bars").innerHTML=[["Transformational",.44],["Contingent reward",.39],["MBE – Active",.15],["Laissez-faire",-.37]].map(r=>dbar(r[0],r[1],.6)).join("");
+})();
+
+drill("#dr_pow",[
+ ["A senior engineer is followed because everyone knows she can fix any machine fault","E","معرفة ومهارة متخصصة = Expert."],
+ ["Staff obey the new plant manager simply because he holds the title","L","سلطة رسمية من المنصب = Legitimate."],
+ ["A supervisor threatens to cancel overtime for anyone who complains","C","التهديد بالعقاب = Coercive."],
+ ["Young engineers copy how a respected director speaks and behaves","F","إعجاب وتقليد = Referent."],
+ ["A manager promises the best performers a place in the leadership programme","R","مكافأة مرغوبة = Reward."],
+ ["Only the planning head sees the full production schedule, so everyone asks her","I","التحكم في معلومات مهمة = Information."]
+],[{k:"L",l:"Legitimate"},{k:"R",l:"Reward"},{k:"C",l:"Coercive"},{k:"E",l:"Expert"},{k:"F",l:"Referent"},{k:"I",l:"Information"}]);
+
+drill("#dr_sty",[
+ ["A fire breaks out on the production floor","A","أزمة وسلامة = Autocratic / Directive."],
+ ["A team of experienced engineers must design a new process","P","خبرة وتحتاج التزام وإبداع = Participative."],
+ ["A sales team with clear monthly targets and bonuses","T","أهداف و KPIs ومكافآت = Transactional."],
+ ["The company must change its whole culture to become customer-centric","F","تحوّل وتغيير ثقافة = Transformational."],
+ ["A group of senior researchers who manage their own projects","D","خبرة عالية ودافع ذاتي = Laissez-faire / Delegative."],
+ ["A bank branch where every step must follow regulations","B","بيئة منظمة بالقوانين = Bureaucratic."]
+],[{k:"A",l:"Autocratic"},{k:"P",l:"Participative"},{k:"T",l:"Transactional"},{k:"F",l:"Transformational"},{k:"D",l:"Delegative"},{k:"B",l:"Bureaucratic"}]);
+
+drill("#dr_sl",[
+ ["A new graduate, eager to learn, on her first week on the line","1","D1: competence قليلة و commitment عالي ← S1 Directing."],
+ ["A trainee after three months: has learned some skills but is frustrated by mistakes","2","D2: شوية competence و commitment قليل ← S2 Coaching."],
+ ["A capable technician who hesitates to lead a project alone","3","D3: competence عالية و commitment متذبذب ← S3 Supporting."],
+ ["An expert engineer who has run the line confidently for years","4","D4: competence و commitment عاليين ← S4 Delegating."],
+ ["An experienced operator, worried and losing confidence on a brand-new automated line","2","خبير بس في المهمة الجديدة competence قليلة و commitment نازل ← D2 ← S2 Coaching."]
+],[{k:"1",l:"S1 Directing"},{k:"2",l:"S2 Coaching"},{k:"3",l:"S3 Supporting"},{k:"4",l:"S4 Delegating"}]);
+
+drill("#dr_tt",[
+ ["Agrees targets with each salesperson and pays a bonus when they are met","T","Contingent reward = Transactional."],
+ ["Shares a compelling vision of where the plant will be in five years","F","Inspirational motivation = Transformational."],
+ ["Monitors defect reports daily and corrects deviations immediately","T","Management by exception (active) = Transactional."],
+ ["Challenges the team to question how things have always been done","F","Intellectual stimulation = Transformational."],
+ ["Meets each engineer monthly to coach them on their own development","F","Individualised consideration = Transformational."],
+ ["Steps in only when a problem has become serious","T","Management by exception (passive) = Transactional."]
+],[{k:"T",l:"Transactional"},{k:"F",l:"Transformational"}]);
+
+drill("#dr_ta",[
+ ["Installing a new ERP system","T","مشكلة واضحة وحلها معروف عند الخبراء = Technical."],
+ ["Moving the company to a customer-centric culture","A","محتاجة قيم وسلوك جديد = Adaptive."],
+ ["Replacing a broken conveyor motor","T","Technical."],
+ ["Getting managers to share problems openly instead of hiding them","A","تغيير سلوك وثقافة = Adaptive."],
+ ["Changing the payroll software provider","T","Technical."]
+],[{k:"T",l:"Technical"},{k:"A",l:"Adaptive"}]);
+
+drill("#dr_gs",[
+ ["\"Come with me.\" The leader mobilises people toward a new vision","A","Authoritative: أكتر أسلوب مناخه إيجابي."],
+ ["\"Do what I tell you.\" during a turnaround","C","Coercive: للأزمات، ومناخه سلبي."],
+ ["\"What do you think?\" to build buy-in","D","Democratic."],
+ ["\"People come first.\" after a conflict split the team","F","Affiliative: بيلم الشمل."],
+ ["\"Do as I do, now.\" with a highly skilled team","P","Pacesetting: نتايج سريعة بس مناخه سلبي."],
+ ["\"Try this.\" to develop long-term strengths","H","Coaching."]
+],[{k:"C",l:"Coercive"},{k:"A",l:"Authoritative"},{k:"F",l:"Affiliative"},{k:"D",l:"Democratic"},{k:"P",l:"Pacesetting"},{k:"H",l:"Coaching"}]);
+
+/* Managerial Grid tool */
+(function(){
+ const S={
+  "11":{x:1,y:1,n:"Impoverished (1,1)",l:"<b>مدير غايب:</b> أقل مجهود على الناس وعلى النتايج. ده عملياً غياب للقيادة."},
+  "91":{x:9,y:1,n:"Authority-Compliance (9,1)",l:"<b>إنتاج وبس:</b> بينظم الشغل بحيث العنصر البشري مايأثرش. الكفاءة عالية على المدى القصير، بس الروح المعنوية بتقع."},
+  "19":{x:1,y:9,n:"Country Club (1,9)",l:"<b>الناس مبسوطة والنتايج ضعيفة:</b> الاهتمام باحتياجات الناس بيعمل جو ودود ومريح، بس النتايج ممكن تعاني."},
+  "55":{x:5,y:5,n:"Middle of the Road (5,5)",l:"<b>نص نص:</b> بيوازن بين الإنتاج والروح المعنوية عند مستوى \"مقبول\". حل وسط مش تميّز."},
+  "99":{x:9,y:9,n:"Team Management (9,9)",l:"<b>فريق ملتزم ونتايج عالية:</b> الشغل بيخلص بناس ملتزمة ليها مصلحة مشتركة. Blake &amp; Mouton شافوه أفعل أسلوب."}};
+ function go(k){const s=S[k];press("#mg_sc",k);$("#mg_ls").innerHTML=s.l;const c=v=>30+(v-1)*25;
+  let g='';for(let i=1;i<=9;i++){g+=`<line x1="${c(i)}" y1="${c(1)}" x2="${c(i)}" y2="${c(9)}" class="st-rule"/><line x1="${c(1)}" y1="${c(i)}" x2="${c(9)}" y2="${c(i)}" class="st-rule"/>`}
+  const pts=Object.entries(S).map(([kk,p])=>`<circle cx="${c(p.x)}" cy="${c(10-p.y)}" r="${kk===k?11:5}" style="fill:${kk===k?"var(--blue)":"var(--ink-2)"};opacity:${kk===k?1:.45}"/>`).join('');
+  $("#mg_svg").innerHTML=`<div class="svgbox"><svg viewBox="0 0 260 260" role="img" aria-label="Managerial grid">${g}${pts}<text x="130" y="254" text-anchor="middle" class="t-ink2">Concern for results →</text><text x="12" y="130" text-anchor="middle" class="t-ink2" transform="rotate(-90 12 130)">Concern for people →</text></svg></div>`;
+  $("#mg_out").innerHTML=kpi("Style",s.n)+kpi("Concern for results",s.x+" / 9")+kpi("Concern for people",s.y+" / 9")}
+ $$("#mg_sc button").forEach(b=>b.onclick=()=>go(b.dataset.s));go("55");
+})();
+
+/* Fiedler tool */
+(function(){
+ const S={
+  fav:{r:"Good",t:"High",p:"Strong",f:"Highly favourable",b:"Task-oriented (low LPC)",l:"<b>موقف مريح جداً:</b> مشرف محبوب، والشغل واضح بإجراءات، ومعاه صلاحيات كاملة. هنا القائد الـ task-oriented بيحقق أحسن أداء: الناس مستعدة وكل اللي محتاجينه إن الشغل يتنظم."},
+  mid:{r:"Mixed",t:"High",p:"Weak",f:"Moderately favourable",b:"Relationship-oriented (high LPC)",l:"<b>موقف متوسط:</b> مدير جديد علاقته بالفريق لسه متوسطة، والشغل واضح بس صلاحياته محدودة. هنا القائد الـ relationship-oriented أحسن: محتاج يكسب ثقة الناس."},
+  unf:{r:"Poor",t:"Low",p:"Weak",f:"Highly unfavourable",b:"Task-oriented (low LPC)",l:"<b>موقف صعب جداً:</b> الفريق مش واثق في المدير، والمشروع جديد ومش واضح، ومفيش صلاحيات. هنا برضه الـ task-oriented أحسن: محتاج حد ينظم الفوضى بسرعة. ولو الأسلوب مش مناسب، Fiedler بيقول غيّر القائد أو غيّر الموقف."}};
+ function go(k){const s=S[k];press("#fd_sc",k);$("#fd_ls").innerHTML=s.l;
+  $("#fd_out").innerHTML=kpi("Leader-member relations",s.r)+kpi("Task structure",s.t)+kpi("Position power",s.p)+kpi("Favourability",s.f)+kpi("Best leader",`<span style="color:var(--blue)">${s.b}</span>`)}
+ $$("#fd_sc button").forEach(b=>b.onclick=()=>go(b.dataset.s));go("fav");
+})();
+
+/* Situational Leadership II tool */
+(function(){
+ const Q={S1:["S1 Directing","High direction, low support","D1 · Enthusiastic beginner"],S2:["S2 Coaching","High direction, high support","D2 · Disillusioned learner"],S3:["S3 Supporting","Low direction, high support","D3 · Capable but cautious"],S4:["S4 Delegating","Low direction, low support","D4 · Self-reliant achiever"]};
+ const S={
+  d1:{q:"S1",c:"Low",m:"High",l:"<b>خريج جديد متحمس:</b> مهارته في المهمة لسه قليلة بس حماسه عالي (D1). محتاج <b>Directing</b>: أهداف واضحة وخطوات ومتابعة قريبة."},
+  d2:{q:"S2",c:"Some",m:"Low",l:"<b>بعد 3 شهور اتحبط:</b> اتعلم شوية بس الأخطاء حبطته (D2). محتاج <b>Coaching</b>: اشرح القرارات، واسمع أسئلته، وامدح التقدم، ولسه وجّه بوضوح."},
+  d3:{q:"S3",c:"Moderate–high",m:"Variable",l:"<b>فني شاطر بس متردد:</b> قادر بس مش واثق يمسك لوحده (D3). محتاج <b>Supporting</b>: توجيه أقل ودعم أكتر: اسمع وسهّل وابني ثقته."},
+  d4:{q:"S4",c:"High",m:"High",l:"<b>خبير معتمد على نفسه:</b> مهارة والتزام عاليين (D4). محتاج <b>Delegating</b>: سلّمه المسؤولية والقرار."},
+  dl:{q:"S2",c:"Low on this task",m:"Dropping",l:"<b>عمال خبرة على خط أوتوماتيك جديد:</b> خبرا في الشغل عموماً، بس <b>في المهمة الجديدة</b> مهارتهم قليلة، وغالباً قلقانين من الأتمتة فالالتزام بينزل (D2). محتاجين <b>Coaching</b>: توجيه واضح على الخط الجديد مع شرح ليه ودعم وطمأنة. وكل ما مهارتهم تكبر تتحرك لـ Supporting وبعدين Delegating."}};
+ function go(k){const s=S[k];press("#sl_sc",k);$("#sl_ls").innerHTML=s.l;
+  const cell=q=>`<div style="border-radius:12px;padding:10px;border:2px solid ${q===s.q?"var(--blue)":"var(--rule)"};background:${q===s.q?"var(--blue-soft)":"var(--card)"};display:grid;gap:2px"><b>${Q[q][0]}</b><span class="muted" style="font-size:.78rem">${Q[q][1]}</span><span style="font-size:.78rem;font-weight:700">${Q[q][2]}</span></div>`;
+  $("#sl_grid").innerHTML=`<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;direction:ltr">${cell("S3")}${cell("S2")}${cell("S4")}${cell("S1")}</div>`;
+  $("#sl_out").innerHTML=kpi("Competence on this task",s.c)+kpi("Commitment",s.m)+kpi("Development level",Q[s.q][2].split(" · ")[0])+kpi("Style",`<span style="color:var(--blue)">${Q[s.q][0]}</span>`)}
+ $$("#sl_sc button").forEach(b=>b.onclick=()=>go(b.dataset.s));go("d1");
+})();
+
+problems("#p_w10",[
+ {t:"القيادة ضد الإدارة",tag:"Essay",
+  q:"Distinguish between leadership and management. Do organisations need both? Use Kotter's framework.",
+  s:["التعريف: القيادة عملية تأثير مش منصب.","Kotter: الإدارة = التعامل مع التعقيد (تخطيط وميزانية، تنظيم وتعيين، رقابة)، والقيادة = التعامل مع التغيير (اتجاه، توحيد الناس، تحفيز وإلهام).","النتيجة: الإدارة بتجيب انتظام، والقيادة بتجيب تغيير.","النقاش: Zaleznik (شخصيتين مختلفتين) ضد Mintzberg (الفصل مش مفيد).","الخلاصة: محتاجين الاتنين: over-managed بتجمد، و over-led بتبقى فوضى."],
+  a:"<p>Leadership is a process of influencing others toward a shared goal; it is not the same as holding a position. Kotter (1990) argues that management copes with complexity: planning and budgeting, organising and staffing, and controlling and problem-solving, which produce predictability and order. Leadership copes with change: setting direction, aligning people around it, and motivating and inspiring them, which produces change.</p><p>Zaleznik saw managers and leaders as different personalities, but Kotter treats them as distinct, complementary systems, and Mintzberg argues that separating them is unhelpful because good managers lead and good leaders manage. Organisations need both: over-managed and under-led organisations stagnate, while over-led and under-managed ones become chaotic.</p>",
+  ar:"تعريف، ومقارنة Kotter، والنقاش، وإن الشركة محتاجة الاتنين."},
+ {t:"مصادر القوة",tag:"Short answer",
+  q:"Explain French and Raven's bases of power. Which bases build commitment rather than compliance, and why does this matter for a manager?",
+  s:["Positional: legitimate و reward و coercive.","Personal: expert و referent (و information كإضافة).","Expert و referent ← commitment. Legitimate و reward ← compliance. Coercive ← resistance.","الأهمية: المدير الجديد محتاج يبني قوة شخصية، ويستخدم rational persuasion و consultation مش ضغط."],
+  a:"<p>French and Raven identified five bases of power. Positional power comes with the role: legitimate power (formal authority), reward power (the ability to give pay, promotion or recognition) and coercive power (the ability to punish). Personal power comes with the individual: expert power (specialised knowledge) and referent power (admiration and identification). Raven later added information power.</p><p>Personal power, expert and referent, tends to build genuine commitment; legitimate and reward power usually produce compliance; and coercive power often produces resistance. A manager who relies only on the title gets minimum effort, so effective managers build expertise and trust and use the most effective influence tactics, rational persuasion, inspirational appeals and consultation, rather than pressure.</p>",
+  ar:"الخمس مصادر، وأنهي بيجيب التزام، والأثر على المدير."},
+ {t:"Situational Leadership",tag:"Application",
+  q:"Experienced operators must learn a new automated packaging line. Using Hersey and Blanchard's Situational Leadership model, recommend a leadership style for their supervisors and explain how it should change over time.",
+  s:["الفكرة: الأسلوب حسب development level الموظف في مهمة معيّنة.","التشخيص: خبرا عموماً بس في المهمة الجديدة competence قليلة، والقلق من الأتمتة بينزّل الـ commitment ← D2.","التوصية: S2 Coaching: توجيه عالي ودعم عالي.","التطور: S3 Supporting ثم S4 Delegating.","نقد صغير: الدليل العلمي مختلط."],
+  a:"<p>Situational Leadership II says the right style depends on the follower's development level, their competence and commitment, for a specific task rather than overall. These operators are experienced, but on the new automated line their competence is low, and worry about automation is likely to reduce their commitment. That places them at D2, the disillusioned learner.</p><p>Supervisors should use <b>S2 Coaching</b>: high directive behaviour (clear instructions, demonstrations and close follow-up on the new equipment) combined with high supportive behaviour (explaining decisions, inviting questions, praising progress and reassuring people about their future). Directing alone would demotivate experienced staff, and delegating would be premature. As competence grows, supervisors should move to S3 Supporting and then S4 Delegating. The model is intuitive and widely used, although its empirical support is mixed.</p>",
+  ar:"التشخيص D2 والتوصية S2 Coaching، وبعدين Supporting و Delegating."},
+ {t:"Transactional و Transformational",tag:"Essay",
+  q:"Compare transactional and transformational leadership. Using the Alan Mulally case at Ford, explain why effective leaders often combine both.",
+  s:["Transactional: contingent reward و management by exception (active و passive).","Transformational: الـ 4 I's.","Full Range: الـ contingent reward فعّالة تقريباً زي الـ transformational، والـ laissez-faire أسوأ حاجة.","Mulally: Business Plan Review أسبوعي بالألوان = transactional. One Ford = transformational. التسقيف للأحمر = psychological safety."],
+  a:"<p>Transactional leadership motivates through a clear exchange: contingent reward (agreeing goals and rewarding their achievement) and management by exception, either active (monitoring and correcting deviations) or passive (intervening only when problems become serious). Transformational leadership raises followers' motivation beyond self-interest through the four I's: idealised influence, inspirational motivation, intellectual stimulation and individualised consideration.</p><p>The Full Range model shows that contingent reward is almost as effective as transformational leadership, while passive leadership does the most damage, so the two styles complement each other. Alan Mulally combined them at Ford: the weekly Business Plan Review, with every executive colour-coding metrics red, yellow or green, provided transactional discipline, active monitoring and accountability, while “One Ford” (one team, one plan, one goal) supplied a transformational shared vision. By applauding the first “red”, he built psychological safety, so problems surfaced early. Ford was the only Detroit automaker to avoid a government bailout and returned to profit in 2009.</p>",
+  ar:"المقارنة، و Full Range، ومثال Mulally بيجمع الاتنين."},
+ {t:"الذكاء العاطفي وأساليب Goleman",tag:"Short answer",
+  q:"Explain Goleman's five components of emotional intelligence and how they relate to his six leadership styles.",
+  s:["الخمس مكوّنات: self-awareness و self-regulation و motivation (إدارة النفس) و empathy و social skill (إدارة العلاقات).","EI هو الفرق عند المستويات العليا، والـ IQ والمهارة الفنية حد أدنى.","الستة أساليب ومناخها: authoritative الأكتر إيجابية، و coercive و pacesetting سلبيين.","القادة الأحسن بيستخدموا 4 أساليب أو أكتر، والـ EI هو اللي بيسمح بالمرونة دي."],
+  a:"<p>Goleman's emotional intelligence has five components. Self-awareness, self-regulation and motivation concern managing yourself; empathy and social skill concern managing relationships. Goleman found that at senior levels EI accounted for most of the difference between star and average performers, while technical skill and IQ act as threshold capabilities. EI can be developed through feedback, coaching and practice.</p><p>His six styles each draw on different EI competencies: coercive (“Do what I tell you”), authoritative (“Come with me”), affiliative (“People come first”), democratic (“What do you think?”), pacesetting (“Do as I do, now”) and coaching (“Try this”). Authoritative has the most positive effect on climate, while coercive and pacesetting are negative. Leaders with the best results use four or more styles and switch between them, and EI is what allows that flexibility.</p>",
+  ar:"الخمس مكوّنات، والستة أساليب ومناخها، والربط بينهم."}
+]);
+
 /* ===== fit wide diagrams ===== */
 function fitBoards(){$$(".board").forEach(b=>{b.classList.remove("cols");if(innerWidth<=600)return;const sc=b.querySelector(".bscroll");if(sc&&sc.clientWidth>0&&sc.scrollWidth>sc.clientWidth+2)b.classList.add("cols")})}
 addEventListener("resize",()=>requestAnimationFrame(fitBoards));
@@ -2742,8 +3184,8 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitBoards);fit
 
 /* ===== PROGRESS CHECKLIST ===== */
 (function(){
-const BUD={map:4,w1:12,w2:12,w3:12,w4:12,w5:12,w7:11,w8:13,names:4,prac:4,case:2,rev:2,sheet:2};
-const SECCH={w1:"w1",w2:"w2",w3:"w3",w4:"w4",w5:"w5",w7:"w7",w8:"w8",case:"dl"};
+const BUD={map:4,w1:12,w2:12,w3:12,w4:12,w5:12,w7:11,w8:13,w10:13,names:4,prac:4,case:2,rev:2,sheet:2};
+const SECCH={w1:"w1",w2:"w2",w3:"w3",w4:"w4",w5:"w5",w7:"w7",w8:"w8",w10:"w10",case:"dl"};
 const on=s=>!SECCH[s]||CH.has(SECCH[s]);
 const KEY="mgt_prog_v2";let done=new Set();
 try{done=new Set(JSON.parse(store.get(KEY)||"[]"))}catch(e){}
@@ -2960,6 +3402,35 @@ const DR=[
 {id:'w8i',ch:'w8',k:'pts',q:'Name the four benefits cost metrics and give each formula.',
  p:[['Benefits cost per employee = total benefits cost ÷ employees',/per employee/],['Benefits-to-payroll ratio = benefits ÷ payroll × 100',/payroll/],['Utilization rate = users ÷ eligible × 100',/utili[sz]ation|eligible/],['Cost per beneficiary = program cost ÷ users',/beneficiar/]],
  sol:'<p>Benefits cost per employee = total benefits cost ÷ number of employees. Benefits-to-payroll ratio = total benefits cost ÷ total payroll × 100. Utilization rate = employees using a benefit ÷ eligible employees × 100. Cost per beneficiary = program cost ÷ employees using the benefit.</p>'}
+,
+/* ---- W10 ---- */
+{id:'w10a',ch:'w10',pre:1,k:'mc',q:'According to Kotter (1990), management copes with complexity. Leadership copes with:',o:['Budgets','Change','Rules and procedures','Staffing'],ok:1,
+ om:['الميزانية والتخطيط شغل الـ management.','','القواعد والإجراءات بتجيب انتظام = management.','التنظيم والتعيين شغل الـ management.'],
+ sol:'Management = complexity (planning, organising, controlling). Leadership = change (direction, aligning, inspiring). Organisations need both.'},
+{id:'w10b',ch:'w10',pre:1,k:'mc',q:'Employees follow a senior engineer because she can solve problems nobody else can. Her power base is:',o:['Legitimate','Coercive','Expert','Reward'],ok:2,
+ om:['Legitimate = سلطة المنصب، وهي بيتّبعوها عشان معرفتها.','Coercive = العقاب.','','Reward = إنها تقدر تكافئ.'],
+ sol:'Expert power is personal power; it tends to build commitment rather than mere compliance.'},
+{id:'w10c',ch:'w10',pre:1,k:'mc',q:'A new graduate is eager but has little skill on the task. Under Situational Leadership II, the best style is:',o:['S1 Directing','S2 Coaching','S3 Supporting','S4 Delegating'],ok:0,
+ om:['','Coaching لـ D2: اتعلم شوية بس اتحبط. هنا الحماس لسه عالي.','Supporting لـ D3: قادر بس متردد.','Delegating لـ D4: خبير وملتزم.'],
+ sol:'D1 enthusiastic beginner (low competence, high commitment) → S1 Directing: clear goals, steps and close follow-up.'},
+{id:'w10d',ch:'w10',k:'mc',q:'In Fiedler\'s contingency model, which statement is correct?',o:['Leaders easily change their style for each situation','The leader\'s style is fixed, so match the leader to the situation or change the situation','Relationship-oriented leaders are always best','Favourability depends only on the leader\'s personality'],ok:1,
+ om:['ده منطق Path-Goal و Situational، مش Fiedler.','','الـ relationship-oriented أحسن في المواقف المتوسطة بس.','الـ favourability من 3 عوامل: العلاقة، وضوح المهمة، سلطة المنصب.'],
+ sol:'Fiedler: LPC identifies a fixed style. Highly favourable or highly unfavourable → task-oriented; moderately favourable → relationship-oriented.'},
+{id:'w10e',ch:'w10',k:'mc',q:'"Agrees targets with each salesperson and pays a bonus when they are met." This is:',o:['Contingent reward (transactional)','Inspirational motivation (transformational)','Laissez-faire','Individualised consideration'],ok:0,
+ om:['','الإلهام = رؤية مقنعة، مش مكافأة مقابل هدف.','Laissez-faire = غياب القيادة.','Individualised consideration = coaching لكل واحد.'],
+ sol:'Contingent reward is transactional, and in the Full Range model it is almost as effective as transformational leadership (.39 vs .44).'},
+{id:'w10f',ch:'w10',k:'mc',q:'Which Goleman style is described as "Come with me" and has the most positive effect on climate?',o:['Coercive','Pacesetting','Authoritative','Affiliative'],ok:2,
+ om:['Coercive = "Do what I tell you" ومناخه سلبي.','Pacesetting = "Do as I do, now" ومناخه سلبي.','','Affiliative = "People come first".'],
+ sol:'Authoritative mobilises people toward a vision. The best leaders use four or more styles.'},
+{id:'w10g',ch:'w10',k:'mc',q:'Moving a company to a customer-centric culture is, in Heifetz\'s terms, a(n):',o:['Technical challenge','Adaptive challenge','Transactional challenge','Bureaucratic challenge'],ok:1,
+ om:['Technical = مشكلة واضحة وحلها معروف، زي تركيب ERP.','','مش من تقسيم Heifetz.','مش من تقسيم Heifetz.'],
+ sol:'Adaptive challenges need new values, beliefs and behaviours, and the work belongs to the people with the problem.'},
+{id:'w10h',ch:'w10',k:'pts',q:'Explain French and Raven\'s five bases of power and the typical outcome of each.',
+ p:[['Legitimate: formal authority from position',/legitimate/],['Reward: ability to give rewards',/reward/],['Coercive: ability to punish, brings resistance',/coerci|punish/],['Expert: specialised knowledge',/expert/],['Referent: admiration and identification',/referent|admir/],['Personal power builds commitment; positional power gets compliance',/commit|complian/]],
+ sol:'<p>Positional power comes with the role: legitimate (formal authority), reward (pay, promotion, recognition) and coercive (the ability to punish). Personal power comes with the person: expert (specialised knowledge) and referent (admiration and identification); information power was added later. Expert and referent power tend to build commitment, legitimate and reward power usually produce compliance, and coercive power often produces resistance.</p>'},
+{id:'w10i',ch:'w10',k:'pts',q:'Describe the four transformational "I\'s" and how they differ from transactional leadership.',
+ p:[['Idealised influence',/ideali[sz]ed|role model/],['Inspirational motivation',/inspiration/],['Intellectual stimulation',/intellectual/],['Individualised consideration',/individuali[sz]ed|coach|mentor/],['Transactional = exchange: contingent reward, management by exception',/transactional|exchange|contingent|exception/]],
+ sol:'<p>Transformational leaders raise motivation beyond self-interest through idealised influence (a trusted role model), inspirational motivation (a compelling vision), intellectual stimulation (challenging assumptions and encouraging creativity) and individualised consideration (coaching each person). Transactional leadership instead relies on an exchange: contingent reward for agreed goals and management by exception, active or passive. Effective leaders combine both.</p>'}
 ];
 
 /* ================= v4 · MOCK EXAMS ================= */
@@ -3044,9 +3515,10 @@ const CHAPS=[
  {k:'w5',ar:'استقطاب العاملين',en:'W5 · Employee Resourcing',tab:'w5',cur:1},
  {k:'w7',ar:'نظرية رأس المال البشري',en:'W7 · The Human Capital Theory',tab:'w7',cur:1},
  {k:'w8',ar:'التحفيز والمزايا',en:'W8 · Motivation and Benefits',tab:'w8',cur:1},
+ {k:'w10',ar:'القيادة',en:'W10 · Leadership',tab:'w10',cur:1},
  {k:'dl',ar:'حالة Delta Group',en:'Week 6 · Case study',tab:'case'}];
-const CHN={w1:'W1',w2:'W2',w3:'W3',w4:'W4',w5:'W5',w7:'W7',w8:'W8',dl:'Delta'};
-const MODE={map:'learn',w1:'learn',w2:'learn',w3:'learn',w4:'learn',w5:'learn',w7:'learn',w8:'learn',case:'learn',drill:'prac',names:'prac',prac:'prac',rev:'prac',exams:'exam',dxam:'exam',sheet:'fx'};
+const CHN={w1:'W1',w2:'W2',w3:'W3',w4:'W4',w5:'W5',w7:'W7',w8:'W8',w10:'W10',dl:'Delta'};
+const MODE={map:'learn',w1:'learn',w2:'learn',w3:'learn',w4:'learn',w5:'learn',w7:'learn',w8:'learn',w10:'learn',case:'learn',drill:'prac',names:'prac',prac:'prac',rev:'prac',exams:'exam',dxam:'exam',sheet:'fx'};
 const IC={learn:'<path d="M2 5h7a3 3 0 013 3v12a2 2 0 00-2-2H2z"/><path d="M22 5h-7a3 3 0 00-3 3v12a2 2 0 012-2h8z"/>',prac:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/>',exam:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/>',fx:'<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>'};
 const MODES=[['learn','شرح'],['prac','تدريب'],['exam','امتحان'],['fx','معادلات وقوايم']];
 const svgI=p=>`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
@@ -3107,8 +3579,17 @@ function renderDrills(){dInit=true;const f=$('#dr-f');const chs=CHAPS.filter(c=>
   const box=$('#dlist');box.innerHTML=it.length?it.map((d,i)=>dHtml(d,{num:i+1})).join(''):`<p class="muted">${dFilter==='rev'?'مفيش أسئلة غلطت فيها. كمّل في باقي الأسئلة.':'مفيش أسئلة للأسابيع دي.'}</p>`;
   dWire(box,it);dStat();}
 function renderPre(sec){sec.querySelectorAll('.pre[data-pre]').forEach(p=>{if(p.dataset.r)return;p.dataset.r='1';const it=DR.filter(d=>d.ch===p.dataset.pre&&d.pre);const L=p.querySelector('.dlist');L.innerHTML=it.map(d=>dHtml(d)).join('');dWire(L,it);});}
+/* ---------- audio explanation per week ---------- */
+const AUD={w1:['1','Introduction to People Management','12:28'],w2:['2','The Organizational Context','11:17'],w3:['3','HR Strategy and Analysis','13:48'],w4:['4','Human Resources Planning','14:09'],w5:['5','Employee Resourcing','13:07'],w7:['7','The Human Capital Theory','13:40'],w8:['8','Motivation and Benefits','12:02'],w10:['10','Leadership','17:31']};
+WEEKS.forEach(w=>{const s=document.getElementById(w),a=AUD[w];if(!s||!a)return;const d=document.createElement('div');d.className='aud';
+  d.innerHTML=`<div class="audh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0118 0v6"/><path d="M21 19a2 2 0 01-2 2h-1v-6h3zM3 19a2 2 0 002 2h1v-6H3z"/></svg><div><b>اسمع شرح الأسبوع</b><span dir="ltr">Week ${a[0]} · ${a[1]} · ${a[2]}</span></div></div><audio controls preload="none" src="audio/${w}.mp4"></audio><div class="aspd"><span>السرعة</span>${[1,1.25,1.5,2].map(r=>`<button data-r="${r}" aria-pressed="${r===1}">${r}×</button>`).join('')}</div>`;
+  s.querySelector(':scope>.sh').after(d);const au=d.querySelector('audio'),K='mgt-aud-'+w;
+  d.querySelectorAll('.aspd button').forEach(b=>b.addEventListener('click',()=>{au.playbackRate=+b.dataset.r;d.querySelectorAll('.aspd button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'))}));
+  au.addEventListener('loadedmetadata',()=>{const t=+store.get(K)||0;if(t>5&&t<au.duration-5)au.currentTime=t});
+  au.addEventListener('timeupdate',()=>{if(Math.floor(au.currentTime)%5===0)store.set(K,String(au.currentTime))});
+  });
 WEEKS.forEach(w=>{const s=document.getElementById(w);if(!s)return;const p=document.createElement('div');p.className='pre';p.dataset.pre=w;
-  p.innerHTML='<h3>قبل ما تقرا: جرّب 3 أسئلة</h3><p class="muted">مش مهم تجاوب صح. المحاولة قبل الشرح بتخليك تفهم وتفتكر أحسن.</p><div class="dlist"></div>';s.querySelector(':scope>.sh').after(p);});
+  p.innerHTML='<h3>قبل ما تقرا: جرّب 3 أسئلة</h3><p class="muted">مش مهم تجاوب صح. المحاولة قبل الشرح بتخليك تفهم وتفتكر أحسن.</p><div class="dlist"></div>';(s.querySelector(':scope>.aud')||s.querySelector(':scope>.sh')).after(p);});
 
 /* ---------- locked solutions in the week questions ---------- */
 $$('.prob>.btn').forEach(b=>{if(b.previousElementSibling&&b.previousElementSibling.classList.contains('selfx'))return;b.insertAdjacentHTML('beforebegin','<div class="selfx">قبل ما تفتح الحل: اكتب في ورقة أول نقطتين هتكتبهم في الإجابة، وبعدين قارن بالحل.</div>');});
@@ -3188,6 +3669,8 @@ const PRED=[
  {c:'mtTool',q:'أنهي قناة هيبقى عندها أقل cost per hire؟',o:['Agency','Referrals','Job boards'],a:1,act:()=>$('#mt_sc [data-s="rf"]').click(),why:'الـ Referrals أرخص وأسرع والبقاء أعلى، بس لازم اختيار عادل بعدها علشان ميبقاش واسطة.'},
  {c:'trTool',q:'نفس التدريب الممتاز، بس المديرين مش فاضيين يساعدوا الموظفين يطبّقوا. العائد مقارنة بالتكلفة؟',o:['أكبر','أقل','نفسها'],a:1,act:()=>$('#tr_sc [data-s="bad"]').click(),why:'30% بس من التعلم بيتطبق، فالعائد أقل من التكلفة: ده الـ transfer problem.'},
  {c:'eqTool',q:'موظف بيشتغل أكتر من زميله بـ 30% وبياخد زيه بالظبط. هيحس بإيه؟',o:['عدل','ظلم ضده','ظلم لصالحه'],a:1,act:()=>$('#eq_sc [data-s="under"]').click(),why:'نسبة المقابل للمجهود عنده أقل، فده under-reward، وغالباً هيقلل مجهوده أو يدوّر على شغل تاني.'},
+ {c:'slTool',q:'عامل خبرة بيتعلم خط أوتوماتيك جديد وقلقان منه. أنهي أسلوب يناسبه؟',o:['S4 Delegating لأنه خبير','S2 Coaching','S3 Supporting'],a:1,act:()=>$('#sl_sc [data-s="dl"]').click(),why:'التشخيص بيكون للمهمة مش للشخص: في الخط الجديد مهارته قليلة والتزامه نازل (D2)، فمحتاج توجيه ودعم عاليين.'},
+ {c:'gridTool',q:'مدير بيضغط على الإنتاج ومش فارق معاه الناس خالص. مكانه فين في الـ Grid؟',o:['9,9','9,1','1,9'],a:1,act:()=>$('#mg_sc [data-s="91"]').click(),why:'اهتمام عالي بالنتايج وقليل بالناس = Authority-Compliance (9,1).'},
  {c:'bcTool',q:'اشتراك الجيم: 21 بس من 150 مستحق استخدموه. القرار الأقرب؟',o:['نزوّد ميزانيته','مرشح يتشال وفلوسه تروح لحاجة أهم','يفضل زي ما هو'],a:1,act:()=>$('#bc_sc [data-s="gym"]').click(),why:'الاستخدام 14% وتكلفة المستفيد عالية، والجيم مش ميزة حماية زي التأمين، فالاستخدام القليل هنا معناه قيمة قليلة.'}];
 function addPred(sec){PRED.forEach(p=>{const c=document.getElementById(p.c);if(!c||!sec.contains(c)||c.querySelector('.pred'))return;const d=document.createElement('div');d.className='pred';
   d.innerHTML=`<b>توقّع الأول:</b> <span>${p.q}</span><div class="seg">${p.o.map((o,i)=>`<button data-i="${i}">${o}</button>`).join('')}</div><div class="pfb" hidden></div>`;
@@ -3220,9 +3703,9 @@ const _show=show;show=function(n){if(!tabOn(n))n=(CHAPS.find(c=>CH.has(c.k))||{}
 
 /* ---------- week filter ---------- */
 function applyCh(){store.set(CHK,JSON.stringify([...CH]));
-  $$('#rev_tbl tbody tr,#nm_tbl tbody tr').forEach(r=>{const w=(r.cells[0]&&r.cells[0].textContent.trim().toLowerCase())||'';r.classList.toggle('chx',/^w\d$/.test(w)&&!CH.has(w))});
+  $$('#rev_tbl tbody tr,#nm_tbl tbody tr').forEach(r=>{const w=(r.cells[0]&&r.cells[0].textContent.trim().toLowerCase())||'';r.classList.toggle('chx',/^w\d+$/.test(w)&&!CH.has(w))});
   $$('#fx_list .fr').forEach(r=>r.classList.toggle('chx',!CH.has(r.dataset.w)));
-  $$('#pr_wk option').forEach(o=>{if(o.value!=='all')o.hidden=!CH.has('w'+o.value)});if($('#pr_wk').selectedOptions[0].hidden)$('#pr_wk').value='all';
+  $$('#pr_wk option').forEach(o=>{if(o.value!=='all')o.hidden=!CH.has('w'+o.value)});if($('#pr_wk').selectedOptions[0].hidden)$('#pr_wk').value='all';const pn=$('#pr_new');if(pn)pn.click();
   document.dispatchEvent(new Event('mgtch'));chsum();updM();if(dInit)renderDrills();
   const cur=$('#tabrow button[aria-selected="true"]');if(cur&&!tabOn(cur.dataset.t))goTab((CHAPS.find(c=>CH.has(c.k))||{}).tab||'map');else modesSync();}
 
@@ -3274,9 +3757,9 @@ const DX=[
  a:'<p>A <b>diverse</b> workplace has a mix of different people: men and women, different ages, backgrounds and experience. Diversity is about who is there. An <b>inclusive</b> workplace makes sure those different people are respected, listened to and have a fair chance to contribute and progress. Inclusion is about how they are treated.</p><p>Delta is weak on both. Only one of 22 supervisors is a woman, so leadership is not diverse. Even where women are present, as in the quality laboratory, their ideas are ignored, and promotions go to relatives and friends, so the workplace is not inclusive. Hiring more women alone would not fix this: without inclusion they would still feel excluded and leave.</p>',
  ar:'Diversity = مين موجود. Inclusion = بيتسمعوا وليهم فرصة عادلة. Delta: ست واحدة من 22 مشرف، والستات في المعمل أفكارهم مش بتتسمع.'},
 {n:'3B',q:'Q1 · Part 3',mk:3,t:'Experienced operators must now learn the new automated packaging lines. Using Hersey and Blanchard’s model, recommend a leadership style for their supervisors and justify it.',
- p:[['Style depends on follower readiness (ability and willingness)',/readiness|maturity|able|willing|competen|confiden/],['Diagnosis: willing and experienced, but not yet able on the new lines',/willing|motivat|experienc|not yet able|unable|new (task|line|skill)/],['Recommends selling / coaching (S2)',/selling|coaching|s2/],['High task and high relationship behaviour: explain, show, support',/high task|high relationship|direct|support|explain|demonstrat/],['Move to participating, then delegating as skills grow',/particip|delegat|s3|s4|as (they|skill|competence)/]],
- a:'<p>Hersey and Blanchard say the right style depends on the follower’s readiness for a specific task: their ability and willingness. These operators are experienced and generally willing, but on the new automated lines they are not yet able. The new technology may also make them anxious. That is low-to-moderate readiness (R2).</p><p>Supervisors should use a <b>selling / coaching (S2)</b> style: high task behaviour (clear instructions, demonstrations, close checking on the new lines) combined with high relationship behaviour (explaining why, encouraging questions, reassuring people). Pure telling would demotivate experienced staff, and delegating would be too early. As skills grow, supervisors should move to participating (S3) and then delegating (S4).</p>',
- ar:'العمال عندهم رغبة وخبرة بس لسه مش قادرين على الخط الجديد ← Selling/Coaching (S2)، وبعدين participating ثم delegating.'},
+ p:[['Style depends on the follower’s development level for this specific task (competence and commitment)',/development level|competence|commitment|readiness|specific task|this task/],['Diagnosis: experienced overall, but low competence on the new lines; worry about automation lowers commitment (D2)',/d2|disillusion|not yet able|low competence|new (task|line|skill)|worr|anxi/],['Recommends S2 Coaching (S1 Directing acceptable if commitment is still high)',/coaching|s2|directing|s1/],['High direction and high support: explain, demonstrate, invite questions, reassure',/high direct|high support|explain|demonstrat|question|reassur|praise/],['Move to S3 Supporting, then S4 Delegating as skills grow',/support|delegat|s3|s4|as (they|skill|competence)/]],
+ a:'<p>Hersey and Blanchard’s Situational Leadership says the right style depends on the follower’s development level, their competence and commitment, for a <b>specific task</b>, not for the person overall. These operators are experienced, but on the new automated lines their competence is low. Worry that automation threatens their jobs is likely to lower their commitment too, so they are at <b>D2</b>, the disillusioned learner.</p><p>Supervisors should use <b>S2 Coaching</b>: high direction (clear instructions, demonstrations and close follow-up on the new equipment) combined with high support (explaining why the change is happening, inviting questions, praising progress and reassuring people about their future). Directing alone would demotivate experienced staff, and delegating would be premature. If some operators are still eager, a short period of S1 Directing fits them. As competence grows, supervisors should move to S3 Supporting and then S4 Delegating.</p>',
+ ar:'التشخيص للمهمة مش للشخص: على الخط الجديد مهارتهم قليلة والتزامهم نازل (D2)، فالأسلوب S2 Coaching، وبعدين Supporting ثم Delegating.'},
 {n:'4',q:'Q2',mk:3,t:'A newly promoted manager spends most of the day on spreadsheets and rarely talks to the team or shares information. Using Mintzberg’s managerial roles, explain which roles are being neglected and why this matters.',
  p:[['Interpersonal roles neglected: leader (and liaison)',/interpersonal|leader|liaison/],['Informational roles neglected: disseminator, spokesperson (monitor)',/informational|disseminat|spokes|monitor/],['Why it matters: team lacks direction, motivation and information; poorer decisions',/motivat|direction|information|engag|morale|decision|coordinat/],['A manager’s job is people work, not only technical tasks',/technical|spreadsheet|people|role of (a|the) manager|new manager/]],
  a:'<p>The manager is neglecting the <b>interpersonal roles</b>, especially the leader role (motivating, guiding and developing the team) and liaison, and the <b>informational roles</b>, especially disseminator (passing information to the team) and spokesperson (representing the team). Working on spreadsheets is at most part of the monitor role.</p><p>This matters because the team gets no direction, feedback or information. Motivation and coordination fall, problems are not raised early, and decisions are made with poor information. Newly promoted managers often stay in their old technical work. Mintzberg shows that the manager’s value comes from these people and information roles.</p>',
