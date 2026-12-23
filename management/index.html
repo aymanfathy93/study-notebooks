@@ -707,12 +707,12 @@ td.arc{direction:rtl;text-align:right}
 
 
 /* ===== v4: weeks, modes, start screen, interactive practice, exam mode (same system as the Finance notebook) ===== */
-:root{--c-w1:#1F6FE0;--c-w2:#0E9F8E;--c-w3:#D9741A;--c-w4:#7A55D3;--c-w5:#C2417A;--c-w7:#23965A;--c-w8:#C0392B;--c-w10:#0E7490;--c-dl:#7C8BA3}
-.c-w1{--cc:var(--c-w1)}.c-w2{--cc:var(--c-w2)}.c-w3{--cc:var(--c-w3)}.c-w4{--cc:var(--c-w4)}.c-w5{--cc:var(--c-w5)}.c-w7{--cc:var(--c-w7)}.c-w8{--cc:var(--c-w8)}.c-w10{--cc:var(--c-w10)}.c-dl{--cc:var(--c-dl)}
+:root{--c-w1:#1F6FE0;--c-w2:#0E9F8E;--c-w3:#D9741A;--c-w4:#7A55D3;--c-w5:#C2417A;--c-w7:#23965A;--c-w8:#C0392B;--c-w10:#0E7490;--c-w11:#B45309;--c-w12:#4F46E5;--c-dl:#7C8BA3}
+.c-w1{--cc:var(--c-w1)}.c-w2{--cc:var(--c-w2)}.c-w3{--cc:var(--c-w3)}.c-w4{--cc:var(--c-w4)}.c-w5{--cc:var(--c-w5)}.c-w7{--cc:var(--c-w7)}.c-w8{--cc:var(--c-w8)}.c-w10{--cc:var(--c-w10)}.c-w11{--cc:var(--c-w11)}.c-w12{--cc:var(--c-w12)}.c-dl{--cc:var(--c-dl)}
 .chx{display:none!important}
 .chtag{display:inline-block;font-size:.74rem;font-weight:800;border-radius:99px;padding:1px 10px;color:var(--cc,var(--ink-2));background:color-mix(in srgb,var(--cc,var(--ink-2)) 13%,transparent);direction:ltr;white-space:nowrap}
 .tabrow button.mh{display:none!important}
-.tabrow button[data-ch="w1"] .ic{color:var(--c-w1)}.tabrow button[data-ch="w2"] .ic{color:var(--c-w2)}.tabrow button[data-ch="w3"] .ic{color:var(--c-w3)}.tabrow button[data-ch="w4"] .ic{color:var(--c-w4)}.tabrow button[data-ch="w5"] .ic{color:var(--c-w5)}.tabrow button[data-ch="w7"] .ic{color:var(--c-w7)}.tabrow button[data-ch="w8"] .ic{color:var(--c-w8)}.tabrow button[data-ch="w10"] .ic{color:var(--c-w10)}
+.tabrow button[data-ch="w1"] .ic{color:var(--c-w1)}.tabrow button[data-ch="w2"] .ic{color:var(--c-w2)}.tabrow button[data-ch="w3"] .ic{color:var(--c-w3)}.tabrow button[data-ch="w4"] .ic{color:var(--c-w4)}.tabrow button[data-ch="w5"] .ic{color:var(--c-w5)}.tabrow button[data-ch="w7"] .ic{color:var(--c-w7)}.tabrow button[data-ch="w8"] .ic{color:var(--c-w8)}.tabrow button[data-ch="w10"] .ic{color:var(--c-w10)}.tabrow button[data-ch="w11"] .ic{color:var(--c-w11)}.tabrow button[data-ch="w12"] .ic{color:var(--c-w12)}
 .tabrow button[aria-selected="true"] .ic{color:#fff!important}
 @media (min-width:1000px){.tabrow button .ic{color:#fff!important}}
 /* modes bar */
@@ -889,6 +889,10 @@ header.mast .scope{display:none}
    <div class="mapn c-w8"><b>W8 · Motivation &amp; benefits</b><span>نظريات التحفيز والعدالة، و Total Rewards، وتكلفة المزايا.</span></div>
    <div class="mapa">↓ ومين بيحرّك الناس دي كلها؟</div>
    <div class="mapn c-w10"><b>W10 · Leadership</b><span>مصادر القوة، ونظريات القيادة من الصفات للموقف، والذكاء العاطفي، والقيادة عبر الثقافات.</span></div>
+   <div class="mapa">↓ وإزاي نتابع أداءهم ونطوّره؟</div>
+   <div class="mapn c-w11"><b>W11 · Performance management</b><span>دورة الأداء، والأهداف، وطرق التقييم وأخطاؤه، والـ feedback والـ coaching.</span></div>
+   <div class="mapa">↓ ونقودهم إزاي وقت التغيير؟</div>
+   <div class="mapn c-w12"><b>W12 · Change management</b><span>نماذج Lewin و Kotter و Bridges و ADKAR، ومقاومة التغيير، ودور القادة و HR.</span></div>
   </div></div>
  </div>
 </div>
@@ -909,6 +913,8 @@ header.mast .scope{display:none}
   <button role="tab" data-t="names"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span>فخ المسميات</span></button>
   <button role="tab" data-t="prac"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg><span>تدريب مقالي</span></button>
   <button role="tab" data-t="w10" data-ch="w10"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></svg><span>W10 · القيادة</span></button>
+  <button role="tab" data-t="w11" data-ch="w11"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg><span>W11 · إدارة الأداء</span></button>
+  <button role="tab" data-t="w12" data-ch="w12"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 11-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg><span>W12 · إدارة التغيير</span></button>
   <button role="tab" data-t="case" data-ch="dl"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2"/></svg><span>حالة Delta</span></button>
   <button role="tab" data-t="rev"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg><span>Quiz سريع</span></button>
   <button role="tab" data-t="exams"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><span>امتحانات تجريبية</span></button>
@@ -931,6 +937,8 @@ header.mast .scope{display:none}
     <span class="chip">W7 · The Human Capital Theory</span>
     <span class="chip">W8 · Motivation and Benefits</span>
     <span class="chip">W10 · Leadership</span>
+    <span class="chip">W11 · Performance Management</span>
+    <span class="chip">W12 · Change Management</span>
     <span class="chip">Delta Group Case</span>
   </div>
   <div class="chsum"><div class="chs-l" id="chs-l"></div><div class="chs-b"><button class="btn" id="chg">غيّر الأسابيع</button><button class="btn" id="gls" aria-expanded="false" aria-controls="glossp">قاموس الاختصارات</button><button class="btn" id="thm">الوضع الغامق</button></div></div>
@@ -2082,6 +2090,374 @@ header.mast .scope{display:none}
   <div class="blk"><h3>أسئلة بنمط الامتحان</h3><div class="grid g2" id="p_w10"></div></div>
 </section>
 
+<!-- ================= W11 ================= -->
+<section id="w11" hidden>
+  <div class="sh"><div class="ref">WEEK 11 · PERFORMANCE MANAGEMENT &amp; APPRAISAL</div><h2>إدارة الأداء وتقييمه</h2></div>
+  <div class="board" id="bd_w11"></div>
+
+  <details class="theory" open><summary>نظري مختصر · ليه التقييم السنوي محتاج يتغير؟</summary>
+    <div class="grid g4">
+      <div class="card"><h4>14%</h4><p>بس من الموظفين موافقين جداً إن التقييم بيلهمهم يتحسّنوا.</p><div class="arh">Gallup</div></div>
+      <div class="card"><h4>حوالي 2 مليون ساعة</h4><p>في السنة Deloitte كانت بتصرفها على إدارة الأداء.</p><div class="arh">Buckingham &amp; Goodall، HBR 2015</div></div>
+      <div class="card"><h4>62%</h4><p>من الاختلاف في درجات Deloitte كان بيعكس <b>المقيِّم</b> مش الشخص اللي بيتقيّم.</p><div class="arh">Buckingham &amp; Goodall، HBR 2015</div></div>
+      <div class="card"><h4>حوالي الثلث</h4><p>من تدخلات الـ feedback خلّت الأداء أسوأ.</p><div class="arh">Kluger &amp; DeNisi، 1996</div></div>
+    </div>
+    <div class="key"><b>Performance management:</b><div class="ltr-line">An ongoing process of setting expectations, monitoring progress, developing capability and reviewing results, designed to align individual effort with organizational strategy.</div>عملية مستمرة طول السنة، فيها حوار بين المدير والموظف، وهدفها تبني قدرة مش بس تحكم على اللي فات.</div>
+    <div class="grid g2">
+      <div class="card"><h4>Performance APPRAISAL · حدث</h4><p>تقييم رسمي دوري للأداء اللي فات، غالباً مربوط بدرجة وبالمرتب.</p></div>
+      <div class="card"><h4>Performance MANAGEMENT · نظام</h4><p>أهداف و feedback و coaching وتقييم ومكافآت بيشتغلوا مع بعض علشان يحسّنوا الأداء الجاي.</p></div>
+    </div>
+  </details>
+
+  <div class="blk">
+    <h3>دورة إدارة الأداء</h3>
+    <div id="fl_pmc"></div>
+    <div class="key"><b>أهم مرحلة:</b> المدير الشاطر بيعتبر الـ <b>Monitor</b> أهم وأكتر مرحلة بتتكرر. المشكلة اللي تتكشف في الأسبوع التالت تصليحها رخيص، لكن اللي تتكشف آخر السنة لأ.</div>
+  </div>
+
+  <div class="blk">
+    <h3>ليه الأهداف بتشتغل: Goal-setting theory (Locke &amp; Latham)</h3>
+    <div class="key"><b>النتيجة الأساسية:</b> الأهداف المحددة والصعبة بتجيب أداء أعلى من "اعمل أحسن ما عندك". الأهداف بتوجّه الانتباه، وبتحرّك المجهود، وبتزوّد الاستمرار، وبتخلّي الناس يدوّروا على طرق أحسن.</div>
+    <div class="grid g4">
+      <div class="card"><h4>Commitment</h4><p>الناس لازم تقبل الهدف. المشاركة وشرح السبب بيساعدوا.</p></div>
+      <div class="card"><h4>Feedback</h4><p>معلومات عن التقدم بتخليهم يظبطوا المجهود والطريقة.</p></div>
+      <div class="card"><h4>Task complexity</h4><p>في الشغل المعقد والجديد، الـ learning goals أحسن من أرقام النتيجة الصعبة.</p></div>
+      <div class="card"><h4>Self-efficacy</h4><p>لازم يصدّقوا إن الهدف ممكن، وإلا بيفصلوا.</p></div>
+    </div>
+    <p class="muted">التأثير ده بيحصل بس لما الـ 4 شروط دول يتحققوا.</p>
+  </div>
+
+  <div class="blk">
+    <h3>SMART goals و OKRs</h3>
+    <div class="grid g2">
+      <div class="card"><h4>هدف ضعيف</h4><p dir="ltr" style="text-align:left">"Improve the student experience in the MBA admissions process."</p></div>
+      <div class="card"><h4>هدف SMART</h4><p dir="ltr" style="text-align:left">"Cut average application-to-decision time from 21 to 10 working days by 30 June, keeping applicant satisfaction at 4.2/5 or higher."</p></div>
+    </div>
+    <div class="tbl"><table class="cmp2"><thead><tr><th></th><th>SMART goals</th><th>OKRs (Intel، واشتهرت مع Google)</th></tr></thead><tbody>
+      <tr><td>Structure</td><td>One well-defined goal</td><td>A qualitative Objective plus 3–5 measurable Key Results</td></tr>
+      <tr><td>Ambition</td><td>Achievable by design</td><td>Often deliberately stretching; ~70% attainment can count as success</td></tr>
+      <tr><td>Visibility</td><td>Usually private, manager and employee</td><td>Often public across the organization to align teams</td></tr>
+      <tr><td>Cadence</td><td>Typically annual</td><td>Typically quarterly</td></tr>
+      <tr><td>Link to pay</td><td>Often tied directly to ratings and bonus</td><td>Usually kept separate from pay, to keep goals ambitious</td></tr>
+      <tr><td>Best for</td><td>Stable roles, clear deliverables</td><td>Fast-moving strategy, cross-team alignment</td></tr>
+    </tbody></table></div>
+    <div class="key"><b>مثال OKR:</b><div class="ltr-line">Objective: "Make our IMBA the first choice for regional applicants" → KR1: applications +25% · KR2: yield 45% → 55% · KR3: NPS ≥ 50</div></div>
+  </div>
+  <div class="tool"><h3>SMART ولا OKR؟</h3><div class="drill" id="dr_okr"></div></div>
+
+  <div class="blk">
+    <h3>طرق التقييم</h3>
+    <div class="tbl"><table class="cmp2"><thead><tr><th>Method</th><th>How it works</th><th>Strength</th><th>Watch out for</th></tr></thead><tbody>
+      <tr><td>Graphic rating scale</td><td>Rate traits or competencies on a 1–5 scale</td><td>Quick, cheap, easy to compare</td><td>Vague anchors; very prone to bias</td></tr>
+      <tr><td>BARS</td><td>Each scale point anchored to a concrete behaviour example</td><td>Accurate, defensible, clear feedback</td><td>Costly to build for every role</td></tr>
+      <tr><td>MBO</td><td>Rate results against pre-agreed objectives</td><td>Focus on outcomes; strong alignment</td><td>Ignores how results were achieved</td></tr>
+      <tr><td>Critical incidents</td><td>Log specific effective and ineffective events all year</td><td>Evidence-based; cuts recency bias</td><td>Time-consuming; hard to compare people</td></tr>
+      <tr><td>Forced distribution</td><td>Place a set % of people into fixed bands</td><td>Forces differentiation; stops leniency</td><td>Damages teamwork; arbitrary in strong teams</td></tr>
+      <tr><td>Narrative / essay</td><td>Manager writes a free-text assessment</td><td>Rich, contextual, developmental</td><td>Depends on writing skill; hard to compare</td></tr>
+    </tbody></table></div>
+    <div class="key"><b>الفكرة:</b> كل طريقة بتوازن بين الدقة والتكلفة والقدرة على الدفاع عن القرار وقيمة التطوير، وعلشان كده الشركات غالباً بتخلط أكتر من طريقة.</div>
+    <div class="grid g2">
+      <div class="card"><h4>مثال BARS: Responsiveness to students</h4><ol class="steps" style="direction:ltr;text-align:left"><li value="5">Anticipates issues; contacts students before deadlines and resolves problems at the first contact.</li><li value="4">Responds within 24 hours with complete, accurate answers; follows up to confirm resolution.</li><li value="3">Responds within 48 hours; answers accurate but sometimes need a second exchange.</li><li value="2">Responses often take several days; students regularly need to chase.</li><li value="1">Requests are lost or ignored; students escalate to senior staff.</li></ol></div>
+      <div class="card"><h4>ليه الـ BARS بتساعد؟</h4><ul class="pts"><li>المقيِّم بيحكم على سلوك ظاهر مش على الشخصية</li><li>مديرين اتنين احتمال كبير يدّوا نفس الدرجة</li><li>الدرجة اللي فوق درجته الحالية هي الـ feedback الجاهز للتطوير</li><li>أسهل تدافع عنها لو القرار اتطعن فيه</li></ul></div>
+    </div>
+  </div>
+  <div class="tool"><h3>أنهي طريقة تقييم؟</h3><div class="drill" id="dr_apm"></div></div>
+
+  <div class="blk">
+    <h3>مين بيدّي المعلومات؟ و 360-degree feedback</h3>
+    <div class="grid g3">
+      <div class="card"><h4>Manager review</h4><p>بيشوف النتايج، بس ممكن يفوته السلوك اليومي.</p></div>
+      <div class="card"><h4>Self-assessment</h4><p>بيبني ملكية، بس غالباً متساهل مع نفسه.</p></div>
+      <div class="card"><h4>Peer review</h4><p>بيشوف الشغل الجماعي، بس فيه خطر منافسة أو مجاملة.</p></div>
+      <div class="card"><h4>360-degree feedback</h4><p>بيجمع المدير والزملاء والمرؤوسين والشخص نفسه. أكمل صورة، بس مكلف لو هيتعمل صح.</p></div>
+      <div class="card"><h4>Customer feedback</h4><p>رأي خارجي للوظايف اللي بتتعامل مع عملاء. مرتبط بالقيمة، بس ممكن يبقى مش دقيق.</p></div>
+      <div class="card"><h4>Objective metrics</h4><p>أرقام زي المبيعات ونتايج المشروعات. صعب تتطعن فيها، بس بيفوتها السياق والـ "إزاي".</p></div>
+    </div>
+    <div class="card"><h4>قواعد علشان الـ 360 تنجح</h4><ol class="steps"><li><b>استخدمه للتطوير الأول:</b> ربطه بالمرتب بيغيّر اللي الناس بتكتبه وبيفتح باب تبادل الدرجات.</li><li><b>احمي الـ anonymity:</b> متطلعش نتيجة مجموعة إلا لو فيها 3 ردود أو أكتر.</li><li><b>اسأل عن السلوك:</b> "How often does she share information early?" أحسن من "Rate her communication".</li><li><b>Debrief مع coach:</b> التقرير الخام من غير حوار بيعمل دفاعية مش تغيير.</li></ol></div>
+  </div>
+
+  <div class="blk">
+    <h3>أخطاء التقييم الشائعة</h3>
+    <div class="grid g3">
+      <div class="card"><h4>Halo / Horns effect</h4><p>صفة واحدة قوية (أو ضعيفة) بتلوّن التقييم كله.</p></div>
+      <div class="card"><h4>Recency bias</h4><p>الأحداث الأخيرة بتغلب على الفترة كلها.</p></div>
+      <div class="card"><h4>Central tendency</h4><p>تدّي الكل "متوسط" علشان تهرب من الكلام الصعب.</p></div>
+      <div class="card"><h4>Leniency / Strictness</h4><p>دايماً تدّي أعلى (أو أقل) من الأداء الحقيقي.</p></div>
+      <div class="card"><h4>Similar-to-me bias</h4><p>تقيّم اللي شبهك في الخلفية أو الأسلوب أحسن.</p></div>
+      <div class="card"><h4>Contrast effect</h4><p>تحكم على الشخص مقارنة باللي قبله مش بالمعيار.</p></div>
+    </div>
+    <div class="key"><b>الحلول:</b> سجل أدلة طول السنة · behavioural anchors (BARS) · قيّم competency واحدة لكل الناس قبل ما تنتقل للي بعدها · جلسات <b>calibration</b> المديرين فيها لازم يبرروا درجاتهم قدام زمايلهم.</div>
+  </div>
+  <div class="tool"><h3>أنهي خطأ تقييم ده؟</h3><div class="drill" id="dr_err"></div></div>
+
+  <div class="blk">
+    <h3>الـ Feedback الفعّال و SBI</h3>
+    <div class="grid g4">
+      <div class="card"><h4>Specific</h4><p>أمثلة محددة، مش انطباعات.</p></div>
+      <div class="card"><h4>Timely</h4><p>قريب من الحدث، مش بعد شهور.</p></div>
+      <div class="card"><h4>Balanced</h4><p>نقط القوة جنب نقط التحسين.</p></div>
+      <div class="card"><h4>Actionable</h4><p>خطوة واضحة بعد كده.</p></div>
+    </div>
+    <div class="trap"><b>The research twist</b><span class="tar">الـ feedback بيفيد لما يوجّه الانتباه للمهمة وإزاي تتعمل أحسن. وبيضر لما يوجّه الانتباه للشخص نفسه: "إنت مش بتاع تفاصيل" بتهدد هويته وبتخليه يدافع.</span></div>
+    <div class="grid g3">
+      <div class="card"><h4>Situation</h4><p dir="ltr" style="text-align:left">"In yesterday's client call…"</p></div>
+      <div class="card"><h4>Behaviour</h4><p dir="ltr" style="text-align:left">"…you interrupted the client twice while they were explaining the issue."</p></div>
+      <div class="card"><h4>Impact</h4><p dir="ltr" style="text-align:left">"It made it harder for them to feel heard, and we lost time re-explaining."</p></div>
+    </div>
+    <div class="key"><b>بعدها ادعوه يتكلم:</b> "What was going on for you in that moment?" بتحوّل الكلام من طرف واحد لحوار، وغالباً بتطلّع سياق المدير ماكانش يعرفه.</div>
+    <div class="card"><h4>إزاي الناس تسمعك فعلاً</h4><ul class="pts"><li><b>اختار القناة:</b> المواضيع الحساسة وش لوش، والتحديثات مكتوبة</li><li><b>اتأكد من الفهم:</b> أعد صياغة اللي سمعته قبل ما ترد</li><li><b>افصل الحقيقة عن القصة:</b> قول السلوك الظاهر قبل تفسيرك ليه</li><li><b>اتكيّف مع الشخص:</b> اللي بيحب الكلام المباشر محتاج تمهيد أقل</li></ul><p class="muted">أغلب فشل إدارة الناس فشل تواصل مش سوء نية. وأهم مهارتين: تسأل أسئلة كويسة، وتسمع علشان تفهم مش علشان ترد.</p></div>
+  </div>
+
+  <div class="blk">
+    <h3>Coaching بنموذج GROW (Whitmore)</h3>
+    <p class="muted">الـ coaching إنك تساعد الشخص يلاقي إجابته هو، مش تديله إجابتك.</p>
+    <div class="grid g4">
+      <div class="card"><h4>G · Goal</h4><p>عايز يحقق إيه؟</p><p dir="ltr" style="text-align:left" class="muted">"What would a great outcome look like for you by next quarter?"</p></div>
+      <div class="card"><h4>R · Reality</h4><p>الوضع الحالي بصراحة إيه؟</p><p dir="ltr" style="text-align:left" class="muted">"What have you tried so far, and what happened?"</p></div>
+      <div class="card"><h4>O · Options</h4><p>ممكن يجرب إيه؟ استكشف قبل ما تنصح.</p><p dir="ltr" style="text-align:left" class="muted">"If there were no constraints, what would you do?"</p></div>
+      <div class="card"><h4>W · Will</h4><p>هيلتزم بإيه، وإمتى؟</p><p dir="ltr" style="text-align:left" class="muted">"What's your first step, and when will you take it?"</p></div>
+    </div>
+  </div>
+  <div class="tool"><h3>السؤال ده في أنهي مرحلة من GROW؟</h3><div class="drill" id="dr_grow"></div></div>
+
+  <div class="blk">
+    <h3>التعامل مع ضعف الأداء بعدل</h3>
+    <div class="f lg">Performance = f(Ability × Motivation × Opportunity)</div>
+    <div class="grid g3">
+      <div class="card"><h4>Ability · يقدر؟</h4><p>الحل: تدريب، coaching، إعادة تصميم الدور.</p></div>
+      <div class="card"><h4>Motivation · عايز؟</h4><p>الحل: وضّح الأهداف، اتأكد من التوافق، قدّر مجهوده.</p></div>
+      <div class="card"><h4>Opportunity · الطريق مفتوح؟</h4><p>الحل: شيل العوائق، وفّر موارد، صلّح العملية.</p></div>
+    </div>
+  </div>
+  <div class="tool" id="amoTool">
+    <h3>شخّص ضعف الأداء قبل ما تتصرف</h3>
+    <div class="scen" id="amo_sc"><button data-s="a">فني جديد بيغلط في المعايرة</button><button data-s="m">مهندس شاطر بقى بيتأخر ومش مهتم</button><button data-s="o">مشرف ماعندوش قطع غيار</button></div>
+    <div class="lesson" id="amo_ls"></div>
+    <div class="kpis" id="amo_out"></div>
+  </div>
+  <div class="blk">
+    <div class="card"><h4>Performance Improvement Plan (PIP) عادل في 5 خطوات</h4><ol class="steps"><li><b>Name the gap:</b> محدد ومبني على أدلة، ومقارن بالمعيار المتفق عليه.</li><li><b>Agree the target:</b> أهداف SMART للشكل "الكويس" بحلول تاريخ النهاية.</li><li><b>Provide support:</b> coaching وتدريب وموارد: ده نصيب الشركة من الاتفاق.</li><li><b>Review often:</b> متابعة كل أسبوع أو أسبوعين، ومتوثقة.</li><li><b>Decide:</b> قفل بنجاح، أو تمديد، أو نقل، أو خروج بإجراءات سليمة.</li></ol></div>
+  </div>
+
+  <div class="blk">
+    <h3>ربط الأداء بالنتايج و 9-Box</h3>
+    <div class="grid g3">
+      <div class="card"><h4>أداء قوي</h4><p>تقدير، زيادة في المرتب، مهام صعبة، أو ترقية.</p></div>
+      <div class="card"><h4>أداء ثابت ومستقر</h4><p>تطوير مستمر ومهارات ومسؤوليات أوسع. دول قلب معظم الفرق، متهملهمش.</p></div>
+      <div class="card"><h4>أداء ضعيف</h4><p>خطة تحسين واضحة بدعم و coaching ومراحل محددة.</p></div>
+    </div>
+    <div class="trap"><b>افصل الكلامين</b><span class="tar">خلّي حوار المرتب منفصل عن حوار التطوير. لما الفلوس تبقى على الترابيزة، الناس بتبطّل تسمع الـ feedback.</span></div>
+  </div>
+  <div class="tool" id="nbTool">
+    <h3><span class="iso">9-Box Talent Grid</span></h3>
+    <div class="scen" id="nb_sc"><button data-s="star">أداء عالي وإمكانيات عالية</button><button data-s="rough">إمكانيات عالية والأداء لسه ضعيف</button><button data-s="pro">أداء عالي وإمكانيات محدودة</button><button data-s="core">أداء ثابت وإمكانيات متوسطة</button><button data-s="risk">أداء ضعيف وإمكانيات محدودة</button></div>
+    <div class="lesson" id="nb_ls"></div>
+    <div class="viz3"><div class="vz"><div class="vzt">Potential (up) × Performance (right)</div><div id="nb_grid"></div></div><div class="kpis" id="nb_out"></div></div>
+  </div>
+
+  <div class="blk">
+    <h3>بعد التقييم السنوي: Continuous feedback</h3>
+    <div class="tbl"><table class="cmp2"><thead><tr><th>Traditional annual review</th><th>Continuous feedback</th></tr></thead><tbody>
+      <tr><td>Backward-looking, once a year</td><td>Frequent, informal check-ins</td></tr>
+      <tr><td>High-stakes and anxiety-inducing for many</td><td>Lower-stakes, easier to act on quickly</td></tr>
+      <tr><td>Feedback often arrives too late to act on</td><td>Feedback given close to the moment</td></tr>
+      <tr><td>Prone to rating bias and forced ranking</td><td>Combines regular conversation with periodic review</td></tr>
+      <tr><td>Strength: a clear record for pay and legal defensibility</td><td>Risk: depends entirely on manager skill and discipline</td></tr>
+    </tbody></table></div>
+    <div class="grid g2">
+      <div class="card"><h4>Adobe · 2012 · "Check-in"</h4><ul class="pts"><li>التقييم السنوي كان بياخد حوالي 80,000 ساعة مديرين في السنة، يعني حوالي 40 وظيفة كاملة</li><li>اتبدّل بحوارات Check-in مستمرة عن التوقعات والـ feedback والنمو، ومن غير stack ranking</li><li>النتيجة: ترك اختياري أقل، والمديرين بيتصرفوا في مشاكل الأداء أسرع</li><li><b>الدرس:</b> المديرين اتدرّبوا وعملوا role-play على الحوارات الجديدة</li></ul></div>
+      <div class="card"><h4>Deloitte · 2015 · "Performance snapshots"</h4><ul class="pts"><li>اكتشفت حوالي 2 مليون ساعة في السنة على إدارة الأداء</li><li>62% من اختلاف الدرجات جه من المقيِّم مش الشخص</li><li>بدّلت الدرجات بـ snapshots كل ربع سنة أو كل مشروع: 4 أسئلة عن القائد هيعمل إيه مع الشخص ده</li><li>ضافت check-ins أسبوعية بين قائد الفريق وأعضائه</li></ul></div>
+    </div>
+    <div class="key"><b>سؤال المحاضرة:</b> الشركتين شالوا الدرجات التقليدية. من غير درجة، يقرروا المرتب والترقية بعدل إزاي؟ (فكّر: أدلة موثقة طول السنة، snapshots، calibration بين المديرين، ومعايير واضحة.)</div>
+  </div>
+
+  <div class="blk">
+    <h3>مراحل تطور الفريق (Tuckman، 1965)</h3>
+    <div id="fl_tuck"></div>
+    <div class="key"><b>الربط بالتقييم:</b> إنك تحكم على فريق لسه متكوّن بمعايير "Performing" ظلم. حط أهداف تناسب مرحلة الفريق.</div>
+  </div>
+  <div class="tool"><h3>الفريق ده في أنهي مرحلة؟</h3><div class="drill" id="dr_tuck"></div></div>
+
+  <div class="traps">
+    <div class="trap"><b>Appraisal ≠ Performance management</b><span class="tar">الـ appraisal حدث واحد جوه النظام، والـ performance management نظام مستمر طول السنة.</span></div>
+    <div class="trap"><b>OKRs usually separate from pay</b><span class="tar">علشان الأهداف تفضل طموحة، وحوالي 70% إنجاز ممكن يتحسب نجاح.</span></div>
+    <div class="trap"><b>MBO ignores the "how"</b><span class="tar">بيقيس النتايج بس، مش الطريقة اللي اتحققت بيها.</span></div>
+    <div class="trap"><b>Central tendency ≠ Leniency</b><span class="tar">Central = الكل متوسط. Leniency = الكل أعلى من الحقيقي.</span></div>
+    <div class="trap"><b>360 for development first</b><span class="tar">ربطه بالمرتب بيغيّر اللي الناس بتكتبه.</span></div>
+    <div class="trap"><b>Feedback on the task, not the self</b><span class="tar">الـ feedback اللي بيهاجم الشخصية بيعمل دفاعية، وتلت تدخلات الـ feedback خلّت الأداء أسوأ.</span></div>
+  </div>
+
+  <div class="blk"><h3>أسئلة بنمط الامتحان</h3><div class="grid g2" id="p_w11"></div></div>
+</section>
+
+<!-- ================= W12 ================= -->
+<section id="w12" hidden>
+  <div class="sh"><div class="ref">WEEK 12 · CHANGE MANAGEMENT</div><h2>إدارة التغيير</h2></div>
+  <div class="board" id="bd_w12"></div>
+
+  <details class="theory" open><summary>نظري مختصر · يعني إيه إدارة التغيير؟</summary>
+    <div class="key"><b>Change management:</b><div class="ltr-line">The structured approach to preparing, supporting, and helping individuals, teams, and organizations move from a current state to a desired future state.</div></div>
+    <div class="grid g3">
+      <div class="card"><h4>People-centred</h4><p>التغيير بينجح أو بيفشل حسب تجربة الناس معاه.</p></div>
+      <div class="card"><h4>Structured</h4><p>بيستخدم نماذج وخطوات مقصودة بدل ما يسيبه للصدفة.</p></div>
+      <div class="card"><h4>Ongoing</h4><p>الشركات نادراً بتتغير مرة واحدة، فالتغيير بقى قدرة دايمة.</p></div>
+    </div>
+    <div class="grid g3">
+      <div class="card"><h4>Digital &amp; AI disruption</h4><p>الأتمتة والـ AI بيغيروا الوظايف والمهارات ونماذج الشغل.</p></div>
+      <div class="card"><h4>Workforce shifts</h4><p>الشغل الهجين وتوقعات الموظفين الجديدة محتاجة طرق قيادة جديدة.</p></div>
+      <div class="card"><h4>Strategic pivots</h4><p>الاندماج وإعادة الهيكلة والأسواق الجديدة بتحتاج تحوّل متكرر.</p></div>
+    </div>
+    <div class="key"><b>الفكرة:</b> السؤال مش هل الشركة هتتغير، لكن هتتكيّف بسرعة وكويس قد إيه.</div>
+  </details>
+
+  <div class="blk">
+    <h3>ليه التغيير بيفشل؟ ونظرة نقدية لرقم 70%</h3>
+    <div class="grid g4">
+      <div class="card"><h4>No sense of urgency</h4><p>الناس مش فاهمة ليه التغيير لازم دلوقتي.</p></div>
+      <div class="card"><h4>Weak leadership buy-in</h4><p>القادة بيقولوا الكلام الصح بس مش ملتزمين بشكل ظاهر.</p></div>
+      <div class="card"><h4>Poor communication</h4><p>الرؤية مش بتتكرر كفاية أو مش واضحة.</p></div>
+      <div class="card"><h4>Change declared too soon</h4><p>بيعلنوا النجاح قبل ما التغيير يترسّخ.</p></div>
+    </div>
+    <div class="grid g2">
+      <div class="card"><h4>رقم "70% من التغيير بيفشل"</h4><p>اشتهر في HBR (Beer &amp; Nohria، 2000) واتكرر كتير. بس Hughes (2011) مالقاش أساس علمي لرقم فشل واحد، وكمان تعريف "الفشل" نفسه مختلف: أهداف ماتحققتش؟ تأخير؟ ولا إلغاء؟</p></div>
+      <div class="card"><h4>الدرس للمدير</h4><p>التغيير صعب فعلاً، بس اسأل عن مصدر أي رقم مشهور قبل ما تستشهد بيه.</p></div>
+    </div>
+  </div>
+
+  <div class="blk">
+    <h3>Lewin's Change Model</h3>
+    <div id="fl_lewin"></div>
+    <div class="key"><b>حالة Microsoft (Nadella، 2014):</b> <b>Unfreeze:</b> غيّر الثقافة من "know-it-alls" لـ "learn-it-alls" (growth mindset). <b>Change:</b> اتحوّل لـ cloud-first واتفتح على الشركاء ومنصات المنافسين. <b>Refreeze:</b> رسّخ السلوكيات الجديدة في مبادئ القيادة وتقييمات الأداء.</div>
+  </div>
+
+  <div class="blk">
+    <h3>Kotter's 8-Step Change Model</h3>
+    <div class="grid g4">
+      <div class="card"><h4>1 · Create a sense of urgency</h4><p>الناس تفهم ليه لازم دلوقتي.</p></div>
+      <div class="card"><h4>2 · Build a guiding coalition</h4><p>مجموعة مؤثرة تقود التغيير.</p></div>
+      <div class="card"><h4>3 · Form a strategic vision</h4><p>صورة واضحة للمستقبل.</p></div>
+      <div class="card"><h4>4 · Enlist a volunteer army</h4><p>ناس كتير مقتنعة وبتتحرك.</p></div>
+      <div class="card"><h4>5 · Enable action by removing barriers</h4><p>شيل العوائق من طريقهم.</p></div>
+      <div class="card"><h4>6 · Generate short-term wins</h4><p>نجاحات سريعة تثبت إن الطريق صح.</p></div>
+      <div class="card"><h4>7 · Sustain acceleration</h4><p>متعلنش النصر بدري، كمّل.</p></div>
+      <div class="card"><h4>8 · Institute change in culture</h4><p>ثبّت التغيير في الثقافة.</p></div>
+    </div>
+  </div>
+  <div class="tool"><h3>الخطوة دي أنهي واحدة من خطوات Kotter؟</h3><div class="drill" id="dr_kot"></div></div>
+
+  <div class="blk">
+    <h3>Bridges' Transition Model و ADKAR</h3>
+    <div class="key"><b>Bridges:</b> الـ change حدث خارجي (situational)، لكن الـ transition هي الرحلة النفسية اللي الناس بتعدّي بيها.</div>
+    <div id="fl_bridges"></div>
+    <div class="key"><b>ADKAR (Prosci، Hiatt 2006):</b> الشركة بتتغير بس لما الأفراد يتغيروا، واحد واحد.</div>
+    <div class="grid g3">
+      <div class="card"><h4>A · Awareness</h4><p>فاهم ليه التغيير محتاجينه، وإيه خطر إننا مانتغيرش.</p></div>
+      <div class="card"><h4>D · Desire</h4><p>عايز يدعم التغيير ويشارك فيه بنفسه.</p></div>
+      <div class="card"><h4>K · Knowledge</h4><p>عارف <b>إزاي</b> يتغير: المهارات والإجراءات والسلوكيات المطلوبة.</p></div>
+      <div class="card"><h4>A · Ability</h4><p>يقدر فعلاً يطبق المهارات والسلوكيات الجديدة في الشغل.</p></div>
+      <div class="card"><h4>R · Reinforcement</h4><p>يحافظ على التغيير بالتقدير والمكافآت والمؤشرات.</p></div>
+    </div>
+  </div>
+  <div class="tool" id="adTool">
+    <h3>ADKAR: الموظف ده واقف عند أنهي مرحلة؟</h3>
+    <div class="scen" id="ad_sc"><button data-s="a">مش فاهم ليه بنغيّر</button><button data-s="d">فاهم بس مش عايز</button><button data-s="k">عايز بس مش عارف إزاي</button><button data-s="ab">عارف بس مش قادر يطبّق</button><button data-s="r">طبّق ورجع للقديم</button></div>
+    <div class="lesson" id="ad_ls"></div>
+    <div id="ad_bar"></div>
+    <div class="kpis" id="ad_out"></div>
+  </div>
+
+  <div class="blk">
+    <h3>تختار أنهي نموذج؟</h3>
+    <div class="tbl"><table class="cmp2"><thead><tr><th>Model</th><th>Best for</th><th>Level</th></tr></thead><tbody>
+      <tr><td>Lewin</td><td>A simple, shared language about the phases of change</td><td>Organization</td></tr>
+      <tr><td>Kotter</td><td>Leading large, top-down organizational transformations</td><td>Organization</td></tr>
+      <tr><td>Bridges</td><td>Managing the human and emotional side of transition</td><td>Individual</td></tr>
+      <tr><td>ADKAR</td><td>Diagnosing where individuals or teams are getting stuck</td><td>Individual</td></tr>
+    </tbody></table></div>
+    <div class="key"><b>الخلاصة:</b> Lewin و Kotter بيوجّهوا الشركة، و Bridges و ADKAR بيوجّهوا الفرد.</div>
+  </div>
+  <div class="tool"><h3>أنهي نموذج يناسب الموقف؟</h3><div class="drill" id="dr_mod"></div></div>
+
+  <div class="blk">
+    <h3>أنواع التغيير و Theory E ضد Theory O</h3>
+    <div class="grid g4">
+      <div class="card"><h4>Incremental</h4><p>تحسينات صغيرة تدريجية على طرق الشغل الحالية.</p></div>
+      <div class="card"><h4>Transformational</h4><p>تحوّل جذري في الاستراتيجية أو الهيكل أو الثقافة.</p></div>
+      <div class="card"><h4>Planned</h4><p>مقصود ومبادر به استعداداً لاحتياجات متوقعة.</p></div>
+      <div class="card"><h4>Emergent</h4><p>بيطلع لوحده كرد فعل لأحداث مش متخطط لها.</p></div>
+    </div>
+    <div class="tbl"><table class="cmp2"><thead><tr><th>Beer &amp; Nohria (2000)</th><th>Theory E · Economic value</th><th>Theory O · Organizational capability</th></tr></thead><tbody>
+      <tr><td>Goal</td><td>Maximise economic value for shareholders, fast</td><td>Build long-term organizational capability and learning</td></tr>
+      <tr><td>Leadership</td><td>Top-down, driven by senior leaders and consultants</td><td>Participative, with employees engaged in the design</td></tr>
+      <tr><td>Levers</td><td>Structure, systems, cost cuts and incentives</td><td>Culture, behaviour and employee commitment</td></tr>
+    </tbody></table></div>
+  </div>
+  <div class="tool"><h3>Theory E ولا Theory O؟</h3><div class="drill" id="dr_eo"></div></div>
+
+  <div class="blk">
+    <h3>ليه الناس بتقاوم التغيير؟</h3>
+    <div class="grid g3">
+      <div class="card"><h4>1 · Fear of the unknown</h4><p>مش عارفين التغيير معناه إيه لدورهم ومستقبلهم.</p></div>
+      <div class="card"><h4>2 · Loss of control</h4><p>حاسين إن التغيير بيتعمل فيهم مش معاهم.</p></div>
+      <div class="card"><h4>3 · Poor communication</h4><p>الأسباب والفوايد مش واضحة، فالتغيير يبان عشوائي.</p></div>
+      <div class="card"><h4>4 · Distrust in leadership</h4><p>تجارب قديمة خلّتهم يشكّوا إن التغيير هيفيدهم.</p></div>
+      <div class="card"><h4>5 · Habit and comfort</h4><p>الطريقة الحالية حاسينها أأمن حتى لو مش مثالية.</p></div>
+      <div class="card"><h4>المقاومة معلومة</h4><p>شخّص مصدرها الأول بدل ما تعتبرها عداء.</p></div>
+    </div>
+    <h3>إستراتيجيات Kotter &amp; Schlesinger للتعامل مع المقاومة</h3>
+    <div class="grid g3">
+      <div class="card"><h4>1 · Communication</h4><p>اشرح المنطق والفوايد بوضوح وكرّر.</p></div>
+      <div class="card"><h4>2 · Participation</h4><p>شارك الناس في تصميم التغيير نفسه.</p></div>
+      <div class="card"><h4>3 · Support</h4><p>تدريب و coaching ودعم نفسي.</p></div>
+      <div class="card"><h4>4 · Negotiation</h4><p>حوافز للي هيخسروا من التغيير.</p></div>
+      <div class="card"><h4>5 · Facilitation</h4><p>شيل العوائق العملية اللي بتمنع التطبيق.</p></div>
+      <div class="card"><h4>6 · Coercion</h4><p>استخدم السلطة كآخر حل، لما السرعة حرجة.</p></div>
+    </div>
+  </div>
+  <div class="tool"><h3>أنهي إستراتيجية لمقاومة التغيير؟</h3><div class="drill" id="dr_res"></div></div>
+
+  <div class="tool" id="skTool">
+    <h3>Stakeholder mapping: حالة مجموعة التجزئة الخليجية</h3>
+    <div class="scen" id="sk_sc"><button data-s="ceo">رئيس المجموعة (العيلة)</button><button data-s="sm">مديرين الفروع الـ 60</button><button data-s="fin">المدير المالي</button><button data-s="staff">موظفين الفروع</button><button data-s="sup">الموردين</button></div>
+    <div class="lesson" id="sk_ls"></div>
+    <div class="viz3"><div class="vz"><div class="vzt">Power (up) × Interest (right)</div><div id="sk_grid"></div></div><div class="kpis" id="sk_out"></div></div>
+  </div>
+
+  <div class="blk">
+    <h3>دور القيادة و HR في التغيير</h3>
+    <div class="grid g4">
+      <div class="card"><h4>Set the vision</h4><p>صورة واضحة ومقنعة للمستقبل.</p></div>
+      <div class="card"><h4>Communicate often</h4><p>كرّر الرسالة أكتر بكتير مما تحس إنه كفاية.</p></div>
+      <div class="card"><h4>Model the behaviour</h4><p>تصرّف بشكل ظاهر متسق مع التغيير.</p></div>
+      <div class="card"><h4>Support your people</h4><p>خليك موجود ومتاح وقت الارتباك.</p></div>
+    </div>
+    <h3>أدوار HR عند Ulrich في التحوّل</h3>
+    <div class="grid g4">
+      <div class="card"><h4>Strategic Partner</h4><p>يربط خطط الناس والقدرات باستراتيجية التغيير.</p></div>
+      <div class="card"><h4>Change Agent</h4><p>يصمم العملية، ويبني الجاهزية، ويعمل coaching للقادة.</p></div>
+      <div class="card"><h4>Employee Champion</h4><p>يوصّل مخاوف الموظفين ويحمي الثقة وقت الارتباك.</p></div>
+      <div class="card"><h4>Administrative Expert</h4><p>يحدّث الأدوار والسياسات والمكافآت والأنظمة.</p></div>
+    </div>
+  </div>
+  <div class="tool"><h3>أنهي دور من أدوار HR عند Ulrich؟</h3><div class="drill" id="dr_ulr"></div></div>
+
+  <div class="blk">
+    <h3>بناء الجاهزية للتغيير</h3>
+    <div id="fl_ready"></div>
+  </div>
+
+  <div class="traps">
+    <div class="trap"><b>Change ≠ Transition (Bridges)</b><span class="tar">الـ change حدث خارجي، والـ transition رحلة نفسية: Ending ثم Neutral zone ثم New beginning.</span></div>
+    <div class="trap"><b>Knowledge ≠ Ability (ADKAR)</b><span class="tar">Knowledge = عارف إزاي. Ability = قادر يطبق فعلاً في الشغل.</span></div>
+    <div class="trap"><b>Coercion is the last resort</b><span class="tar">عند Kotter &amp; Schlesinger السلطة بتُستخدم بس لما السرعة حرجة.</span></div>
+    <div class="trap"><b>Theory E vs Theory O</b><span class="tar">E = قيمة اقتصادية سريعة ومن فوق. O = قدرة طويلة المدى وبمشاركة الموظفين.</span></div>
+    <div class="trap"><b>Don't declare victory too soon</b><span class="tar">من أهم أسباب الفشل، وده عكس خطوة Sustain acceleration عند Kotter و Refreeze عند Lewin.</span></div>
+    <div class="trap"><b>The "70% failure" claim</b><span class="tar">مشهور بس من غير أساس علمي ثابت (Hughes، 2011).</span></div>
+  </div>
+
+  <div class="blk"><h3>أسئلة بنمط الامتحان</h3><div class="grid g2" id="p_w12"></div></div>
+</section>
+
 <section id="names" hidden>
   <div class="sh"><div class="ref">CONFUSING PAIRS</div><h2>فخ المسميات</h2></div>
   <div class="blk"><h3 data-ck="nm_tbl">الأزواج اللي بتتلخبط</h3><div class="tbl"><table class="cmp2" id="nm_tbl"></table></div></div>
@@ -2093,7 +2469,7 @@ header.mast .scope{display:none}
   <div class="sh"><div class="ref">ESSAY PRACTICE</div><h2>تدريب مقالي: سؤال جديد كل مرة</h2></div>
   <div class="tool">
     <div class="scen">
-      <label class="sel">الأسبوع <select id="pr_wk"><option value="all">كل الأسابيع</option><option value="1">Week 1</option><option value="2">Week 2</option><option value="3">Week 3</option><option value="4">Week 4</option><option value="5">Week 5</option><option value="7">Week 7</option><option value="8">Week 8</option><option value="10">Week 10</option></select></label>
+      <label class="sel">الأسبوع <select id="pr_wk"><option value="all">كل الأسابيع</option><option value="1">Week 1</option><option value="2">Week 2</option><option value="3">Week 3</option><option value="4">Week 4</option><option value="5">Week 5</option><option value="7">Week 7</option><option value="8">Week 8</option><option value="10">Week 10</option><option value="11">Week 11</option><option value="12">Week 12</option></select></label>
       <label class="sel">التايمر <select id="pr_time"><option value="0">من غير</option><option value="8">8 دقايق</option><option value="12">12 دقيقة</option><option value="20">20 دقيقة</option></select></label>
       <button class="btn pri" id="pr_new">سؤال جديد</button>
       <span class="timer" id="pr_timer"></span>
@@ -2248,9 +2624,9 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const fmt=(x,d=0)=>{if(!isFinite(x))return "n/m";return x.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d})};
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 /* chosen weeks (start screen) */
-const CHK='mgt_ch_v1',WEEKS=['w1','w2','w3','w4','w5','w7','w8','w10'];
+const CHK='mgt_ch_v1',WEEKS=['w1','w2','w3','w4','w5','w7','w8','w10','w11','w12'];
 let CH=new Set([...WEEKS,'dl']);try{const s=JSON.parse(store.get(CHK)||'null');if(Array.isArray(s)&&s.length)CH=new Set(s)}catch(e){}
-const TABCH={w1:'w1',w2:'w2',w3:'w3',w4:'w4',w5:'w5',w7:'w7',w8:'w8',w10:'w10',case:'dl'};
+const TABCH={w1:'w1',w2:'w2',w3:'w3',w4:'w4',w5:'w5',w7:'w7',w8:'w8',w10:'w10',w11:'w11',w12:'w12',case:'dl'};
 const tabOn=t=>!TABCH[t]||CH.has(TABCH[t]);
 
 /* ---------- tabs ---------- */
@@ -2317,7 +2693,9 @@ board("bd_map",{t:"Managing People at Work",ar:"إدارة الأفراد في �
  {t:"W5 · Resourcing",ar:"الاستقطاب",l:["Job analysis · JD · PS|تحليل الوظيفة","Sources · Channels|منين نجيب","Selection · Metrics · Legal|نختار ونقيس"]},
  {t:"W7 · Human capital",ar:"رأس المال البشري",l:["General vs Specific|Becker","Investment model|نقل التعلم","Signaling · Criticisms|النقاش"]},
  {t:"W8 · Motivation & Benefits",ar:"التحفيز والمزايا",l:["Content · Process|النظريات","Justice · Self-Determination|العدل والذات","Total Rewards · Cost metrics|المزايا والتكلفة"]},
- {t:"W10 · Leadership",ar:"القيادة",l:["Power · Leadership vs management|التأثير","Trait · Behaviour · Contingency|النظريات","Transformational · EI · GLOBE|المناهج الحديثة"]}]},
+ {t:"W10 · Leadership",ar:"القيادة",l:["Power · Leadership vs management|التأثير","Trait · Behaviour · Contingency|النظريات","Transformational · EI · GLOBE|المناهج الحديثة"]},
+ {t:"W11 · Performance Management",ar:"إدارة الأداء",l:["Cycle · Goals · OKRs|الدورة والأهداف","Appraisal methods · Rating errors|التقييم","Feedback · Coaching · 9-Box|الحوار والتطوير"]},
+ {t:"W12 · Change Management",ar:"إدارة التغيير",l:["Lewin · Kotter · Theory E/O|الشركة","Bridges · ADKAR|الفرد","Resistance · Stakeholders · HR roles|قيادة التغيير"]}]},
  `<span class="mk">Define</span><i>→</i><span class="mk">Explain</span><i>→</i><span class="mk">Example</span><i>→</i><span class="mk red">Apply</span>`,"map_board");
 flow("fl_chain",[["W1 · Managers","الأدوات اللي كل مدير بيستخدمها"],["W2 · Context","الظروف اللي بنشتغل فيها"],["W3 · Strategy","نربط الناس بأهداف الشركة"],["W4 · Planning","نحدد الأعداد والمهارات"],["W5 · Resourcing","نجيب الناس ونختارهم"]]);
 
@@ -2774,7 +3152,19 @@ const NMP=[
  ["W10","Transactional","Transformational","تبادل: هدف ومكافأة ومتابعة، في مقابل رؤية وإلهام وتطوير (4 I's)"],
  ["W10","Coercive (Goleman)","Authoritative (Goleman)","\"اعمل اللي بقولك\" ومناخه سلبي، في مقابل \"تعالى معايا\" برؤية ومناخه أكتر إيجابية"],
  ["W10","Technical challenge","Adaptive challenge","مشكلة واضحة وحلها عند الخبراء، في مقابل محتاجة قيم وسلوك جديد من الناس نفسهم"],
- ["W10","In-group (LMX)","Out-group (LMX)","ثقة واستقلالية وفرص أكتر، في مقابل علاقة في حدود العقد ونية ترك أعلى"]];
+ ["W10","In-group (LMX)","Out-group (LMX)","ثقة واستقلالية وفرص أكتر، في مقابل علاقة في حدود العقد ونية ترك أعلى"],
+ ["W11","Performance appraisal","Performance management","حدث دوري عن اللي فات، في مقابل نظام مستمر طول السنة"],
+ ["W11","SMART goal","OKR","هدف واحد قابل للتحقيق وسنوي ومربوط بالمرتب، في مقابل هدف نوعي ونتايج طموحة كل ربع سنة ومنفصلة عن المرتب"],
+ ["W11","BARS","MBO","درجات مربوطة بسلوك محدد، في مقابل نتايج مقابل أهداف متفق عليها (بيتجاهل الإزاي)"],
+ ["W11","Central tendency","Leniency","الكل متوسط، في مقابل الكل أعلى من الحقيقي"],
+ ["W11","Recency bias","Contrast effect","الأحداث الأخيرة بتغلب، في مقابل المقارنة باللي قبله مش بالمعيار"],
+ ["W12","Knowledge (ADKAR)","Ability (ADKAR)","عارف إزاي، في مقابل قادر يطبّق فعلاً في الشغل"],
+ ["W12","Change (Bridges)","Transition (Bridges)","حدث خارجي، في مقابل رحلة نفسية"],
+ ["W12","Theory E","Theory O","قيمة اقتصادية سريعة من فوق، في مقابل قدرة طويلة المدى بالمشاركة"],
+ ["W12","Incremental change","Transformational change","تحسينات صغيرة تدريجية، في مقابل تحوّل جذري في الاستراتيجية أو الثقافة"],
+ ["W12","Planned change","Emergent change","مقصود ومبادر به، في مقابل بيطلع لوحده كرد فعل"],
+ ["W12","Participation","Coercion","شارك الناس في التصميم، في مقابل السلطة كآخر حل لما السرعة حرجة"],
+ ["W12","Keep satisfied","Keep informed","سلطة عالية واهتمام قليل، في مقابل سلطة قليلة واهتمام عالي"]];
 $("#nm_tbl").innerHTML=`<thead><tr><th>Week</th><th>A</th><th>B</th><th>الفرق</th></tr></thead><tbody>${NMP.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td class="arc">${r[3]}</td></tr>`).join("")}</tbody>`;
 
 (function(){
@@ -2819,6 +3209,10 @@ $("#nm_tbl").innerHTML=`<thead><tr><th>Week</th><th>A</th><th>B</th><th>الفر
   [10,"Distinguish between leadership and management using Kotter's framework. Do organisations need both?",[["Management copes with complexity: planning, organising, controlling",/complex|plan|organi[sz]|control/],["Leadership copes with change: direction, aligning, motivating",/change|direction|align|inspir|motivat/],["The debate: Zaleznik, Kotter, Mintzberg",/zaleznik|mintzberg|complementar/],["Need both: over-managed stagnates, over-led becomes chaotic",/both|stagnat|chao/]]],
   [10,"Explain French and Raven's bases of power and which ones build commitment.",[["Positional: legitimate, reward, coercive",/legitimate|reward|coercive/],["Personal: expert, referent",/expert|referent/],["Personal power builds commitment; coercive brings resistance",/commit|complian|resist/],["Effective influence tactics: rational persuasion, consultation",/persuasion|consult|inspiration/]]],
   [10,"Compare Fiedler's contingency model with Hersey and Blanchard's Situational Leadership model.",[["Fiedler: LPC and fixed style",/lpc|fixed/],["Fiedler: relations, task structure, position power",/relation|task structure|position power|favourab/],["Situational: competence and commitment, D1–D4",/competence|commitment|d1|d2|develop/],["Situational: S1 directing to S4 delegating; leader flexes",/direct|coach|support|delegat|flex|adapt/]]],
+  [11,"Distinguish performance management from performance appraisal and explain why organizations are moving to continuous feedback.",[["Appraisal is an event; management is a year-round system",/event|system|continuous|ongoing|year.round/],["The cycle: plan, monitor, develop, review, reward",/plan|monitor|develop|review|reward/],["Evidence: 14% inspired, rater effect 62%, feedback can backfire",/14|62|rater|deloitte|gallup|kluger/],["Continuous feedback: Adobe check-in or Deloitte snapshots; depends on manager skill",/adobe|deloitte|check.in|snapshot|manager skill/]]],
+  [11,"Identify common rating errors in appraisal and explain how to reduce them.",[["Halo/horns, recency, central tendency",/halo|horns|recency|central/],["Leniency/strictness, similar-to-me, contrast",/lenien|strict|similar|contrast/],["Evidence log and BARS",/evidence|log|bars|anchor|critical incident/],["Calibration sessions",/calibrat/]]],
+  [12,"Compare Lewin's model with Kotter's eight steps.",[["Lewin: unfreeze, change, refreeze",/unfreez|refreez/],["Kotter: urgency, coalition, vision, volunteer army",/urgency|coalition|vision|volunteer/],["Kotter: barriers, short-term wins, acceleration, culture",/barrier|short.term|accelerat|culture/],["When to use each: shared language vs large top-down transformation",/simple|language|large|top.down|transformation/]]],
+  [12,"Explain why people resist change and the strategies to manage resistance.",[["Causes: fear of the unknown, loss of control",/fear|unknown|control/],["Causes: poor communication, distrust, habit",/communicat|distrust|trust|habit|comfort/],["Strategies: communication, participation, support",/participat|support|educat/],["Strategies: negotiation, facilitation, coercion as last resort",/negotiat|facilitat|coerci|last resort/]]],
   [10,"Compare transactional and transformational leadership, using the Full Range model.",[["Transactional: contingent reward, management by exception",/contingent|exception|exchange/],["Transformational: the 4 I's",/idealised|idealized|inspiration|intellectual|individuali/],["Full Range: contingent reward nearly as effective; laissez-faire worst",/full range|laissez|passive/],["Effective leaders combine both (e.g. Mulally)",/both|combin|mulally|blend/]]],
   [5,"Evaluate six common recruitment channels.",[["Job boards",/job board/],["Referrals",/referral/],["Social media",/social/],["Agencies and campus",/agenc|campus/],["Internal postings",/internal/]]]];
  let cur=null,timer=null,left=0;
@@ -2845,7 +3239,7 @@ $("#rev_tbl").innerHTML=`<thead><tr><th>Week</th><th>القائمة</th><th>ال
  ["W2","Grouping types","4","Functional · Divisional · Matrix · Flat"],["W2","Authority types","3","Hierarchical · Centralized · Decentralized"],["W2","Handy's cultures","4","Power · Role · Task · Person"],["W2","Environment layers","3","Organization · Task · Macro"],["W2","Life cycle stages","4","Start-up · Growth · Maturity · Decline/Renewal"],
  ["W3","HR strategy elements","3","Vertical fit · Horizontal fit · Sustainable advantage"],["W3","SHRM stages","5","Analyze · Assess · Identify gaps · Formulate · Implement"],["W3","VRIN","4","Valuable · Rare · Inimitable · Non-substitutable"],["W3","Enablers / Barriers","5 + 5","Sponsorship · Line of sight · Managers · Data · Communication"],
  ["W4","HRP characteristics","3","Forward-looking · Data-informed · Action-oriented"],["W4","HRP stages","5","Review · Demand · Supply · Gap · Plans"],["W4","HRP activities","6","Demand · Utilization · Current manpower · Supply · Reconciliation · Decisions"],["W4","Demand methods","4","Judgment · Trend · Ratio · Work study"],["W4","Succession steps","4","Identify · Assess · Develop · Ready"],["W4","Challenges","5","Uncertainty · Data · Skills · Budget · Competition"],
- ["W5","Resourcing steps","5","Job analysis · Attraction · Recruitment · Selection · Onboarding"],["W5","Channels","6","Job boards · Referrals · Social · Agencies · Campus · Internal"],["W5","Selection methods","4","Interviews · Psychometric · Assessment centres · Work samples"],["W5","Metrics","3","Time · Cost · Quality of hire"],["W7","Human capital thinkers","4","Smith · Schultz · Becker · Mincer"],["W7","Investment model stages","5","Investment · Capability · Application · Performance · Return"],["W7","Criticisms","5","Structural barriers · Perfect markets · Social capital · Credentialism · Hard to isolate cause"],["W7","HR implications","4","Invest in training · Target specific skills · Career growth · Retention"],["W8","Motivation dimensions","3","Direction · Intensity · Persistence"],["W8","Process theories","3","Expectancy · Equity · Goal-setting"],["W10","French & Raven power bases","5 (+1)","Legitimate · Reward · Coercive · Expert · Referent (+ Information)"],["W10","Fiedler's situational factors","3","Leader-member relations · Task structure · Position power"],["W10","Path-Goal behaviours","4","Directive · Supportive · Participative · Achievement-oriented"],["W10","Situational Leadership styles","4","S1 Directing · S2 Coaching · S3 Supporting · S4 Delegating"],["W10","Transformational 4 I's","4","Idealised influence · Inspirational motivation · Intellectual stimulation · Individualised consideration"],["W10","Goleman EI components","5","Self-awareness · Self-regulation · Motivation · Empathy · Social skill"],["W10","Goleman styles","6","Coercive · Authoritative · Affiliative · Democratic · Pacesetting · Coaching"],["W10","Authentic leadership","4","Self-awareness · Relational transparency · Balanced processing · Internalised moral perspective"],["W10","Style diagnostic factors","4","Task · Team · Context · Leader"],["W8","Justice dimensions","3","Distributive · Procedural · Interactional"],["W8","Self-Determination needs","3","Autonomy · Competence · Relatedness"],["W8","Total Rewards","5","Compensation · Benefits · Wellbeing · Recognition · Career development"],["W8","Benefit types","6","Financial · Health · Work-life · Development · Family · Recognition"],["W8","Flexible benefits stages","6","Analysis · Segmentation · Design · Financial evaluation · Communication · Monitoring"],["W8","Cost metrics","4","Cost per employee · Benefits-to-payroll · Utilization · Cost per beneficiary"],["W5","Legal & ethical","5","Equal opportunity · Non-discrimination · Privacy · Transparency · Defensible"]
+ ["W5","Resourcing steps","5","Job analysis · Attraction · Recruitment · Selection · Onboarding"],["W5","Channels","6","Job boards · Referrals · Social · Agencies · Campus · Internal"],["W5","Selection methods","4","Interviews · Psychometric · Assessment centres · Work samples"],["W5","Metrics","3","Time · Cost · Quality of hire"],["W7","Human capital thinkers","4","Smith · Schultz · Becker · Mincer"],["W7","Investment model stages","5","Investment · Capability · Application · Performance · Return"],["W7","Criticisms","5","Structural barriers · Perfect markets · Social capital · Credentialism · Hard to isolate cause"],["W7","HR implications","4","Invest in training · Target specific skills · Career growth · Retention"],["W8","Motivation dimensions","3","Direction · Intensity · Persistence"],["W8","Process theories","3","Expectancy · Equity · Goal-setting"],["W10","French & Raven power bases","5 (+1)","Legitimate · Reward · Coercive · Expert · Referent (+ Information)"],["W10","Fiedler's situational factors","3","Leader-member relations · Task structure · Position power"],["W10","Path-Goal behaviours","4","Directive · Supportive · Participative · Achievement-oriented"],["W10","Situational Leadership styles","4","S1 Directing · S2 Coaching · S3 Supporting · S4 Delegating"],["W10","Transformational 4 I's","4","Idealised influence · Inspirational motivation · Intellectual stimulation · Individualised consideration"],["W10","Goleman EI components","5","Self-awareness · Self-regulation · Motivation · Empathy · Social skill"],["W10","Goleman styles","6","Coercive · Authoritative · Affiliative · Democratic · Pacesetting · Coaching"],["W10","Authentic leadership","4","Self-awareness · Relational transparency · Balanced processing · Internalised moral perspective"],["W10","Style diagnostic factors","4","Task · Team · Context · Leader"],["W11","Performance management cycle","5","Plan · Monitor · Develop · Review · Reward"],["W11","Goal-setting conditions","4","Commitment · Feedback · Task complexity · Self-efficacy"],["W11","Appraisal methods","6","Rating scale · BARS · MBO · Critical incidents · Forced distribution · Narrative"],["W11","Rating errors","6","Halo/Horns · Recency · Central tendency · Leniency/Strictness · Similar-to-me · Contrast"],["W11","Feedback principles","4","Specific · Timely · Balanced · Actionable"],["W11","GROW","4","Goal · Reality · Options · Will"],["W11","PIP steps","5","Name the gap · Agree the target · Provide support · Review often · Decide"],["W11","Tuckman stages","5","Forming · Storming · Norming · Performing · Adjourning"],["W12","Kotter's steps","8","Urgency · Coalition · Vision · Volunteer army · Remove barriers · Short-term wins · Sustain acceleration · Culture"],["W12","ADKAR","5","Awareness · Desire · Knowledge · Ability · Reinforcement"],["W12","Bridges' transition","3","Ending · Neutral zone · New beginning"],["W12","Types of change","4","Incremental · Transformational · Planned · Emergent"],["W12","Causes of resistance","5","Fear of the unknown · Loss of control · Poor communication · Distrust · Habit"],["W12","Resistance strategies","6","Communication · Participation · Support · Negotiation · Facilitation · Coercion"],["W12","Stakeholder strategies","4","Manage closely · Keep satisfied · Keep informed · Monitor"],["W12","Ulrich HR roles","4","Strategic Partner · Change Agent · Employee Champion · Administrative Expert"],["W8","Justice dimensions","3","Distributive · Procedural · Interactional"],["W8","Self-Determination needs","3","Autonomy · Competence · Relatedness"],["W8","Total Rewards","5","Compensation · Benefits · Wellbeing · Recognition · Career development"],["W8","Benefit types","6","Financial · Health · Work-life · Development · Family · Recognition"],["W8","Flexible benefits stages","6","Analysis · Segmentation · Design · Financial evaluation · Communication · Monitoring"],["W8","Cost metrics","4","Cost per employee · Benefits-to-payroll · Utilization · Cost per beneficiary"],["W5","Legal & ethical","5","Equal opportunity · Non-discrimination · Privacy · Transparency · Defensible"]
 ].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td><b>${r[2]}</b></td><td>${r[3]}</td></tr>`).join("")}</tbody>`;
 
 (function(){
@@ -2895,8 +3289,20 @@ $("#rev_tbl").innerHTML=`<thead><tr><th>Week</th><th>القائمة</th><th>ال
   ["In Fiedler's model, the leader's style is:",["Fixed, so match the leader to the situation","Changed for each follower","Always relationship-oriented","Chosen by the team"],0,"عند Fiedler الأسلوب ثابت."],
   ["A capable but cautious employee (D3) needs which style?",["S1 Directing","S2 Coaching","S3 Supporting","S4 Delegating"],2,"D3 ← S3 Supporting: توجيه قليل ودعم عالي."],
   ["Which has a negative relationship with leadership effectiveness?",["Contingent reward","Transformational","MBE – Active","Laissez-faire"],3,"Laissez-faire −.37: القيادة السلبية أسوأ حاجة."],
-  ["Goleman's style with the most positive effect on climate is:",["Coercive","Pacesetting","Authoritative","Democratic"],2,"Authoritative: \"Come with me.\""]];
- const QW=i=>i<7?"w1":i<12?"w2":i<18?"w3":i<24?"w4":i<30?"w5":i<34?"w7":i<40?"w8":"w10";
+  ["Goleman's style with the most positive effect on climate is:",["Coercive","Pacesetting","Authoritative","Democratic"],2,"Authoritative: \"Come with me.\""],
+  ["Performance appraisal is best described as:",["A year-round system","A periodic formal evaluation event within performance management","A coaching model","A goal framework"],1,"Appraisal = حدث، Management = نظام."],
+  ["Which appraisal method anchors each scale point to a concrete behaviour?",["MBO","Forced distribution","BARS","Narrative"],2,"BARS = Behaviourally Anchored Rating Scales."],
+  ["Rating everyone 'average' to avoid difficult conversations is:",["Halo effect","Central tendency","Recency bias","Contrast effect"],1,"Central tendency."],
+  ["OKRs are usually:",["Tied directly to bonus","Annual and private","Stretching, quarterly and separate from pay","Single achievable goals"],2,"OKRs طموحة وكل ربع سنة ومنفصلة عن المرتب."],
+  ["In the GROW model, 'What have you tried so far?' belongs to:",["Goal","Reality","Options","Will"],1,"Reality."],
+  ["Performance = f(Ability × Motivation × Opportunity) means a manager should first:",["Start a PIP","Diagnose which factor is missing","Cut pay","Use forced distribution"],1,"شخّص الأول قبل ما تتصرف."],
+  ["In Lewin's model, embedding the new state so it becomes normal is:",["Unfreeze","Change","Refreeze","Transition"],2,"Refreeze."],
+  ["Kotter's first step is to:",["Generate short-term wins","Create a sense of urgency","Form a vision","Remove barriers"],1,"Create a sense of urgency."],
+  ["Bridges' 'neutral zone' is:",["The final stage","An uncertain in-between period of high anxiety and creativity","Letting go of the old identity","A Kotter step"],1,"Ending ← Neutral zone ← New beginning."],
+  ["An employee was trained but cannot yet perform the new skills on the job. In ADKAR, they are stuck at:",["Awareness","Desire","Knowledge","Ability"],3,"Ability: يقدر يطبق فعلاً."],
+  ["Theory O change focuses on:",["Fast shareholder value through cost cuts","Long-term capability through culture and participation","Consultant-led restructuring","Incentive redesign only"],1,"O = Organizational capability."],
+  ["According to Kotter and Schlesinger, coercion should be used:",["First","When people lack information","As a last resort when speed is critical","Always with negotiation"],2,"Coercion آخر حل."]];
+ const QW=i=>i<7?"w1":i<12?"w2":i<18?"w3":i<24?"w4":i<30?"w5":i<34?"w7":i<40?"w8":i<46?"w10":i<52?"w11":"w12";
  window.MGT_QN=ch=>Q.filter((_,i)=>QW(i)===ch).length;
  let ok=0,done=0,QV=[];
  function render(){ok=0;done=0;QV=Q.map((_,i)=>i).filter(i=>CH.has(QW(i)));$("#quiz").innerHTML=QV.map((i,n)=>[Q[i],i,n]).map(([q,i,n])=>`<div class="qq" data-i="${i}"><div class="qt"><i>Q${n+1}</i>${q[0]}</div><div class="os">${q[1].map((o,k)=>`<button data-k="${k}">${o}</button>`).join("")}</div><div class="ex" hidden>${q[3]}</div></div>`).join("");
@@ -3175,6 +3581,212 @@ problems("#p_w10",[
   ar:"الخمس مكوّنات، والستة أساليب ومناخها، والربط بينهم."}
 ]);
 
+
+/* ================= W11 ================= */
+board("bd_w11",{t:"Performance Management",ar:"إدارة الأداء",s:"a year-round system, not an annual event",k:"oval",c:[
+ {t:"The cycle",ar:"الدورة",l:["Plan · Monitor · Develop|خطط وتابع وطوّر","Review · Reward|قيّم وكافئ"]},
+ {t:"Goals",ar:"الأهداف",l:["Goal-setting theory|Locke & Latham","SMART · OKRs|هدف واضح أو طموح"]},
+ {t:"Appraisal",ar:"التقييم",l:["Methods · BARS · MBO|طرق التقييم","Sources · 360°|مين بيقيّم","Rating errors · Calibration|الأخطاء وعلاجها"]},
+ {t:"Conversations",ar:"الحوار والتطوير",l:["SBI feedback · GROW coaching|feedback و coaching","AMO · PIP · 9-Box|ضعف الأداء والمواهب","Continuous feedback · Tuckman|الاتجاه الحديث"]}]},
+ [["5","Cycle stages","Plan · Monitor · Develop · Review · Reward"],["4","Goal conditions","Commitment · Feedback · Task complexity · Self-efficacy"],["6","Rating errors","Halo/Horns · Recency · Central tendency · Leniency/Strictness · Similar-to-me · Contrast"],["4","GROW","Goal · Reality · Options · Will"]],"w11_board");
+flow("fl_pmc",[["1 · Plan","نحط الأهداف والتوقعات مع بعض: النجاح شكله إيه؟"],["2 · Monitor","متابعة مستمرة: ماشيين صح؟ إيه اللي معطّلك؟"],["3 · Develop","coaching وتدريب ومهام صعبة: محتاج إيه بعد كده؟"],["4 · Review","تقييم رسمي مقارنة بالأهداف: اتحقق إيه وإزاي؟"],["5 · Reward","تقدير ومرتب وخطط نمو، وبعدها يرجع للـ Plan"]]);
+flow("fl_tuck",[["1 · Forming","مؤدبين وحذرين والأدوار مش واضحة. المدير: Direct"],["2 · Storming","الخلافات بتطلع وصراع على السلطة. المدير: Facilitate"],["3 · Norming","القواعد والثقة بتتكون. المدير: Facilitate"],["4 · Performing","استقلالية وإنتاجية عالية. المدير: Delegate"],["5 · Adjourning","الفريق بيخلص وبيتنقل. المدير: Recognise"]]);
+
+drill("#dr_okr",[
+ ["One annual goal for a payroll officer: process all salaries with zero errors by the 25th of each month","S","هدف واحد واضح وقابل للتحقيق وسنوي في دور مستقر = SMART."],
+ ["Objective: become the region's preferred supplier. KR1: +20% orders, KR2: on-time delivery 98%, KR3: NPS ≥ 60, reviewed quarterly","O","هدف نوعي + 3 نتايج قابلة للقياس كل ربع سنة = OKR."],
+ ["A stretch target where hitting 70% is considered a success, shared publicly with all teams","O","طموح ومعلن ومش مربوط بالمرتب = OKR."],
+ ["A goal tied directly to this year's bonus rating","S","المربوط بالمرتب والدرجة غالباً SMART."]
+],[{k:"S",l:"SMART goal"},{k:"O",l:"OKR"}]);
+
+drill("#dr_apm",[
+ ["Each point on the scale is described by a concrete behaviour, e.g. '4 = responds within 24 hours'","B","سلوك محدد لكل درجة = BARS."],
+ ["The manager rates the salesperson against the targets they agreed in January","M","نتايج مقابل أهداف متفق عليها = MBO."],
+ ["The supervisor keeps a log of notable good and bad events throughout the year","C","Critical incidents: بيقلل الـ recency bias."],
+ ["Only 10% of each team may receive the top rating and 10% must be rated lowest","F","نسب ثابتة = Forced distribution."],
+ ["The manager rates 'teamwork' and 'initiative' from 1 to 5","G","Graphic rating scale: سريع بس عرضة للتحيز."],
+ ["The manager writes two paragraphs describing the employee's year","N","Narrative / essay."]
+],[{k:"G",l:"Rating scale"},{k:"B",l:"BARS"},{k:"M",l:"MBO"},{k:"C",l:"Critical incidents"},{k:"F",l:"Forced distribution"},{k:"N",l:"Narrative"}]);
+
+drill("#dr_err",[
+ ["An engineer gave an excellent presentation to the CEO, so his manager rates him high on everything","H","صفة واحدة لوّنت الكل = Halo."],
+ ["A technician's mistake last week outweighs eleven months of good work","R","الأحداث الأخيرة غلبت = Recency."],
+ ["A supervisor rates all 12 team members '3 out of 5' to avoid arguments","T","الكل متوسط = Central tendency."],
+ ["A manager rates everyone 'exceeds expectations' every year","L","أعلى من الحقيقي دايماً = Leniency."],
+ ["A manager rates a graduate from his own university more favourably","S","Similar-to-me."],
+ ["An average employee looks weak because she was reviewed right after the team's star","C","Contrast effect: بيقارن باللي قبله مش بالمعيار."]
+],[{k:"H",l:"Halo / Horns"},{k:"R",l:"Recency"},{k:"T",l:"Central tendency"},{k:"L",l:"Leniency"},{k:"S",l:"Similar-to-me"},{k:"C",l:"Contrast"}]);
+
+drill("#dr_grow",[
+ ["What would a great outcome look like for you by next quarter?","G","Goal."],
+ ["What have you tried so far, and what happened?","R","Reality."],
+ ["If there were no constraints, what would you do?","O","Options."],
+ ["What's your first step, and when will you take it?","W","Will."],
+ ["What is getting in the way right now?","R","Reality: الوضع الحالي بصراحة."]
+],[{k:"G",l:"Goal"},{k:"R",l:"Reality"},{k:"O",l:"Options"},{k:"W",l:"Will"}]);
+
+drill("#dr_tuck",[
+ ["New team, everyone polite and unsure of their roles","1","Forming ← المدير يوجّه (Direct)."],
+ ["Arguments about priorities and who leads what","2","Storming ← المدير يسهّل (Facilitate)."],
+ ["The team has agreed ways of working and trust is growing","3","Norming ← Facilitate."],
+ ["The team runs itself and delivers high output","4","Performing ← Delegate."],
+ ["The project is ending and members move to other teams","5","Adjourning ← Recognise."]
+],[{k:"1",l:"Forming"},{k:"2",l:"Storming"},{k:"3",l:"Norming"},{k:"4",l:"Performing"},{k:"5",l:"Adjourning"}]);
+
+/* AMO diagnosis tool */
+(function(){
+ const S={
+  a:{f:"Ability",v:[2,8,8],l:"<b>فني جديد بيغلط في المعايرة:</b> متحمس والمعدات موجودة، بس لسه مااتعلمش الطريقة صح. المشكلة في الـ <b>Ability</b> (يقدر؟).",r:"تدريب عملي و coaching على المعايرة، أو إعادة تصميم الخطوات"},
+  m:{f:"Motivation",v:[9,3,8],l:"<b>مهندس شاطر بقى بيتأخر ومش مهتم:</b> عنده المهارة والطريق مفتوح، بس الحماس وقع. المشكلة في الـ <b>Motivation</b> (عايز؟).",r:"وضّح الأهداف، اتكلم معاه عن التوافق مع الدور، قدّر مجهوده، واسأل بـ SBI إيه اللي حصل"},
+  o:{f:"Opportunity",v:[8,8,2],l:"<b>مشرف ماعندوش قطع غيار:</b> قادر وعايز، بس العوائق بتمنعه. المشكلة في الـ <b>Opportunity</b> (الطريق مفتوح؟). تقييمه بضعف هنا ظلم.",r:"شيل العوائق: وفّر الموارد وصلّح عملية الصرف من المخزن"}};
+ function go(k){const s=S[k];press("#amo_sc",k);$("#amo_ls").innerHTML=s.l;const sc=s.v[0]*s.v[1]*s.v[2];
+  $("#amo_out").innerHTML=kpi("Ability",s.v[0]+" / 10")+kpi("Motivation",s.v[1]+" / 10")+kpi("Opportunity",s.v[2]+" / 10")+kpi("Performance (A × M × O)",`<span style="color:${sc<300?"var(--red)":"var(--teal)"}">${sc} / 1000</span>`)+kpi("The weak factor",`<span style="color:var(--blue)">${s.f}</span>`)+kpi("Response",`<span style="font-size:.85rem;font-weight:700">${s.r}</span>`)}
+ $$("#amo_sc button").forEach(b=>b.onclick=()=>go(b.dataset.s));go("a");
+})();
+
+/* 9-box tool */
+(function(){
+ const CELLS=[["Rough Diamond","Future Star","Star"],["Inconsistent Player","Core Player","High Performer"],["Talent Risk","Effective","Trusted Professional"]];
+ const S={
+  star:{r:0,c:2,l:"<b>أداء عالي وإمكانيات عالية:</b> ده <b>Star</b>. قدّره، ودّيله مهام صعبة، وحطه في خطة التعاقب، واحتفظ بيه.",a:"Recognition, stretch roles, succession"},
+  rough:{r:0,c:0,l:"<b>إمكانيات عالية والأداء لسه ضعيف:</b> ده <b>Rough Diamond</b>. غالباً جديد أو في الدور الغلط. ادّيله coaching وأهداف واضحة ووقت.",a:"Coaching, clear goals, check role fit"},
+  pro:{r:2,c:2,l:"<b>أداء عالي وإمكانيات محدودة:</b> ده <b>Trusted Professional</b>. خبير في مكانه. قدّره واحتفظ بيه، ومتضغطش عليه لترقية مش مناسبة.",a:"Recognise, retain, use as expert or mentor"},
+  core:{r:1,c:1,l:"<b>أداء ثابت وإمكانيات متوسطة:</b> ده <b>Core Player</b>، وده قلب معظم الفرق. تطوير مستمر ومسؤوليات أوسع، ومتهملهوش.",a:"Continued development, broader responsibilities"},
+  risk:{r:2,c:0,l:"<b>أداء ضعيف وإمكانيات محدودة:</b> ده <b>Talent Risk</b>. خطة تحسين (PIP) عادلة بدعم ومراحل، وبعدها قرار.",a:"Fair PIP with support, then decide"}};
+ function go(k){const s=S[k];press("#nb_sc",k);$("#nb_ls").innerHTML=s.l;
+  $("#nb_grid").innerHTML=`<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;direction:ltr">${CELLS.map((row,r)=>row.map((n,c)=>`<div style="border-radius:10px;padding:8px 6px;min-height:54px;display:grid;place-items:center;text-align:center;font-size:.78rem;font-weight:700;border:2px solid ${r===s.r&&c===s.c?"var(--blue)":"var(--rule)"};background:${r===s.r&&c===s.c?"var(--blue-soft)":"var(--card)"}">${n}</div>`).join("")).join("")}</div>`;
+  $("#nb_out").innerHTML=kpi("Box",CELLS[s.r][s.c])+kpi("Potential",["High","Medium","Low"][s.r])+kpi("Performance",["Low","Medium","High"][s.c])+kpi("Action",`<span style="font-size:.85rem;font-weight:700;color:var(--blue)">${s.a}</span>`)}
+ $$("#nb_sc button").forEach(b=>b.onclick=()=>go(b.dataset.s));go("core");
+})();
+
+problems("#p_w11",[
+ {t:"Performance management ضد appraisal",tag:"Essay",
+  q:"Distinguish performance management from performance appraisal, and explain why many organizations are moving away from the traditional annual review.",
+  s:["Appraisal = حدث دوري رسمي عن اللي فات. Management = نظام مستمر.","الدورة: Plan و Monitor و Develop و Review و Reward.","الدليل: 14% بس اتلهموا، وحوالي 2 مليون ساعة في Deloitte، و62% من الاختلاف من المقيِّم، وتلت الـ feedback خلّى الأداء أسوأ.","الاتجاه: continuous feedback زي Adobe و Deloitte، بس بيعتمد على مهارة المدير ولازم يغذّي قرارات المرتب."],
+  a:"<p>Performance appraisal is an event: a periodic, formal evaluation of past performance, often linked to a rating and to pay. Performance management is a system: an ongoing cycle of planning goals, monitoring progress, developing capability, reviewing results and rewarding contribution, designed to align individual effort with strategy and to improve future performance.</p><p>The traditional annual review costs a lot and changes little. Only 14% of employees strongly agree their reviews inspire them to improve (Gallup); Deloitte found it spent close to 2 million hours a year on performance management and that 62% of rating variance reflected the rater rather than the person rated; and about a third of feedback interventions actually made performance worse (Kluger and DeNisi). Organizations such as Adobe and Deloitte therefore replaced annual ratings with frequent check-ins and performance snapshots. Continuous feedback is timelier and lower-stakes, but it depends on manager skill and discipline, and it must still provide a fair basis for pay and promotion.</p>",
+  ar:"الفرق بين الحدث والنظام، والأدلة على فشل التقييم السنوي، والاتجاه الجديد ومخاطره."},
+ {t:"Goal-setting و SMART و OKRs",tag:"Short answer",
+  q:"Explain goal-setting theory and compare SMART goals with OKRs.",
+  s:["Locke & Latham: أهداف محددة وصعبة أحسن من 'اعمل أحسن ما عندك'.","بتشتغل عن طريق: توجيه الانتباه، تحريك المجهود، الاستمرار، والبحث عن طرق أحسن.","الشروط الأربعة: commitment و feedback و task complexity و self-efficacy.","SMART: هدف واحد، قابل للتحقيق، سنوي، مربوط بالمرتب. OKR: هدف نوعي + 3–5 نتايج، طموح (70% نجاح)، ربع سنوي، معلن، منفصل عن المرتب."],
+  a:"<p>Locke and Latham's goal-setting theory shows that specific, difficult goals lead to higher performance than vague “do your best” goals. Goals work by directing attention, mobilising effort, increasing persistence and prompting people to search for better strategies. The effect holds only when people are committed to the goal, receive feedback on progress, believe the goal is reachable (self-efficacy), and, for complex or novel work, when learning goals are used instead of hard outcome targets.</p><p>SMART goals are single, well-defined goals (Specific, Measurable, Achievable, Relevant, Time-bound), usually private, annual and often tied to ratings and bonus; they suit stable roles with clear deliverables. OKRs combine a qualitative Objective with three to five measurable Key Results; they are deliberately stretching (around 70% attainment can count as success), often public, reviewed quarterly and usually kept separate from pay so that goals stay ambitious. They suit fast-moving strategy and cross-team alignment.</p>",
+  ar:"النظرية وشروطها، ومقارنة SMART بـ OKRs."},
+ {t:"أخطاء التقييم وعلاجها",tag:"Application",
+  q:"A manager's ratings show that almost everyone received 'meets expectations', and one employee's recent mistake dominated her review. Identify the rating errors and recommend how to reduce bias.",
+  s:["الكل متوسط = central tendency.","الغلطة الأخيرة = recency bias.","أخطاء تانية ممكن تذكرها: halo/horns، leniency، similar-to-me، contrast.","العلاج: سجل أدلة طول السنة، BARS، قيّم competency واحدة للكل، calibration، critical incidents."],
+  a:"<p>Rating almost everyone as “meets expectations” is <b>central tendency</b>: the manager avoids difficult conversations by placing everyone in the middle. Letting one recent mistake dominate the review is <b>recency bias</b>, where recent events outweigh the whole review period. Other common errors include the halo or horns effect, leniency or strictness, similar-to-me bias and the contrast effect.</p><p>To reduce bias, the manager should keep a year-round evidence log (or use the critical incidents method), rate against behaviourally anchored scales (BARS) rather than vague traits, rate one competency across all employees before moving to the next, and take part in calibration sessions where managers must justify their ratings to peers. These steps base ratings on evidence and make them more consistent and defensible.</p>",
+  ar:"Central tendency و Recency، وعلاجهم بالأدلة و BARS و calibration."},
+ {t:"ضعف الأداء بعدل",tag:"Application",
+  q:"An experienced supervisor's output has dropped for three months. Using the Ability–Motivation–Opportunity framework, explain how a manager should diagnose and address the problem fairly.",
+  s:["Performance = f(Ability × Motivation × Opportunity).","شخّص الأول: يقدر؟ عايز؟ الطريق مفتوح؟","الحل حسب السبب: تدريب، أو تحفيز ووضوح، أو شيل عوائق.","ابدأ بحوار SBI و GROW.","لو محتاج: PIP بـ 5 خطوات: Name the gap و Agree the target و Provide support و Review often و Decide."],
+  a:"<p>Performance is a function of Ability × Motivation × Opportunity, so the manager should diagnose before acting. Can the supervisor do the work (ability)? Does he want to (motivation)? Is the way clear (opportunity)? For an experienced supervisor whose output has recently dropped, ability is less likely to be the cause; the manager should check for blockers such as missing resources or process problems, and for motivational causes such as unclear goals, poor fit or lack of recognition.</p><p>The manager should open with a specific, non-judgemental SBI conversation and use GROW coaching to let the supervisor explain the reality and propose options. If performance does not recover, a fair Performance Improvement Plan should name the gap with evidence, agree SMART targets, provide support such as coaching and resources, review progress weekly or bi-weekly with documentation, and end in a clear decision: close successfully, extend, redeploy, or exit with due process.</p>",
+  ar:"شخّص بـ AMO الأول، وبعدين حوار SBI و GROW، وآخر حاجة PIP عادل."}
+]);
+
+
+/* ================= W12 ================= */
+board("bd_w12",{t:"Change Management",ar:"إدارة التغيير",s:"from current state to desired future state",k:"oval",c:[
+ {t:"Why it matters",ar:"ليه مهم",l:["Strategic capability|AI، شغل هجين، تحوّل","Why change fails|إحساس بالإلحاح، قيادة، تواصل","The 70% claim|نظرة نقدية"]},
+ {t:"Organization models",ar:"نماذج الشركة",l:["Lewin|Unfreeze · Change · Refreeze","Kotter|8 خطوات","Theory E · Theory O|Beer & Nohria"]},
+ {t:"Individual models",ar:"نماذج الفرد",l:["Bridges|Ending · Neutral · New beginning","ADKAR|Awareness → Reinforcement"]},
+ {t:"Leading change",ar:"قيادة التغيير",l:["Resistance · Kotter & Schlesinger|6 إستراتيجيات","Stakeholder mapping|Power × Interest","Leaders · HR (Ulrich) · Readiness|الأدوار والجاهزية"]}]},
+ [["3","Lewin","Unfreeze · Change · Refreeze"],["8","Kotter steps","Urgency · Coalition · Vision · Volunteer army · Barriers · Short-term wins · Acceleration · Culture"],["5","ADKAR","Awareness · Desire · Knowledge · Ability · Reinforcement"],["6","Resistance strategies","Communication · Participation · Support · Negotiation · Facilitation · Coercion"]],"w12_board");
+flow("fl_lewin",[["1 · Unfreeze","نبني وعي بالحاجة للتغيير ونفكّك طريقة التفكير الحالية"],["2 · Change","ننتقل لطرق شغل جديدة بدعم واتجاه واضح"],["3 · Refreeze","نرسّخ الوضع الجديد علشان يبقى الطبيعي"]]);
+flow("fl_bridges",[["1 · Ending","ساعد الناس يسيبوا الهوية القديمة، واعترف باللي هيخسروه"],["2 · Neutral zone","فترة وسط مش واضحة: قلق عالي بس إبداع عالي كمان"],["3 · New beginning","الناس بتلتزم بالطريقة الجديدة بهدف واضح ودور فيها"]]);
+flow("fl_ready",[["Assess readiness","افهم الاتجاهات والقدرة والاستعداد للتغيير قبل ما تبدأ"],["Plan communication","مين محتاج يسمع إيه، وإمتى، وبأنهي قناة"],["Identify champions","لاقي ناس موثوقين في كل مكان يساعدوا يوصّلوا الرسالة"]]);
+
+drill("#dr_kot",[
+ ["The CEO shares data showing the company will lose its biggest client within a year","1","Create a sense of urgency."],
+ ["A team of respected managers from every department is formed to lead the programme","2","Build a guiding coalition."],
+ ["Leaders describe a clear picture of the factory in three years","3","Form a strategic vision."],
+ ["Outdated approval rules that slow the new process are removed","5","Enable action by removing barriers."],
+ ["The first line to adopt the new system celebrates a 20% cut in downtime after six weeks","6","Generate short-term wins."],
+ ["The new behaviours are written into hiring, promotion and performance reviews","8","Institute change in culture."]
+],[{k:"1",l:"1 Urgency"},{k:"2",l:"2 Coalition"},{k:"3",l:"3 Vision"},{k:"5",l:"5 Barriers"},{k:"6",l:"6 Short-term wins"},{k:"8",l:"8 Culture"}]);
+
+drill("#dr_mod",[
+ ["The board wants a roadmap for a company-wide digital transformation","K","Kotter: تحوّل كبير من فوق."],
+ ["A manager needs a simple way to explain the phases of change to the team","L","Lewin: لغة بسيطة مشتركة."],
+ ["Employees feel lost and anxious after their department was merged","B","Bridges: الجانب النفسي والعاطفي."],
+ ["Some staff attended training but still are not using the new system; where are they stuck?","A","ADKAR: تشخيص الأفراد."]
+],[{k:"L",l:"Lewin"},{k:"K",l:"Kotter"},{k:"B",l:"Bridges"},{k:"A",l:"ADKAR"}]);
+
+drill("#dr_eo",[
+ ["Consultants design a cost-cutting restructure to raise the share price within a year","E","قيمة اقتصادية سريعة ومن فوق = Theory E."],
+ ["Employees join workshops to redesign how their teams work and learn","O","مشاركة وبناء قدرة = Theory O."],
+ ["Bonuses are changed to reward cost reduction targets","E","Incentives و systems = E."],
+ ["The company invests in culture and commitment for long-term capability","O","ثقافة والتزام = O."]
+],[{k:"E",l:"Theory E"},{k:"O",l:"Theory O"}]);
+
+drill("#dr_res",[
+ ["Operators don't understand why the new system is needed","C","Communication: اشرح المنطق والفوايد."],
+ ["Supervisors are invited to help design the new shift schedule","P","Participation."],
+ ["Staff are anxious about learning the new software","S","Support: تدريب و coaching ودعم."],
+ ["Employees who will lose overtime are offered a one-off allowance","N","Negotiation: حوافز للي هيخسر."],
+ ["Old forms that keep people using the old process are removed from the system","F","Facilitation: شيل العوائق العملية."],
+ ["A safety rule must be adopted tomorrow, so management mandates it","X","Coercion: آخر حل لما السرعة حرجة."]
+],[{k:"C",l:"Communication"},{k:"P",l:"Participation"},{k:"S",l:"Support"},{k:"N",l:"Negotiation"},{k:"F",l:"Facilitation"},{k:"X",l:"Coercion"}]);
+
+drill("#dr_ulr",[
+ ["HR aligns workforce plans and capabilities with the transformation strategy","S","Strategic Partner."],
+ ["HR designs the change process and coaches leaders through it","C","Change Agent."],
+ ["HR voices employee concerns and protects trust during disruption","E","Employee Champion."],
+ ["HR updates job roles, policies, rewards and HR systems to match the change","A","Administrative Expert."]
+],[{k:"S",l:"Strategic Partner"},{k:"C",l:"Change Agent"},{k:"E",l:"Employee Champion"},{k:"A",l:"Administrative Expert"}]);
+
+/* ADKAR diagnostic tool */
+(function(){
+ const ST=["Awareness","Desire","Knowledge","Ability","Reinforcement"];
+ const S={
+  a:{i:0,l:"<b>مش فاهم ليه بنغيّر:</b> واقف عند <b>Awareness</b>. محدش شرحله ليه التغيير لازم وإيه خطر إننا مانتغيرش.",r:"اشرح السبب والخطر بوضوح وكرّر (Communication)"},
+  d:{i:1,l:"<b>فاهم بس مش عايز:</b> واقف عند <b>Desire</b>. شايف إن التغيير مش في مصلحته أو خايف.",r:"شاركه في التصميم، وورّيه مكسبه، واسمع مخاوفه (Participation و Negotiation)"},
+  k:{i:2,l:"<b>عايز بس مش عارف إزاي:</b> واقف عند <b>Knowledge</b>. محتاج يعرف الإجراءات والمهارات الجديدة.",r:"تدريب وأدلة استخدام واضحة"},
+  ab:{i:3,l:"<b>عارف بس مش قادر يطبّق:</b> واقف عند <b>Ability</b>. اتدرّب بس في الشغل الحقيقي مش قادر.",r:"ممارسة على الشغل نفسه، و coaching، ووقت، وشيل العوائق (Facilitation)"},
+  r:{i:4,l:"<b>طبّق ورجع للقديم:</b> واقف عند <b>Reinforcement</b>. مفيش حاجة بتثبّت التغيير.",r:"تقدير ومكافآت ومؤشرات، وشيل الطريقة القديمة (زي Refreeze عند Lewin)"}};
+ function go(k){const s=S[k];press("#ad_sc",k);$("#ad_ls").innerHTML=s.l;
+  $("#ad_bar").innerHTML=`<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px;direction:ltr">${ST.map((n,i)=>`<div style="border-radius:10px;padding:10px 4px;text-align:center;font-size:.8rem;font-weight:800;color:${i<s.i?"#fff":i===s.i?"var(--red)":"var(--ink-2)"};background:${i<s.i?"var(--teal)":i===s.i?"var(--red-soft)":"var(--tint)"};border:2px solid ${i===s.i?"var(--red)":"transparent"}">${n[0]} · ${n}</div>`).join("")}</div>`;
+  $("#ad_out").innerHTML=kpi("Stuck at",`<span style="color:var(--red)">${ST[s.i]}</span>`)+kpi("Stages completed",s.i+" / 5")+kpi("What to do",`<span style="font-size:.85rem;font-weight:700;color:var(--blue)">${s.r}</span>`)}
+ $$("#ad_sc button").forEach(b=>b.onclick=()=>go(b.dataset.s));go("a");
+})();
+
+/* Stakeholder map tool */
+(function(){
+ const Q={mc:["Manage closely","High power, high interest: involve them in key decisions"],ks:["Keep satisfied","High power, low interest: brief them and address concerns early"],ki:["Keep informed","Low power, high interest: communicate often; recruit as champions"],mo:["Monitor","Low power, low interest: share updates and watch for shifts"]};
+ const S={
+  ceo:{q:"mc",p:"High",i:"High",l:"<b>رئيس المجموعة:</b> سلطة عالية واهتمام عالي، فهو الراعي الأساسي. <b>Manage closely</b>: شاركه في القرارات الكبيرة."},
+  sm:{q:"mc",p:"High",i:"High",l:"<b>مديرين الفروع:</b> قلقانين، والتغيير بيمسّهم مباشرة (المرتب بالأداء والنظام الجديد)، وهما اللي هينفذوا، فتأثيرهم عالي. <b>Manage closely</b>: شاركهم في التصميم (Participation) وادّيهم دعم وتدريب، واعمل منهم champions."},
+  fin:{q:"ks",p:"High",i:"Low",l:"<b>المدير المالي:</b> سلطة عالية على الميزانية بس اهتمامه بالتفاصيل اليومية أقل. <b>Keep satisfied</b>: ادّيله ملخصات، وجاوب مخاوفه عن التكلفة بدري."},
+  staff:{q:"ki",p:"Low",i:"High",l:"<b>موظفين الفروع:</b> سلطتهم قليلة بس التغيير بيمسّهم جداً. <b>Keep informed</b>: تواصل كتير معاهم، وحوّل المتحمسين منهم لـ champions."},
+  sup:{q:"mo",p:"Low",i:"Low",l:"<b>الموردين:</b> سلطة واهتمام قليلين بالتغيير الداخلي. <b>Monitor</b>: ادّيهم تحديثات وراقب لو موقفهم اتغير."}};
+ function go(k){const s=S[k];press("#sk_sc",k);$("#sk_ls").innerHTML=s.l;
+  const cell=q=>`<div style="border-radius:12px;padding:10px;border:2px solid ${q===s.q?"var(--blue)":"var(--rule)"};background:${q===s.q?"var(--blue-soft)":"var(--card)"};display:grid;gap:2px"><b>${Q[q][0]}</b><span class="muted" style="font-size:.76rem">${Q[q][1]}</span></div>`;
+  $("#sk_grid").innerHTML=`<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;direction:ltr">${cell("ks")}${cell("mc")}${cell("mo")}${cell("ki")}</div>`;
+  $("#sk_out").innerHTML=kpi("Power",s.p)+kpi("Interest",s.i)+kpi("Strategy",`<span style="color:var(--blue)">${Q[s.q][0]}</span>`)}
+ $$("#sk_sc button").forEach(b=>b.onclick=()=>go(b.dataset.s));go("ceo");
+})();
+
+problems("#p_w12",[
+ {t:"Lewin ضد Kotter",tag:"Essay",
+  q:"Compare Lewin's three-stage model with Kotter's eight-step model. When is each most useful?",
+  s:["Lewin: Unfreeze ثم Change ثم Refreeze. لغة بسيطة مشتركة.","Kotter: الـ 8 خطوات بالترتيب. خريطة مفصّلة للتحوّل الكبير من فوق.","الربط: خطوات Kotter 1–4 قريبة من Unfreeze، و5–7 من Change، و8 من Refreeze.","الاتنين على مستوى الشركة، و Bridges و ADKAR على مستوى الفرد.","مثال: Microsoft مع Nadella."],
+  a:"<p>Lewin's model describes change in three stages: unfreeze (build awareness of the need for change and loosen current mindsets), change (move to new ways of working with support and clear direction) and refreeze (embed the new state so it becomes normal). It offers a simple, shared language for the phases of change. Microsoft under Satya Nadella illustrates it: the culture was reframed from “know-it-alls” to “learn-it-alls”, the company shifted to cloud-first and opened up to partners, and the new behaviours were embedded in leadership principles and performance reviews.</p><p>Kotter's eight steps give a more detailed roadmap for large, top-down transformations: create urgency, build a guiding coalition, form a strategic vision, enlist a volunteer army, remove barriers, generate short-term wins, sustain acceleration and institute change in the culture. Steps one to four broadly prepare the organization (unfreezing), steps five to seven drive the change, and step eight refreezes it. Both guide the organization; Bridges and ADKAR are better for the individual side of change.</p>",
+  ar:"Lewin بسيط بـ 3 مراحل، و Kotter خريطة مفصلة بـ 8 خطوات، والربط بينهم، ومثال Microsoft."},
+ {t:"المقاومة وإستراتيجياتها",tag:"Application",
+  q:"A family retail group in the Gulf is rolling out an AI inventory system and performance-based pay across 60 stores. Store managers are anxious. Explain the likely causes of their resistance and recommend strategies to manage it.",
+  s:["الأسباب: الخوف من المجهول (المرتب بالأداء)، فقدان السيطرة، تواصل ضعيف، عدم ثقة، العادة.","Stakeholder map: مديرين الفروع سلطة واهتمام عاليين ← Manage closely.","الإستراتيجيات: Communication (ليه)، Participation (يصمموا مقاييس الأداء)، Support (تدريب على الـ AI)، Facilitation، و Negotiation لو حد هيخسر. والـ Coercion آخر حل.","نموذج مناسب: Kotter للخطة، و ADKAR لتشخيص كل مدير.","أول 90 يوم: readiness، champions، فرع تجريبي و short-term win."],
+  a:"<p>Store managers are likely to resist because of fear of the unknown (how AI and performance-based pay will affect their jobs and income), loss of control (decisions moving to a system), poor communication about why the change is needed, possible distrust after past initiatives, and the comfort of existing habits. Resistance is information, so the first step is to diagnose its source.</p><p>On a stakeholder map, store managers have high power and high interest, so they should be managed closely. Using Kotter and Schlesinger, the company should communicate the business case repeatedly, involve managers in designing the performance measures (participation), provide training and coaching on the new system (support), remove practical barriers such as old manual processes (facilitation), and offer transition incentives to anyone who stands to lose (negotiation), keeping coercion as a last resort. Kotter's eight steps can structure the rollout, starting with a pilot in a few stores to create a short-term win and identifying credible champions, while ADKAR helps diagnose where each manager is stuck, for example knowing how the system works but lacking the desire or ability to use it.</p>",
+  ar:"أسباب المقاومة، ومديرين الفروع Manage closely، والست إستراتيجيات، وخطة بـ Kotter و ADKAR."},
+ {t:"Bridges و ADKAR",tag:"Short answer",
+  q:"Explain why change must be managed at the individual level, using Bridges' transition model and the ADKAR model.",
+  s:["Bridges: change حدث، transition رحلة نفسية: Ending و Neutral zone و New beginning.","ADKAR: الشركة بتتغير لما الأفراد يتغيروا: Awareness و Desire و Knowledge و Ability و Reinforcement.","ADKAR بيشخّص الفرد واقف فين.","المدير يتعامل مع المشاعر ويوفّر الدعم في كل مرحلة."],
+  a:"<p>Organizations change only when individuals do. Bridges distinguishes change, the external situation, from transition, the psychological journey people go through. People first experience an ending, letting go of an old identity and acknowledging what they are losing; then a neutral zone, an uncertain in-between period of high anxiety but also high creativity; and finally a new beginning, when they commit to the new way with a clear purpose and role. Managers should acknowledge losses rather than rushing people.</p><p>Prosci's ADKAR model (Hiatt, 2006) sets out what each person needs: Awareness of why change is needed, Desire to take part, Knowledge of how to change, Ability to perform the new behaviours on the job, and Reinforcement through recognition, rewards and metrics. Its value is diagnostic: if someone has been trained (knowledge) but is not using the new system, the barrier may be desire or ability, and the response should target that stage.</p>",
+  ar:"Bridges للجانب النفسي، و ADKAR لتشخيص الفرد واقف فين."},
+ {t:"Theory E و Theory O ودور HR",tag:"Essay",
+  q:"Explain Beer and Nohria's Theory E and Theory O, and discuss HR's role in leading change using Ulrich's HR roles.",
+  s:["Theory E: قيمة اقتصادية سريعة، من فوق، هيكل وأنظمة وتخفيض تكاليف وحوافز.","Theory O: قدرة طويلة المدى، بالمشاركة، ثقافة وسلوك والتزام.","الأحسن غالباً مزيج بالترتيب.","Ulrich: Strategic Partner و Change Agent و Employee Champion و Administrative Expert.","القادة: رؤية، وتواصل متكرر، وقدوة، ودعم."],
+  a:"<p>Beer and Nohria describe two archetypes of change. Theory E aims to maximise economic value for shareholders quickly; it is top-down, often driven by senior leaders and consultants, and uses structure, systems, cost cuts and incentives. Theory O aims to build long-term organizational capability and learning; it is participative and works through culture, behaviour and employee commitment. Theory E can deliver fast results but may damage trust, while Theory O builds capability more slowly; many successful changes combine them.</p><p>Applying Ulrich's roles, HR acts as a strategic partner by aligning workforce plans and capabilities with the change strategy; as a change agent by designing the process, building readiness and coaching leaders; as an employee champion by voicing concerns and protecting trust during disruption; and as an administrative expert by updating roles, policies, rewards and systems so they support the new way of working. Leaders, meanwhile, must set the vision, communicate far more than feels necessary, model the new behaviour and stay present for their people.</p>",
+  ar:"E ضد O، وأدوار HR الأربعة عند Ulrich، ودور القادة."}
+]);
+
 /* ===== fit wide diagrams ===== */
 function fitBoards(){$$(".board").forEach(b=>{b.classList.remove("cols");if(innerWidth<=600)return;const sc=b.querySelector(".bscroll");if(sc&&sc.clientWidth>0&&sc.scrollWidth>sc.clientWidth+2)b.classList.add("cols")})}
 addEventListener("resize",()=>requestAnimationFrame(fitBoards));
@@ -3184,8 +3796,8 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitBoards);fit
 
 /* ===== PROGRESS CHECKLIST ===== */
 (function(){
-const BUD={map:4,w1:12,w2:12,w3:12,w4:12,w5:12,w7:11,w8:13,w10:13,names:4,prac:4,case:2,rev:2,sheet:2};
-const SECCH={w1:"w1",w2:"w2",w3:"w3",w4:"w4",w5:"w5",w7:"w7",w8:"w8",w10:"w10",case:"dl"};
+const BUD={map:4,w1:12,w2:12,w3:12,w4:12,w5:12,w7:11,w8:13,w10:13,w11:13,w12:13,names:4,prac:4,case:2,rev:2,sheet:2};
+const SECCH={w1:"w1",w2:"w2",w3:"w3",w4:"w4",w5:"w5",w7:"w7",w8:"w8",w10:"w10",w11:"w11",w12:"w12",case:"dl"};
 const on=s=>!SECCH[s]||CH.has(SECCH[s]);
 const KEY="mgt_prog_v2";let done=new Set();
 try{done=new Set(JSON.parse(store.get(KEY)||"[]"))}catch(e){}
@@ -3431,6 +4043,63 @@ const DR=[
 {id:'w10i',ch:'w10',k:'pts',q:'Describe the four transformational "I\'s" and how they differ from transactional leadership.',
  p:[['Idealised influence',/ideali[sz]ed|role model/],['Inspirational motivation',/inspiration/],['Intellectual stimulation',/intellectual/],['Individualised consideration',/individuali[sz]ed|coach|mentor/],['Transactional = exchange: contingent reward, management by exception',/transactional|exchange|contingent|exception/]],
  sol:'<p>Transformational leaders raise motivation beyond self-interest through idealised influence (a trusted role model), inspirational motivation (a compelling vision), intellectual stimulation (challenging assumptions and encouraging creativity) and individualised consideration (coaching each person). Transactional leadership instead relies on an exchange: contingent reward for agreed goals and management by exception, active or passive. Effective leaders combine both.</p>'}
+,
+/* ---- W11 ---- */
+{id:'w11a',ch:'w11',pre:1,k:'mc',q:'What is the main difference between performance appraisal and performance management?',o:['They are the same thing','Appraisal is a periodic evaluation event; management is a year-round system of goals, feedback, coaching, review and reward','Management is only about pay','Appraisal is continuous; management is annual'],ok:1,
+ om:['لأ، واحد حدث والتاني نظام.','','الـ management بيشمل التطوير والـ feedback مش المرتب بس.','بالعكس.'],
+ sol:'Appraisal = an event (formal review of past performance). Management = a continuous system aimed at improving future performance.'},
+{id:'w11b',ch:'w11',pre:1,k:'mc',q:'A manager rates all twelve team members "3 out of 5" to avoid difficult conversations. This is:',o:['Halo effect','Recency bias','Central tendency','Contrast effect'],ok:2,
+ om:['Halo = صفة واحدة بتلوّن الكل.','Recency = الأحداث الأخيرة بتغلب.','','Contrast = مقارنة باللي قبله.'],
+ sol:'Central tendency. Countermeasures: evidence log, behavioural anchors, calibration sessions.'},
+{id:'w11c',ch:'w11',pre:1,k:'mc',q:'According to Locke and Latham, which goal leads to the highest performance?',o:['"Do your best"','A specific, difficult goal that people accept and get feedback on','An easy goal to build confidence','No goal, to reduce pressure'],ok:1,
+ om:['ده الهدف الغامض اللي النظرية بتقول إنه أضعف.','','الهدف السهل مش بيحرّك المجهود.','الأهداف بتوجّه الانتباه وبتحرّك المجهود.'],
+ sol:'Specific, difficult goals work when people are committed, get feedback, believe the goal is reachable, and (for complex work) use learning goals.'},
+{id:'w11d',ch:'w11',k:'mc',q:'Which appraisal method rates results against pre-agreed objectives but ignores how they were achieved?',o:['BARS','MBO','Critical incidents','Forced distribution'],ok:1,
+ om:['BARS = درجات مربوطة بسلوك.','','Critical incidents = سجل أحداث طول السنة.','Forced distribution = نسب ثابتة.'],
+ sol:'MBO: strong alignment on outcomes, but blind to the "how".'},
+{id:'w11e',ch:'w11',k:'mc',q:'Which is a recommended design rule for 360-degree feedback?',o:['Link it directly to pay from the start','Use it for development first and protect anonymity','Report every rater group even with one response','Ask raters to score general traits like "communication"'],ok:1,
+ om:['الربط بالمرتب بيغيّر اللي الناس بتكتبه.','','لازم 3 ردود أو أكتر علشان الـ anonymity.','الأحسن تسأل عن سلوك محدد.'],
+ sol:'Use for development first · protect anonymity (3+ responses) · ask about behaviour · debrief with a coach.'},
+{id:'w11f',ch:'w11',k:'mc',q:'In the GROW model, "What\'s your first step, and when will you take it?" belongs to:',o:['Goal','Reality','Options','Will'],ok:3,
+ om:['Goal = عايز يحقق إيه.','Reality = الوضع الحالي.','Options = يقدر يجرب إيه.',''],
+ sol:'GROW: Goal → Reality → Options → Will (commitment and timing).'},
+{id:'w11g',ch:'w11',k:'mc',q:'A newly formed team is judged against "Performing" standards. Using Tuckman, why is this unfair?',o:['Teams never reach Performing','A new team is still Forming or Storming, so goals should fit its stage','Tuckman says teams should not be appraised','Performing teams need direction'],ok:1,
+ om:['بيوصلوا، بس مع الوقت.','','Tuckman مابيقولش كده.','الـ Performing محتاج Delegate.'],
+ sol:'Forming (Direct) → Storming (Facilitate) → Norming (Facilitate) → Performing (Delegate) → Adjourning (Recognise).'},
+{id:'w11h',ch:'w11',k:'pts',q:'List the six common rating errors in appraisal and three ways to reduce them.',
+ p:[['Halo / horns effect',/halo|horns/],['Recency bias',/recency/],['Central tendency',/central/],['Leniency / strictness',/lenien|strict/],['Similar-to-me and contrast effect',/similar|contrast/],['Countermeasures: evidence log, behavioural anchors, calibration',/evidence|log|anchor|bars|calibrat/]],
+ sol:'<p>Halo or horns effect, recency bias, central tendency, leniency or strictness, similar-to-me bias and the contrast effect. Reduce them by keeping a year-round evidence log, using behavioural anchors (BARS), rating one competency across all people before moving on, and holding calibration sessions where managers justify ratings to peers.</p>'},
+{id:'w11i',ch:'w11',k:'pts',q:'Describe the five steps of a fair Performance Improvement Plan.',
+ p:[['Name the gap with evidence',/gap|evidence/],['Agree SMART targets',/target|smart|goal/],['Provide support: coaching, training, resources',/support|coach|train|resource/],['Review often and document',/review|check.in|weekly|document/],['Decide: close, extend, redeploy or exit with due process',/decide|close|extend|redeploy|exit|due process/]],
+ sol:'<p>1. Name the gap: specific and evidence-based against the agreed standard. 2. Agree SMART targets for what good looks like by the end date. 3. Provide support (coaching, training, resources): the organization\'s half of the deal. 4. Review often, weekly or bi-weekly, with documentation. 5. Decide: close successfully, extend, redeploy, or exit with due process.</p>'},
+/* ---- W12 ---- */
+{id:'w12a',ch:'w12',pre:1,k:'mc',q:'In Lewin\'s model, which stage embeds the new way so it becomes normal?',o:['Unfreeze','Change','Refreeze','Neutral zone'],ok:2,
+ om:['Unfreeze = نبني وعي ونفكّك الطريقة القديمة.','Change = ننتقل للطريقة الجديدة.','','Neutral zone من Bridges مش Lewin.'],
+ sol:'Unfreeze → Change → Refreeze.'},
+{id:'w12b',ch:'w12',pre:1,k:'mc',q:'What is the first step in Kotter\'s eight-step model?',o:['Build a guiding coalition','Create a sense of urgency','Form a strategic vision','Generate short-term wins'],ok:1,
+ om:['دي الخطوة التانية.','','دي التالتة.','دي السادسة.'],
+ sol:'Urgency → Coalition → Vision → Volunteer army → Remove barriers → Short-term wins → Sustain acceleration → Culture.'},
+{id:'w12c',ch:'w12',pre:1,k:'mc',q:'Staff attended training on a new system and know the steps, but they still cannot perform them on the job. In ADKAR, they are stuck at:',o:['Awareness','Desire','Knowledge','Ability'],ok:3,
+ om:['هما فاهمين ليه.','المشكلة مش في الرغبة حسب الوصف.','عارفين الخطوات فعلاً.',''],
+ sol:'Knowledge = knowing how. Ability = actually performing the new skills on the job.'},
+{id:'w12d',ch:'w12',k:'mc',q:'Which model focuses on the psychological transition people go through: ending, neutral zone and new beginning?',o:['Kotter','Bridges','Lewin','Theory E'],ok:1,
+ om:['Kotter = 8 خطوات للشركة.','','Lewin = Unfreeze و Change و Refreeze.','Theory E عن نوع التغيير.'],
+ sol:'Bridges: change is situational; transition is psychological.'},
+{id:'w12e',ch:'w12',k:'mc',q:'A cost-cutting restructure designed by consultants to raise shareholder value quickly is an example of:',o:['Theory E','Theory O','Emergent change','ADKAR'],ok:0,
+ om:['','Theory O = قدرة طويلة المدى بالمشاركة.','Emergent = بيطلع لوحده من غير تخطيط.','ADKAR نموذج للفرد.'],
+ sol:'Theory E: economic value, top-down, structure and cost levers. Theory O: capability, participation, culture.'},
+{id:'w12f',ch:'w12',k:'mc',q:'Employees are anxious about learning new software. Which Kotter and Schlesinger strategy fits best?',o:['Coercion','Negotiation','Support','Facilitation'],ok:2,
+ om:['السلطة آخر حل لما السرعة حرجة.','Negotiation = حوافز للي هيخسر.','','Facilitation = شيل عوائق عملية.'],
+ sol:'Support: training, coaching and emotional support.'},
+{id:'w12g',ch:'w12',k:'mc',q:'A stakeholder with high power but low interest in the change should be:',o:['Managed closely','Kept satisfied','Kept informed','Monitored'],ok:1,
+ om:['ده للسلطة العالية والاهتمام العالي.','','ده للسلطة القليلة والاهتمام العالي.','ده للاتنين قليلين.'],
+ sol:'Keep satisfied: brief them and address concerns early.'},
+{id:'w12h',ch:'w12',k:'pts',q:'Explain the five causes of resistance to change and the six strategies to manage it.',
+ p:[['Fear of the unknown',/fear|unknown/],['Loss of control',/control/],['Poor communication, distrust, habit',/communicat|distrust|trust|habit|comfort/],['Communication, participation, support',/participat|support/],['Negotiation, facilitation',/negotiat|facilitat/],['Coercion as last resort',/coerci|last resort/]],
+ sol:'<p>Causes: fear of the unknown, loss of control, poor communication, distrust in leadership, and habit and comfort. Strategies (Kotter and Schlesinger): communication, participation, support, negotiation, facilitation, and coercion as a last resort when speed is critical. Resistance is information, so diagnose its source first.</p>'},
+{id:'w12i',ch:'w12',k:'pts',q:'Describe the five stages of the ADKAR model.',
+ p:[['Awareness of why change is needed',/awareness/],['Desire to support and take part',/desire/],['Knowledge of how to change',/knowledge/],['Ability to perform on the job',/ability/],['Reinforcement to sustain it',/reinforce/]],
+ sol:'<p>Awareness of why the change is needed and the risk of not changing; Desire to support and take part personally; Knowledge of how to change; Ability to actually perform the new skills on the job; Reinforcement to sustain the change through recognition, rewards and metrics. Organizations change only when individuals do.</p>'}
 ];
 
 /* ================= v4 · MOCK EXAMS ================= */
@@ -3516,9 +4185,11 @@ const CHAPS=[
  {k:'w7',ar:'نظرية رأس المال البشري',en:'W7 · The Human Capital Theory',tab:'w7',cur:1},
  {k:'w8',ar:'التحفيز والمزايا',en:'W8 · Motivation and Benefits',tab:'w8',cur:1},
  {k:'w10',ar:'القيادة',en:'W10 · Leadership',tab:'w10',cur:1},
+ {k:'w11',ar:'إدارة الأداء وتقييمه',en:'W11 · Performance Management & Appraisal',tab:'w11',cur:1},
+ {k:'w12',ar:'إدارة التغيير',en:'W12 · Change Management',tab:'w12',cur:1},
  {k:'dl',ar:'حالة Delta Group',en:'Week 6 · Case study',tab:'case'}];
-const CHN={w1:'W1',w2:'W2',w3:'W3',w4:'W4',w5:'W5',w7:'W7',w8:'W8',w10:'W10',dl:'Delta'};
-const MODE={map:'learn',w1:'learn',w2:'learn',w3:'learn',w4:'learn',w5:'learn',w7:'learn',w8:'learn',w10:'learn',case:'learn',drill:'prac',names:'prac',prac:'prac',rev:'prac',exams:'exam',dxam:'exam',sheet:'fx'};
+const CHN={w1:'W1',w2:'W2',w3:'W3',w4:'W4',w5:'W5',w7:'W7',w8:'W8',w10:'W10',w11:'W11',w12:'W12',dl:'Delta'};
+const MODE={map:'learn',w1:'learn',w2:'learn',w3:'learn',w4:'learn',w5:'learn',w7:'learn',w8:'learn',w10:'learn',w11:'learn',w12:'learn',case:'learn',drill:'prac',names:'prac',prac:'prac',rev:'prac',exams:'exam',dxam:'exam',sheet:'fx'};
 const IC={learn:'<path d="M2 5h7a3 3 0 013 3v12a2 2 0 00-2-2H2z"/><path d="M22 5h-7a3 3 0 00-3 3v12a2 2 0 012-2h8z"/>',prac:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/>',exam:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/>',fx:'<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>'};
 const MODES=[['learn','شرح'],['prac','تدريب'],['exam','امتحان'],['fx','معادلات وقوايم']];
 const svgI=p=>`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
@@ -3655,7 +4326,9 @@ $('#fx_list').innerHTML=[
  ['w8','Benefits cost per employee','Total benefits cost ÷ number of employees',''],
  ['w8','Benefits-to-payroll ratio','Total benefits cost ÷ total payroll × 100',''],
  ['w8','Utilization rate','Employees using a benefit ÷ eligible employees × 100','قليل ≠ قيمة قليلة في التأمين'],
- ['w8','Cost per beneficiary','Program cost ÷ employees using the benefit','']
+ ['w8','Cost per beneficiary','Program cost ÷ employees using the benefit',''],
+ ['w11','Performance (AMO)','Performance = f(Ability × Motivation × Opportunity)','شخّص العامل الناقص قبل ما تتصرف'],
+ ['w11','OKR success','~70% attainment of a stretch OKR can count as success','']
 ].map(r=>`<div class="fr c-${r[0]}" data-w="${r[0]}"><span class="chtag c-${r[0]}">${CHN[r[0]]}</span><b>${r[1]}</b><span>${r[2]}</span>${r[3]?`<em dir="auto">${r[3]}</em>`:''}</div>`).join('');
 
 /* ---------- predict first ---------- */
@@ -3671,6 +4344,9 @@ const PRED=[
  {c:'eqTool',q:'موظف بيشتغل أكتر من زميله بـ 30% وبياخد زيه بالظبط. هيحس بإيه؟',o:['عدل','ظلم ضده','ظلم لصالحه'],a:1,act:()=>$('#eq_sc [data-s="under"]').click(),why:'نسبة المقابل للمجهود عنده أقل، فده under-reward، وغالباً هيقلل مجهوده أو يدوّر على شغل تاني.'},
  {c:'slTool',q:'عامل خبرة بيتعلم خط أوتوماتيك جديد وقلقان منه. أنهي أسلوب يناسبه؟',o:['S4 Delegating لأنه خبير','S2 Coaching','S3 Supporting'],a:1,act:()=>$('#sl_sc [data-s="dl"]').click(),why:'التشخيص بيكون للمهمة مش للشخص: في الخط الجديد مهارته قليلة والتزامه نازل (D2)، فمحتاج توجيه ودعم عاليين.'},
  {c:'gridTool',q:'مدير بيضغط على الإنتاج ومش فارق معاه الناس خالص. مكانه فين في الـ Grid؟',o:['9,9','9,1','1,9'],a:1,act:()=>$('#mg_sc [data-s="91"]').click(),why:'اهتمام عالي بالنتايج وقليل بالناس = Authority-Compliance (9,1).'},
+ {c:'amoTool',q:'مشرف شاطر ومتحمس، بس أداؤه وقع لأن قطع الغيار مش بتوصل. أنهي عامل هو المشكلة؟',o:['Ability','Motivation','Opportunity'],a:2,act:()=>$('#amo_sc [data-s="o"]').click(),why:'قادر وعايز، بس الطريق مقفول. لو قيّمته بضعف يبقى ظلم، والحل إنك تشيل العائق.'},
+ {c:'adTool',q:'موظف خد التدريب على النظام الجديد وعارف خطواته، بس في الشغل الحقيقي مش قادر يطبّق. واقف عند أنهي مرحلة في ADKAR؟',o:['Knowledge','Ability','Reinforcement'],a:1,act:()=>$('#ad_sc [data-s="ab"]').click(),why:'عارف إزاي (Knowledge) بس مش قادر يطبّق (Ability)، فمحتاج ممارسة و coaching على الشغل نفسه.'},
+ {c:'skTool',q:'مديرين الفروع: سلطتهم عالية على التنفيذ والتغيير بيمسّهم جداً. نتعامل معاهم إزاي؟',o:['Monitor','Keep informed','Manage closely'],a:2,act:()=>$('#sk_sc [data-s="sm"]').click(),why:'سلطة عالية واهتمام عالي يبقى Manage closely: شاركهم في القرارات والتصميم.'},
  {c:'bcTool',q:'اشتراك الجيم: 21 بس من 150 مستحق استخدموه. القرار الأقرب؟',o:['نزوّد ميزانيته','مرشح يتشال وفلوسه تروح لحاجة أهم','يفضل زي ما هو'],a:1,act:()=>$('#bc_sc [data-s="gym"]').click(),why:'الاستخدام 14% وتكلفة المستفيد عالية، والجيم مش ميزة حماية زي التأمين، فالاستخدام القليل هنا معناه قيمة قليلة.'}];
 function addPred(sec){PRED.forEach(p=>{const c=document.getElementById(p.c);if(!c||!sec.contains(c)||c.querySelector('.pred'))return;const d=document.createElement('div');d.className='pred';
   d.innerHTML=`<b>توقّع الأول:</b> <span>${p.q}</span><div class="seg">${p.o.map((o,i)=>`<button data-i="${i}">${o}</button>`).join('')}</div><div class="pfb" hidden></div>`;
@@ -3777,9 +4453,9 @@ const DX=[
  a:'<p><b>Example:</b> “Increase monthly sales revenue of our dairy products in the Alexandria region by 10%, from EGP 2.0 million to EGP 2.2 million, by 30 June 2027, by opening 15 new retail accounts.”</p><p><b>Specific:</b> it names the product, the region and the method. <b>Measurable:</b> 10% / EGP 2.2 million and 15 accounts can be tracked. <b>Achievable:</b> 10% is realistic given past growth and the sales team’s capacity. <b>Relevant:</b> it supports the company’s growth target. <b>Time-bound:</b> deadline 30 June 2027.</p>',
  ar:'لازم رقم وموعد ونطاق محدد، وتشرح كل حرف من SMART.'},
 {n:'8',q:'Q2',mk:3,t:'A company launches a new IT system, celebrates success after one week and stops supporting users. A month later most staff are back to the old spreadsheets. Using Lewin’s change model, explain what went wrong.',
- p:[['Names the three stages: unfreeze, change (move), refreeze',/unfreez|refreez/],['Main failure: no refreezing; the new system was never embedded',/refreez|embed|reinforc|institution|stick|habit/],['Support and training stopped too early; success declared too soon',/support|train|help|too (early|soon)|celebrat/],['The old way (spreadsheets) was left available; no policies or rewards locked in the change',/old|spreadsheet|remove|switch off|policy|reward/]],
- a:'<p>Lewin’s model has three stages: <b>unfreeze</b> (create the need for change), <b>change / move</b> (introduce the new way with training and support) and <b>refreeze</b> (embed the new way so it becomes the norm).</p><p>The company launched the system (move) but never <b>refroze</b>. It declared success after one week and withdrew support while people were still learning, so problems were not solved. The old spreadsheets were still available, and nothing (procedures, targets, rewards, manager follow-up) required or reinforced the new system, so staff slid back to their old habits. It should have kept support going, removed the old spreadsheets, built the system into procedures and measured usage. Weak unfreezing may also have played a part if staff never understood why the change was needed.</p>',
- ar:'Unfreeze ← Change ← Refreeze. المشكلة إنهم ماعملوش refreeze: وقفوا الدعم بدري وسابوا الشيتات القديمة متاحة، فالناس رجعت لعادتها.'},
+ p:[['Names the three stages: unfreeze, change (move), refreeze',/unfreez|refreez/],['Main failure: no refreezing; the new system was never embedded (Kotter: change declared too soon)',/refreez|embed|reinforc|institution|stick|habit|too soon|declar/],['Support and training stopped too early; success declared too soon',/support|train|help|too (early|soon)|celebrat/],['The old way (spreadsheets) was left available; no policies or rewards locked in the change',/old|spreadsheet|remove|switch off|policy|reward/]],
+ a:'<p>Lewin’s model has three stages: <b>unfreeze</b> (create the need for change), <b>change / move</b> (introduce the new way with training and support) and <b>refreeze</b> (embed the new way so it becomes the norm).</p><p>The company launched the system (move) but never <b>refroze</b>. It declared success after one week and withdrew support while people were still learning, so problems were not solved. The old spreadsheets were still available, and nothing (procedures, targets, rewards, manager follow-up) required or reinforced the new system, so staff slid back to their old habits. It should have kept support going, removed the old spreadsheets, built the system into procedures and measured usage. Weak unfreezing may also have played a part if staff never understood why the change was needed.</p><p>Kotter makes the same point: declaring victory too soon is a classic cause of failure, and step 7 (sustain acceleration) and step 8 (institute change in the culture) exist to prevent it. In ADKAR terms, staff lacked <b>reinforcement</b>, and possibly the <b>ability</b> to use the system without support.</p>',
+ ar:'Unfreeze ثم Change ثم Refreeze. المشكلة إنهم ماعملوش refreeze: أعلنوا النجاح بدري، ووقفوا الدعم، وسابوا الشيتات القديمة متاحة. وفي ADKAR ناقصهم Reinforcement.'},
 {n:'9A',q:'Q3',mk:4,t:'Last year 48 operators left Delta from an average of 400 operators. Twenty of the leavers were high performers earning EGP 90,000 a year. Calculate the operator turnover rate, and estimate the minimum cost of losing the high performers using the course estimate of 50% of salary. Show your workings.',
  p:[['Formula: leavers ÷ average employees × 100',/48\s*(\/|÷)\s*400|leavers\s*(\/|÷)|average/],['Turnover rate = 12%',/12\s?%|12 percent|0\.12/],['Cost per high performer = 50% × 90,000 = EGP 45,000',/45,?000/],['Total minimum cost = 20 × 45,000 = EGP 900,000',/900,?000|0\.9 ?m/]],
  a:'<p><b>Turnover rate</b> = leavers ÷ average number of employees × 100 = 48 ÷ 400 × 100 = <b>12%</b>.</p><p><b>Cost of losing high performers</b> = 50% × EGP 90,000 = EGP 45,000 per person → 20 × 45,000 = <b>EGP 900,000</b>.</p><p>This is a minimum. It excludes lost productivity while posts are vacant, the time new hires need to reach full performance, and the knowledge the high performers take with them.</p>',
